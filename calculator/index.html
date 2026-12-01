@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HKDSE CASIO fx-50FH II 計算器程序 (Program) 大全 | 3×3 矩陣乘法・逆矩陣・必修・延伸・按鍵指引</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Topbar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="開啟目錄選單" title="目錄 / Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a href="../index.html" class="pill-link" title="返回 2027 HKDSE 全科總覽">← 總覽</a>
+        <a href="../maths/index.html" class="pill-link pill-link-math" title="前往數學必修複習室">📐 數學室</a>
+        <a href="#overview" class="brand" id="brandLink">
+          <span class="brand-badge">fx-50FH II</span>
+          <span class="brand-text">
+            <span class="brand-title">HKDSE 計數機 Program 大全</span>
+            <span class="brand-sub">HKEAA APPROVED · 3×3 矩陣乘法 &amp; 逆矩陣 · 必修 &amp; 延伸 · 特殊符號按法</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Instant Search -->
+      <div class="search-wrap" id="searchWrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="globalSearch" class="search-input" autocomplete="off" placeholder="搜尋程式或符號（如：3×3 矩陣、逆矩陣、四心、圓方程、Σxy、FreqOn、DT、◢）..." />
+        <kbd class="search-kbd">/</kbd>
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+
+      <!-- Controls -->
+      <div class="topbar-right">
+        <button class="slot-pill-btn" id="quickPlannerBtn" title="開啟 4 槽位 680 Bytes 裝機規劃器">
+          <span class="slot-pill-dot"></span>
+          <span id="topSlotSummary">0 / 4 槽 · 0B</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="切換深淺色模式" title="切換深色／淺色模式">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn print-btn" id="printBtn" aria-label="列印當前頁面" title="列印程式表（A4 優化）">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Primary Section Tabs -->
+    <nav class="section-tabs" id="sectionTabs" aria-label="主要分區">
+      <div class="section-tabs-inner">
+        <button class="tab-btn active" data-view="overview" id="tab-overview">
+          <span class="tab-dot dot-slate"></span>
+          <span>總覽與入機指南</span>
+        </button>
+        <button class="tab-btn" data-view="extended" id="tab-extended">
+          <span class="tab-dot dot-crimson"></span>
+          <span>🔥 延伸部分：3×3 矩陣與 M2/M1</span>
+        </button>
+        <button class="tab-btn" data-view="compulsory" id="tab-compulsory">
+          <span class="tab-dot dot-teal"></span>
+          <span>📐 數學必修部分 (Core)</span>
+        </button>
+        <button class="tab-btn" data-view="specialkeys" id="tab-specialkeys">
+          <span class="tab-dot dot-amber"></span>
+          <span>⌨️ 特殊符號按法大全</span>
+        </button>
+        <button class="tab-btn" data-view="simulator" id="tab-simulator">
+          <span class="tab-dot dot-indigo"></span>
+          <span>🧮 3×3 矩陣驗算器</span>
+        </button>
+        <button class="tab-btn" data-view="planner" id="tab-planner">
+          <span class="tab-dot dot-violet"></span>
+          <span>💾 4 槽位 680B 規劃器</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- App Shell -->
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="程式目錄導航">
+      <div class="sidebar-header">
+        <div class="capacity-widget">
+          <div class="cap-row">
+            <span class="cap-label">fx-50FH II 記憶體配置</span>
+            <span class="cap-val" id="sideByteVal">0 / 680 B</span>
+          </div>
+          <div class="cap-track">
+            <div class="cap-fill" id="sideByteFill" style="width: 0%"></div>
+          </div>
+          <div class="cap-meta">
+            <span id="sideSlotMeta">已排程 0 / 4 槽位</span>
+            <button class="text-link-btn" id="sideFilterStarBtn">★ 收藏 (<span id="sideStarCount">0</span>)</button>
+          </div>
+        </div>
+      </div>
+      <div class="sidebar-nav" id="sidebarNav"></div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main-content" id="mainContent"></main>
+  </div>
+
+  <!-- Floating Symbol Keypress Inspector Modal / Toast -->
+  <div class="key-popover" id="keyPopover" hidden role="dialog" aria-label="符號按法提示">
+    <div class="key-popover-head">
+      <div class="key-popover-title">
+        <span class="key-popover-sym" id="kpSym">Σxy</span>
+        <span class="key-popover-badge" id="kpGroup">統計與回歸</span>
+      </div>
+      <button class="key-popover-close" id="kpClose" aria-label="關閉">✕</button>
+    </div>
+    <div class="key-popover-keys" id="kpKeys"></div>
+    <div class="key-popover-alt" id="kpAlt"></div>
+    <p class="key-popover-desc" id="kpDesc"></p>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" hidden></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="回到頂部" title="回到頂部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Data Registries (100% offline file:// compatible) -->
+  <script src="data/special_keys.js"></script>
+  <script src="data/matrix_extended.js"></script>
+  <script src="data/compulsory.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

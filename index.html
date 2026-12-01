@@ -39,6 +39,10 @@
       --bio-soft: #ecfdf5;
       --bio-border: #a7f3d0;
 
+      --calc: #0284c7;
+      --calc-soft: #f0f9ff;
+      --calc-border: #bae6fd;
+
       --emerald: #059669;
       --emerald-soft: #ecfdf5;
 
@@ -84,6 +88,10 @@
       --bio: #4ade80;
       --bio-soft: rgba(22, 163, 74, 0.18);
       --bio-border: rgba(74, 222, 128, 0.35);
+
+      --calc: #38bdf8;
+      --calc-soft: rgba(2, 132, 199, 0.2);
+      --calc-border: rgba(56, 189, 248, 0.38);
 
       --emerald: #34d399;
       --emerald-soft: rgba(5, 150, 105, 0.18);
@@ -310,6 +318,24 @@
     .card-ict { --accent: var(--ict); --accent-soft: var(--ict-soft); --accent-border: var(--ict-border); }
     .card-phy { --accent: var(--phy); --accent-soft: var(--phy-soft); --accent-border: var(--phy-border); }
     .card-bio { --accent: var(--bio); --accent-soft: var(--bio-soft); --accent-border: var(--bio-border); }
+    .card-calc { --accent: var(--calc); --accent-soft: var(--calc-soft); --accent-border: var(--calc-border); }
+
+    .featured-tool-banner {
+      background: var(--surface);
+      border: 1px solid var(--calc-border);
+      border-left: 6px solid var(--calc);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 30px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1.45fr 0.9fr;
+      gap: 22px;
+      align-items: center;
+    }
+    @media (max-width: 960px) {
+      .featured-tool-banner { grid-template-columns: 1fr; }
+    }
 
     .card-top {
       display: flex;
@@ -643,6 +669,34 @@
       </article>
     </section>
 
+    <div class="section-head">
+      <h2>考場必備專區（Exam Toolkit）</h2>
+      <span>香港考評局准用型號 CASIO fx-50FH II 實戰編程全集</span>
+    </div>
+
+    <section class="featured-tool-banner card-calc">
+      <div>
+        <div class="card-top" style="margin-bottom:8px">
+          <span class="subject-tag">HKEAA APPROVED · CASIO fx-50FH II</span>
+          <span class="subject-icon">🧮</span>
+        </div>
+        <h3 style="margin:0 0 6px;font-size:1.35rem;font-weight:900">HKDSE 計數機 Program 大全（3×3 矩陣乘法・逆矩陣・必修・延伸）</h3>
+        <div class="subject-sub" style="margin-bottom:10px">38 個實測驗證 Program · 60+ 特殊符號點擊查按法 · 逐鍵網格 · 3×3 矩陣驗算器 · 4 槽 680B 規劃</div>
+        <p class="subject-desc" style="margin-bottom:12px">整合 WebCal 與 GJ Maths 精華：重點收錄 <strong>3×3 矩陣乘法</strong>、<strong>3×3 逆矩陣／伴隨矩陣／行列式</strong>（含 200B 二合一、269B 四合一及 125B/148B 獨立版）、M2 向量積與聯立三元通解、M1 統計分佈，以及數學必修四心、圓方程、一元二次／三次方程與 3D 解三角形。點擊程式碼中任意彩色符號即顯示實體按鍵按法！</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="progress-mini" style="margin-bottom:0">
+          <span>fx-50FH II 槽位規劃</span>
+          <strong id="progCalc">已排程 0 / 4 槽 · ★ 0</strong>
+        </div>
+        <a class="enter-btn" href="./calculator/index.html">進入計數機 Program 大全 →</a>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <a class="pill-btn" style="justify-content:center" href="./calculator/index.html#extended">🔥 直達 3×3 矩陣</a>
+          <a class="pill-btn" style="justify-content:center" href="./calculator/index.html#specialkeys">⌨️ 符號按法表</a>
+        </div>
+      </div>
+    </section>
+
     <section class="tips-grid">
       <div class="tip-card">
         <h4>📱 支援加入手機／iPad 主畫面</h4>
@@ -709,6 +763,9 @@
         "已掌握 " + countObj("dse2027_phy_mastered") + " 項 · ★ " + countObj("dse2027_phy_bookmarks");
       document.getElementById("progBio").textContent =
         "已掌握 " + countObj("dse2027_bio_mastered") + " 項 · 詞彙 " + countObj("dse2027_bio_vocab_mastered") + " · ★ " + countObj("dse2027_bio_bookmarks");
+      var calcSlotCount = countObj("dse2027_calc_slots");
+      document.getElementById("progCalc").textContent =
+        "已排程 " + calcSlotCount + " / 4 槽 · ★ " + countObj("dse2027_calc_bookmarks");
     })();
   </script>
 </body>

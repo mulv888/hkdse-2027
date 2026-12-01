@@ -30,6 +30,7 @@
 | 💻 **資訊及通訊科技 (ICT)** | [mulv888.github.io/hkdse-2027/ict/](https://mulv888.github.io/hkdse-2027/ict/) | 繁中 / 中英對照 / ENG | 必修 A–E、選修 A 數據庫（SQL）、選修 C Python、互動實驗室、速查表 |
 | ⚛️ **物理科 (Physics)** | [mulv888.github.io/hkdse-2027/physics/](https://mulv888.github.io/hkdse-2027/physics/) | 繁中 / 中英對照 / ENG | Book 1–5、選修 E2 原子世界、選修 E3 能源使用、公式推導寶庫、高清 SVG 圖表 |
 | 🧬 **生物科 (Biology · EMI)** | [mulv888.github.io/hkdse-2027/biology/](https://mulv888.github.io/hkdse-2027/biology/) | **ENG 主導** / EN+繁中 / 繁中 | 必修 U1–U5（Ch 1–30）、選修 E1–E4 全覆蓋、193 個按單元專有名詞庫（字卡／拼寫／發音）、17 幅雙語 SVG 圖解 |
+| 🧮 **計數機 Program 大全 (CASIO fx-50FH II)** | [mulv888.github.io/hkdse-2027/calculator/](https://mulv888.github.io/hkdse-2027/calculator/) | 繁體中文 / 互動按鍵指引 | HKEAA 准用 **fx-50FH II**：3×3 矩陣乘法、3×3 逆矩陣／伴隨／行列式、數學必修＋延伸程式、60+ 特殊符號點擊查按法、3×3 矩陣驗算器、4 槽 680B 規劃器 |
 
 ---
 
@@ -145,6 +146,16 @@
 
 ---
 
+### 7. 🧮 CASIO fx-50FH II 計算器 Program 大全 (`calculator/`)
+專為香港考評局准用計算機 **CASIO fx-50FH II (HKEAA APPROVED)** 打造的編程寶典，整合 WebCal 與 GJ Maths 實測驗證程式碼：
+
+- **🔥 數學延伸部分（3×3 矩陣為主 ＋ M2 / M1）**：重點收錄 **3×3 矩陣乘法**（125B 無小數誤差準確版／113B 精簡版）、**3×3 逆矩陣／伴隨矩陣／行列式**（148B 分數直出版／118B 精簡版）、**3×3 乘法＋逆矩陣二合一（200B）**、**3×3 乘法＋逆矩陣乘法 $A^{-1}B$＋聯立三元四合一（269B）**、2×2 矩陣與冪次、聯立三元無限解通解、3D 向量積、二項式展開、梯形／辛卜生法則定積分及 M1 二項／泊松／DSE 準確正態分佈。
+- **📐 數學必修部分 (Compulsory Part)**：涵蓋一元二次（複數版／根式版／合體聯立二元版）、一元三次方程、多項式除法與因式定理、三角形四心＋外接圓方程、圓與直線交點、三點求圓、圓切線、直線與垂直平分線、點線距離與反射、正餘弦萬能解三角形、AS/GS、供樓按揭複利率、HCF/LCM 與平方根化簡。
+- **⌨️ 60+ 特殊符號實體按鍵指引 ＋ 程式碼點擊即查**：點擊任意程式碼中的彩色符號（如 `Σxy`、`FreqOn`、`DT`、`;`、`maxX`、`◢`、`⇒`、`┘`、`πʳ`）即時彈出 fx-50FH II 實體按鍵組合，並可切換至 **逐鍵編號輸入網格（每 10 鍵勾選防出錯）**。
+- **🧮 互動式 3×3 矩陣驗算器 ＋ 💾 4 槽位 680 Bytes 規劃器**：支援精確分數運算即時核對實機每個 `EXE` 輸出結果，並可一鍵套用 M2 矩陣／必修／M1 考場 4 槽位配裝方案。
+
+---
+
 ## 🏗️ 系統與自動部署架構
 
 本專案採用單一倉庫（Monorepo）管理所有科目，透過 **GitHub Actions** 兩階段流水線（`build` ➔ `deploy`）全自動發布至 **GitHub Pages**：
@@ -162,6 +173,7 @@ flowchart LR
     E --> F5["💻 ICT /ict/"]
     E --> F6["⚛️ 物理 /physics/"]
     E --> F7["🧬 生物 /biology/"]
+    E --> F8["🧮 計數機 Program /calculator/"]
 ```
 
 ---
@@ -202,11 +214,16 @@ hkdse-2027/
 │   ├── css/styles.css
 │   ├── data/                         # Book 1–5、Elective E2/E3、Formulas、Diagrams、Quizzes
 │   └── js/                           # app.js、math.js、diagrams.js、quiz.js
-└── biology/                          # 🧬 生物科 (Biology · EMI) 複習寶典
+├── biology/                          # 🧬 生物科 (Biology · EMI) 複習寶典
+│   ├── index.html
+│   ├── css/styles.css
+│   ├── data/                         # 必修 U1–U5(5檔)、選修 E1–E4(4檔)、按單元專有名詞(2檔)、圖表、題庫
+│   └── js/                           # app.js、text.js、vocab.js（字卡/拼寫/發音）、diagrams.js、quiz.js
+└── calculator/                       # 🧮 CASIO fx-50FH II 計數機 Program 大全
     ├── index.html
     ├── css/styles.css
-    ├── data/                         # 必修 U1–U5(5檔)、選修 E1–E4(4檔)、按單元專有名詞(2檔)、圖表、題庫
-    └── js/                           # app.js、text.js、vocab.js（字卡/拼寫/發音）、diagrams.js、quiz.js
+    ├── data/                         # 特殊符號按法、延伸矩陣(3×3乘法/逆矩陣/M2/M1)、數學必修
+    └── js/                           # app.js（點擊符號查按法、逐鍵網格、3×3驗算器、4槽680B規劃器）
 ```
 
 ---
