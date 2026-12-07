@@ -46,6 +46,108 @@
       .replace(/"/g, "&quot;");
   }
 
+  function stripMarks(str) {
+    return String(str == null ? "" : str).replace(/\[\[|\]\]/g, "");
+  }
+
+  function escapeRegex(str) {
+    return String(str).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function renderMarked(str) {
+    var safe = esc(str);
+    return safe.replace(/\[\[([^\]]+)\]\]/g, '<strong class="kw-mark">$1</strong>');
+  }
+
+  /* 在原文例句中將重點字詞標粗突出：若含手動 [[...]] 標記則精準採用；否則自動匹配（避開括號注釋） */
+  function highlightWordsInQuote(quote, wordSpec) {
+    var text = String(quote == null ? "" : quote);
+    if (text.indexOf("[[") !== -1) {
+      return renderMarked(text);
+    }
+    var rawTokens = String(wordSpec || "").split(/[／\/、，,]+/);
+    var tokens = [];
+    rawTokens.forEach(function (rt) {
+      rt.trim().split(/[…\.]+/).forEach(function (t) {
+        t = t.trim();
+        if (t && tokens.indexOf(t) === -1) tokens.push(t);
+      });
+    });
+    if (!tokens.length) return esc(text);
+    tokens.sort(function (a, b) { return b.length - a.length; });
+    var re = new RegExp("(" + tokens.map(escapeRegex).join("|") + ")", "g");
+    var parts = text.split(/(（[^）]*）)/g);
+    return parts.map(function (part) {
+      if (part.charAt(0) === "（" && part.charAt(part.length - 1) === "）") {
+        return esc(part);
+      }
+      var chunks = part.split(re);
+      return chunks.map(function (chunk, idx) {
+        if (!chunk) return "";
+        return idx % 2 === 1
+          ? '<strong class="kw-mark">' + esc(chunk) + '</strong>'
+          : esc(chunk);
+      }).join("");
+    }).join("");
+  }
+
+  /* 標粗多字注釋中每組分項詞頭（例如「造次：……；顛沛：……」），避開括號內分號 */
+  function formatMeaning(meaning) {
+    var text = String(meaning == null ? "" : meaning);
+    var segs = [];
+    var buf = "";
+    var depth = 0;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i);
+      if (ch === "（" || ch === "(") depth++;
+      else if ((ch === "）" || ch === ")") && depth > 0) depth--;
+      if (ch === "；" && depth === 0) {
+        segs.push(buf);
+        buf = "";
+      } else {
+        buf += ch;
+      }
+    }
+    segs.push(buf);
+    return segs.map(function (seg) {
+      var m = seg.match(/^((?:古今異義！)?)([^：＝（！\s]{1,8}(?:（[^）]{1,12}）[^：＝（\s]{0,4})?)([：＝])([\s\S]*)$/);
+      if (m) {
+        return esc(m[1]) + '<strong class="meaning-term">' + esc(m[2]) + '</strong>' + esc(m[3]) + esc(m[4]);
+      }
+      var m2 = seg.match(/^(「[^」]{1,6}」)(通「[^」]+」[\s\S]*)$/);
+      if (m2) {
+        return '<strong class="meaning-term">' + esc(m2[1]) + '</strong>' + esc(m2[2]);
+      }
+      return esc(seg);
+    }).join("；");
+  }
+
+  /* 歷屆真題考核字詞：字頭標粗突出，並在括號例句中同時標粗考核字（避開篇名《…》） */
+  function renderPastPaperVocab(wordStr) {
+    var str = String(wordStr == null ? "" : wordStr);
+    var m = str.match(/^([^（]+)（(.+)）$/);
+    if (!m) {
+      return '<span class="pp-vocab-head">' + esc(str) + '</span>';
+    }
+    var head = m[1].trim();
+    var ctx = m[2];
+    var re = new RegExp("(" + escapeRegex(head) + ")", "g");
+    var ctxParts = ctx.split(/(《[^》]*》)/g);
+    var ctxHtml = ctxParts.map(function (p) {
+      if (p.charAt(0) === "《" && p.charAt(p.length - 1) === "》") {
+        return esc(p);
+      }
+      var chunks = p.split(re);
+      return chunks.map(function (chunk, idx) {
+        if (!chunk) return "";
+        return idx % 2 === 1
+          ? '<strong class="kw-mark">' + esc(chunk) + '</strong>'
+          : esc(chunk);
+      }).join("");
+    }).join("");
+    return '<span class="pp-vocab-head">' + esc(head) + '</span><span class="pp-vocab-ctx">（' + ctxHtml + '）</span>';
+  }
+
   /* 收集所有可追蹤溫習進度的核心單元（16篇經典作品 ＋ 7大實用文 ＋ 2大長文體裁 ＝ 25個核心單元） */
   function getTrackableItems() {
     var list = [];
@@ -468,8 +570,8 @@
     (item.keyWords || []).forEach(function (kw) {
       html += '<tr>';
       html += '  <td class="td-word">' + esc(kw.word) + '</td>';
-      html += '  <td style="font-family:var(--font-serif);">' + esc(kw.sentence) + '</td>';
-      html += '  <td>' + esc(kw.meaning) + '</td>';
+      html += '  <td class="td-quote">' + highlightWordsInQuote(kw.sentence, kw.word) + '</td>';
+      html += '  <td>' + formatMeaning(kw.meaning) + '</td>';
       html += '  <td><span class="badge badge-amber">' + esc(kw.type) + '</span></td>';
       html += '</tr>';
     });
@@ -540,7 +642,7 @@
     html += '</div>';
 
     var matchFn = function (text) {
-      return !q || String(text || "").toLowerCase().indexOf(q) !== -1;
+      return !q || stripMarks(text).toLowerCase().indexOf(q) !== -1;
     };
 
     if (state.lexCat === "polysemy") {
@@ -552,7 +654,7 @@
         html += '  <div style="font-family:var(--font-serif);font-size:1.22rem;font-weight:800;color:var(--vermilion);margin-bottom:6px;">【' + esc(item.word) + '】</div>';
         html += '  <div class="table-wrap"><table><thead><tr><th style="width:130px;">出處篇章</th><th>範文原句</th><th style="width:130px;">詞性</th><th>精準解釋</th></tr></thead><tbody>';
         item.usages.forEach(function (u) {
-          html += '<tr><td><span class="badge badge-jade">' + esc(u.source) + '</span></td><td style="font-family:var(--font-serif);">' + esc(u.quote) + '</td><td>' + esc(u.pos) + '</td><td class="' + maskCls + '">' + esc(u.meaning) + '</td></tr>';
+          html += '<tr><td><span class="badge badge-jade">' + esc(u.source) + '</span></td><td class="td-quote">' + highlightWordsInQuote(u.quote, item.word) + '</td><td>' + esc(u.pos) + '</td><td class="' + maskCls + '">' + esc(u.meaning) + '</td></tr>';
         });
         html += '  </tbody></table></div></div>';
       });
@@ -562,7 +664,7 @@
       html += '<div class="table-wrap"><table><thead><tr><th>通假字</th><th>本字</th><th>出處篇章</th><th>範文原句</th><th>精準釋義</th></tr></thead><tbody>';
       (lex.loanwords || []).forEach(function (r) {
         if (!matchFn(r.word + r.loan + r.source + r.quote + r.meaning)) return;
-        html += '<tr><td class="td-word">' + esc(r.word) + '</td><td style="font-weight:800;color:var(--amber);">通「' + esc(r.loan) + '」</td><td>' + esc(r.source) + '</td><td style="font-family:var(--font-serif);">' + esc(r.quote) + '</td><td class="' + maskCls + '">' + esc(r.meaning) + '</td></tr>';
+        html += '<tr><td class="td-word">' + esc(r.word) + '</td><td style="font-weight:800;color:var(--amber);">通「' + esc(r.loan) + '」</td><td>' + esc(r.source) + '</td><td class="td-quote">' + highlightWordsInQuote(r.quote, r.word) + '</td><td class="' + maskCls + '">' + formatMeaning(r.meaning) + '</td></tr>';
       });
       html += '</tbody></table></div></div>';
     } else if (state.lexCat === "archaicShift") {
@@ -570,7 +672,7 @@
       html += '<div class="table-wrap"><table><thead><tr><th>重點詞語</th><th>出處</th><th>範文原句</th><th>✅ 古文正確釋義（得分）</th><th>❌ 現代漢語誤譯（零分陷阱）</th></tr></thead><tbody>';
       (lex.archaicShift || []).forEach(function (r) {
         if (!matchFn(r.word + r.source + r.quote + r.ancient + r.modern)) return;
-        html += '<tr><td class="td-word">' + esc(r.word) + '</td><td>' + esc(r.source) + '</td><td style="font-family:var(--font-serif);">' + esc(r.quote) + '</td><td class="' + maskCls + '" style="font-weight:700;color:var(--jade);">' + esc(r.ancient) + '</td><td style="color:var(--text-muted);text-decoration:line-through;">' + esc(r.modern) + '</td></tr>';
+        html += '<tr><td class="td-word">' + esc(r.word) + '</td><td>' + esc(r.source) + '</td><td class="td-quote">' + highlightWordsInQuote(r.quote, r.word) + '</td><td class="' + maskCls + '" style="font-weight:700;color:var(--jade);">' + esc(r.ancient) + '</td><td style="color:var(--text-muted);text-decoration:line-through;">' + esc(r.modern) + '</td></tr>';
       });
       html += '</tbody></table></div></div>';
     } else if (state.lexCat === "wordClass") {
@@ -578,7 +680,7 @@
       html += '<div class="table-wrap"><table><thead><tr><th>活用字詞</th><th>活用類型</th><th>出處</th><th>範文原句</th><th>句中精準釋義</th></tr></thead><tbody>';
       (lex.wordClass || []).forEach(function (r) {
         if (!matchFn(r.word + r.type + r.source + r.quote + r.meaning)) return;
-        html += '<tr><td class="td-word">' + esc(r.word) + '</td><td><span class="badge badge-indigo">' + esc(r.type) + '</span></td><td>' + esc(r.source) + '</td><td style="font-family:var(--font-serif);">' + esc(r.quote) + '</td><td class="' + maskCls + '">' + esc(r.meaning) + '</td></tr>';
+        html += '<tr><td class="td-word">' + esc(r.word) + '</td><td><span class="badge badge-indigo">' + esc(r.type) + '</span></td><td>' + esc(r.source) + '</td><td class="td-quote">' + highlightWordsInQuote(r.quote, r.word) + '</td><td class="' + maskCls + '">' + formatMeaning(r.meaning) + '</td></tr>';
       });
       html += '</tbody></table></div></div>';
     } else if (state.lexCat === "functionWords") {
@@ -589,7 +691,7 @@
         html += '<div style="margin-bottom:18px;"><div style="font-family:var(--font-serif);font-size:1.2rem;font-weight:800;color:var(--vermilion);margin-bottom:6px;">虛詞【' + esc(fw.word) + '】</div>';
         html += '<div class="table-wrap"><table><thead><tr><th style="width:280px;">語法功能與解釋</th><th>十二篇經典例句</th></tr></thead><tbody>';
         fw.cases.forEach(function (c) {
-          html += '<tr><td class="' + maskCls + '" style="font-weight:700;">' + esc(c.role) + '</td><td style="font-family:var(--font-serif);">' + esc(c.ex) + '</td></tr>';
+          html += '<tr><td class="' + maskCls + '" style="font-weight:700;">' + esc(c.role) + '</td><td class="td-quote">' + highlightWordsInQuote(c.ex, fw.word) + '</td></tr>';
         });
         html += '</tbody></table></div></div>';
       });
@@ -603,7 +705,7 @@
         html += '  <div class="table-wrap"><table><thead><tr><th style="width:120px;">出處</th><th>範文原句</th><th>語法拆解與標準語譯</th></tr></thead><tbody>';
         sp.examples.forEach(function (ex) {
           if (!matchFn(sp.category + ex.source + ex.quote + ex.explain)) return;
-          html += '<tr><td><span class="badge badge-jade">' + esc(ex.source) + '</span></td><td style="font-family:var(--font-serif);font-weight:700;">' + esc(ex.quote) + '</td><td class="' + maskCls + '">' + esc(ex.explain) + '</td></tr>';
+          html += '<tr><td><span class="badge badge-jade">' + esc(ex.source) + '</span></td><td class="td-quote">' + renderMarked(ex.quote) + '</td><td class="' + maskCls + '">' + esc(ex.explain) + '</td></tr>';
         });
         html += '  </tbody></table></div></div>';
       });
@@ -619,7 +721,7 @@
         html += '  <h3 style="margin:0 0 8px;font-family:var(--font-serif);color:var(--vermilion);">' + esc(cls.num) + ' · ' + esc(cls.title) + '</h3>';
         html += '  <div class="table-wrap"><table><thead><tr><th style="width:150px;">字詞</th><th>原句</th><th>注釋</th><th style="width:110px;">類別</th></tr></thead><tbody>';
         rows.forEach(function (kw) {
-          html += '<tr><td class="td-word">' + esc(kw.word) + '</td><td style="font-family:var(--font-serif);">' + esc(kw.sentence) + '</td><td class="' + maskCls + '">' + esc(kw.meaning) + '</td><td><span class="badge badge-amber">' + esc(kw.type) + '</span></td></tr>';
+          html += '<tr><td class="td-word">' + esc(kw.word) + '</td><td class="td-quote">' + highlightWordsInQuote(kw.sentence, kw.word) + '</td><td class="' + maskCls + '">' + formatMeaning(kw.meaning) + '</td><td><span class="badge badge-amber">' + esc(kw.type) + '</span></td></tr>';
         });
         html += '  </tbody></table></div></div>';
       });
@@ -667,7 +769,7 @@
       html += '  <h3 style="font-size:0.96rem;color:var(--amber);margin:14px 0 8px;">📌 重點文言字詞／語法考核點</h3>';
       html += '  <div class="table-wrap"><table><thead><tr><th style="width:260px;">考核字詞與出處</th><th style="width:220px;">評卷參考答案</th><th>失分陷阱與解題技巧</th></tr></thead><tbody>';
       (p.vocabItems || []).forEach(function (v) {
-        html += '<tr><td class="td-word" style="white-space:normal;">' + esc(v.word) + '</td><td style="font-weight:800;color:var(--jade);">' + esc(v.ans) + '</td><td>' + esc(v.tip) + '</td></tr>';
+        html += '<tr><td>' + renderPastPaperVocab(v.word) + '</td><td style="font-weight:800;color:var(--jade);">' + esc(v.ans) + '</td><td>' + esc(v.tip) + '</td></tr>';
       });
       html += '  </tbody></table></div>';
 
@@ -1012,7 +1114,7 @@
       idx.push({
         cat: "一詞多義",
         title: "文言多義詞：【" + p.word + "】",
-        text: p.usages.map(function (u) { return u.source + " " + u.quote + " " + u.meaning; }).join(" ｜ "),
+        text: stripMarks(p.usages.map(function (u) { return u.source + " " + u.quote + " " + u.meaning; }).join(" ｜ ")),
         action: function () { state.lexCat = "polysemy"; state.lexQuery = p.word; navigateTo("lexicon"); }
       });
     });
@@ -1020,7 +1122,7 @@
       idx.push({
         cat: "古今異義",
         title: "古今異義陷阱：【" + a.word + "】（" + a.source + "）",
-        text: a.quote + " 古義：" + a.ancient + "（誤譯：" + a.modern + "）",
+        text: stripMarks(a.quote + " 古義：" + a.ancient + "（誤譯：" + a.modern + "）"),
         action: function () { state.lexCat = "archaicShift"; state.lexQuery = a.word; navigateTo("lexicon"); }
       });
     });
@@ -1028,7 +1130,7 @@
       idx.push({
         cat: "通假字",
         title: "通假字：【" + l.word + "】通「" + l.loan + "」",
-        text: l.source + " " + l.quote + " — " + l.meaning,
+        text: stripMarks(l.source + " " + l.quote + " — " + l.meaning),
         action: function () { state.lexCat = "loanwords"; state.lexQuery = l.word; navigateTo("lexicon"); }
       });
     });
@@ -1036,7 +1138,7 @@
       idx.push({
         cat: "文言句式",
         title: sp.category,
-        text: sp.rule + " " + sp.examples.map(function (e) { return e.quote + " " + e.explain; }).join(" "),
+        text: stripMarks(sp.rule + " " + sp.examples.map(function (e) { return e.quote + " " + e.explain; }).join(" ")),
         action: function () { state.lexCat = "sentencePatterns"; state.lexQuery = ""; navigateTo("lexicon"); }
       });
     });

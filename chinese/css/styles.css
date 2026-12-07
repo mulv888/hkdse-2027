@@ -985,11 +985,51 @@ tr:hover td {
 }
 
 .td-word {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-weight: 800;
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--vermilion);
   white-space: nowrap;
+}
+
+.td-quote {
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.85;
+  color: var(--text);
+}
+
+/* 原文例句中的目標字詞標粗着重顯示（仿 DSE 卷一字詞題粗體重點標示） */
+.kw-mark {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  color: var(--vermilion);
+  background: var(--vermilion-soft);
+  border-bottom: 2px solid var(--vermilion);
+  padding: 0 3px;
+  margin: 0 1px;
+  border-radius: 3px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.meaning-term {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.pp-vocab-head {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 0.98rem;
+  color: var(--vermilion);
+}
+
+.pp-vocab-ctx {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 0.92rem;
+  color: var(--text);
 }
 
 /* Q&A Accordion / Model Answer Cards */
@@ -1146,6 +1186,14 @@ tr:hover td {
   position: relative;
 }
 
+.mask-meaning.is-masked *,
+.mask-meaning.is-masked .meaning-term,
+.mask-meaning.is-masked .kw-mark {
+  color: transparent !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+
 .mask-meaning.is-masked::after {
   content: "點擊顯示釋義";
   color: var(--text-muted);
@@ -1194,10 +1242,21 @@ tr:hover td {
   font-weight: 700;
 }
 
+.quiz-opt.correct .kw-mark {
+  color: var(--emerald);
+  background: rgba(5, 150, 105, 0.14);
+  border-bottom-color: var(--emerald);
+}
+
 .quiz-opt.wrong {
   background: var(--trap-bg);
   border-color: var(--trap-border);
   color: var(--trap-text);
+}
+
+.quiz-opt.wrong .kw-mark {
+  color: var(--trap-text);
+  border-bottom-color: var(--trap-border);
 }
 
 .dictation-input {
@@ -1315,5 +1374,9 @@ tr:hover td {
   }
   [data-readmode="recite"] .vernacular-box .vernacular-text {
     filter: none !important;
+  }
+  .kw-mark {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

@@ -317,7 +317,7 @@ window.CHI_CLASSICS.push(
       { word: "已", sentence: "學不可以已", meaning: "停止", type: "高頻實詞" },
       { word: "中", sentence: "木直中繩…其曲中規", meaning: "符合、合乎（讀音 zhòng，2023考點）", type: "高頻實詞" },
       { word: "煣／有／暴", sentence: "煣以為輪…雖有槁暴，不復挺者", meaning: "煣：用火烘烤木材使彎曲；「有」通「又」；「暴」通「曝」，曬乾", type: "通假字" },
-      { word: "就／礪", sentence: "金就礪則利", meaning: "金：金屬刀劍（古今異義）；就：接近、湊近；礪：磨刀石", type: "古今異義" },
+      { word: "金／就／礪", sentence: "金就礪則利", meaning: "金：金屬刀劍（古今異義）；就：接近、湊近；礪：磨刀石", type: "古今異義" },
       { word: "參省／知", sentence: "君子博學而日參省乎己，則知明而行無過矣", meaning: "參：多次（或驗察）；省（xǐng）：自我省察；「知」通「智」，智慧", type: "通假字" },
       { word: "須臾／跂", sentence: "不如須臾之所學也；吾嘗跂而望矣", meaning: "須臾：片刻（2019考點）；跂：踮起腳後跟", type: "高頻實詞" },
       { word: "疾／彰", sentence: "聲非加疾也，而聞者彰", meaning: "疾：宏亮、急促、強勁；彰：清楚、明顯", type: "高頻實詞" },

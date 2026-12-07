@@ -17,6 +17,12 @@ window.ChiQuizEngine = (function () {
       .replace(/"/g, "&quot;");
   }
 
+  function formatQuizText(str) {
+    return escapeHtml(str)
+      .replace(/\[\[([^\]]+)\]\]/g, '<strong class="kw-mark">$1</strong>')
+      .replace(/\{\{([^\}]+)\}\}/g, '<strong>$1</strong>');
+  }
+
   function normalizeText(s) {
     return String(s || "")
       .replace(/[\s，。、；：！？「」『』（）()·・,.;:!?]/g, "")
@@ -79,14 +85,14 @@ window.ChiQuizEngine = (function () {
             : '<span class="badge badge-vermilion">✗ 答錯</span>';
         }
         html += '  </div>';
-        html += '  <div style="font-weight:700;font-size:1rem;margin-bottom:10px;">' + escapeHtml(q.q) + '</div>';
+        html += '  <div style="font-weight:700;font-size:1rem;margin-bottom:10px;">' + formatQuizText(q.q) + '</div>';
         q.opts.forEach(function (opt, oIdx) {
           var cls = "quiz-opt";
           if (isAnswered) {
             if (oIdx === q.ans) cls += " correct";
             else if (oIdx === picked && picked !== q.ans) cls += " wrong";
           }
-          html += '<button class="' + cls + '" data-qid="' + escapeHtml(q.id) + '" data-oidx="' + oIdx + '" ' + (isAnswered ? "disabled" : "") + '>' + escapeHtml(opt) + '</button>';
+          html += '<button class="' + cls + '" data-qid="' + escapeHtml(q.id) + '" data-oidx="' + oIdx + '" ' + (isAnswered ? "disabled" : "") + '><span>' + formatQuizText(opt) + '</span></button>';
         });
         if (isAnswered) {
           html += '<div class="callout callout-info" style="margin-top:12px;margin-bottom:0;">';
