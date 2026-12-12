@@ -61,7 +61,17 @@ Every machine-code instruction executes through four repeating stages synchronis
 4. **Store / Write-Back (寫回儲存):**
    - The **ALU** writes the result into the **Accumulator (ACC)**, or (for a `STORE` instruction) copies the destination address to `MAR`, data to `MDR`, and issues a `WRITE` signal on the Control Bus to save it into RAM.
 
-> **Pipelining (管線處理):** Modern CPUs overlap stages of consecutive instructions like a factory assembly line — while Instruction 1 is being **Executed**, Instruction 2 is being **Decoded**, and Instruction 3 is being **Fetched** — dramatically boosting instruction throughput!
+#### Common Assembly / Machine-Code Instruction Set (常見組合語言助記符 — Exam Trace Reference)
+| Mnemonic | Meaning | Register / Memory Effect |
+| :--- | :--- | :--- |
+| **`LOAD addr`** | Load value from RAM into ACC | `ACC ← Memory[addr]` |
+| **`STORE addr`** | Store ACC value into RAM | `Memory[addr] ← ACC` |
+| **`ADD addr` / `SUB addr`** | Add / Subtract RAM value with ACC | `ACC ← ACC ± Memory[addr]` |
+| **`JMP addr` (`BRA`)** | Unconditional Jump / Branch | `PC ← addr` |
+| **`BRZ addr` / `BRP addr`** | Branch if `ACC == 0` / if `ACC >= 0` | Conditional `PC ← addr` (implements `if` & loops!) |
+| **`INP` / `OUT` / `HLT`** | Input to ACC / Output ACC / Halt CPU | I/O transfer or stop program |
+
+> **Pipelining (管線處理) & Complementary Hardware:** Modern CPUs overlap stages of consecutive instructions like a factory assembly line (fetching Instruction 3 while decoding Instruction 2 and executing Instruction 1). Meanwhile, the **Motherboard (主機板)** links the CPU, RAM, and **Chipset (晶片組)**, a **CMOS Battery (CMOS 電池)** preserves real-time clock & BIOS settings when powered off, and a **GPU (Graphics Processing Unit, 圖形處理器)** uses thousands of small parallel cores to accelerate 3D graphics rendering, video encoding, and AI/machine-learning matrix math!
 
 ### 1.5 Five Key Factors Affecting CPU Performance (影響 CPU 效能五大因素)
 
@@ -138,6 +148,9 @@ Every machine-code instruction executes through four repeating stages synchronis
   - **Inkjet Printer (噴墨打印機):** Sprays liquid ink droplets; **cheap upfront, vivid photo quality**, slower, expensive ink cartridges, ink smears if wet.
   - **Thermal Printer (熱感打印機):** Heats special coated paper without ink/toner; compact and fast (POS receipts, shipping labels), fades over time.
   - **3D Printer (三維打印機):** Additive manufacturing laying melted filament/resin layer-by-layer (prototyping, medical models).
+- **Display & Touchscreen Technologies (顯示器與觸控屏規格):**
+  - **Monitor Key Specs:** **Resolution** (e.g., `1920×1080` Full HD, `3840×2160` 4K), **Refresh Rate (更新率, Hz — 60/120/144 Hz)** for smooth motion, **Response Time (反應時間, ms)** to prevent ghosting, **Aspect Ratio** (`16:9`), and **Panel Type**: **OLED (Organic LED)** offers self-lit pixels (true blacks, infinite contrast, thin/flexible, risk of burn-in) vs. **LCD/LED** (uses backlight, cheaper, durable, lower contrast).
+  - **Touchscreens:** **Capacitive (電容式 — smartphones/tablets)** detects human finger's electrical conductivity → supports **multi-touch**, sharp glass, fails with thick gloves; **Resistive (電阻式 — legacy POS/ATMs)** detects physical pressure between two layers → works with stylus/gloves, cheap, single-touch only.
 - **Common Interfaces / Ports:** **USB-C / USB 3.x** (universal data + power delivery), **Thunderbolt** (ultra-high-speed data + video), **HDMI / DisplayPort** (digital HD audio+video), **RJ-45 Ethernet** (wired LAN), **Bluetooth** (short-range low-power PAN peripherals).
 - **Serial vs. Parallel Data Transmission (序列傳輸 vs. 並行傳輸):**
   - **Serial (序列):** Sends **1 bit at a time** over a single wire/pair (e.g., USB, SATA, PCIe, Ethernet). Reliable over long distances and at **ultra-high clock speeds** because it avoids **Data Skew (數據偏移 — bits arriving out of sync)** and **Crosstalk (串擾)**.
@@ -180,13 +193,22 @@ Every machine-code instruction executes through four repeating stages synchronis
 
 ## B4. System Software & Application Software (系統軟件與應用軟件)
 
-### 4.1 Operating System (OS, 作業系統) — Six Core Functions
-1. **Process Management & Scheduling (行程管理與排程):** Allocates CPU time slices among running programs to achieve **Multitasking (多工處理)**; manages process states (Ready, Running, Waiting).
+### 4.1 Operating System (OS, 作業系統) — Six Core Functions & Process States
+1. **Process Management & Scheduling (行程管理與排程):** Allocates CPU time slices among running programs to achieve **Multitasking (多工處理)**; performs **Context Switching (上下文切換)** across process states (**New → Ready → Running ↔ Waiting/Blocked → Terminated**).
+   - *Key Distinction:* **Multitasking (多工)** = OS rapidly switches 1+ CPU cores among multiple programs; **Multithreading (多執行緒)** = one program runs multiple concurrent threads (e.g., browser rendering + downloading); **Multiprocessing (多處理器並行)** = using multiple physical CPU cores simultaneously!
 2. **Memory Management (記憶體管理):** Allocates and frees RAM blocks for active processes, prevents one app from overwriting another's memory, and manages **Virtual Memory**.
 3. **File Management (檔案管理):** Organises hierarchical folders/directories, file naming, read/write permissions, and tracks physical storage allocation on SSD/HDD.
 4. **Device / I/O Management (裝置管理):** Communicates with hardware peripherals via **Device Drivers (驅動程式)**, manages interrupts, buffers, and print **spooling**.
 5. **User Interface (用戶介面):** Provides interaction via **GUI (Graphical User Interface, 圖形介面 — WIMP: Windows, Icons, Menus, Pointer)** (intuitive, beginner-friendly, uses more RAM/CPU) or **CLI (Command-Line Interface, 命令列介面)** (text commands, low resource usage, fast & scriptable for experts/admins), plus Touch/Voice UI.
 6. **Security & Account Management (保安與帳戶管理):** User authentication (passwords/biometrics), access privileges (Admin vs. Standard user), and file encryption.
+
+#### Classic Paper 1 Scenario — Diagnosing Hardware Bottlenecks & Upgrade Decisions
+| Observed Symptom | Root Hardware Bottleneck | Most Effective Upgrade |
+| :--- | :--- | :--- |
+| Severe lag & constant disk noise when opening 20 browser tabs + Photoshop | **Insufficient physical RAM** (causing Virtual Memory **Thrashing**) | **Add more RAM** (e.g., 8 GB → 16/32 GB) |
+| Slow OS boot-up & slow loading of large files/games on an older PC | Slow mechanical **HDD** (seek time + rotational latency) | **Upgrade HDD to NVMe/SATA SSD** |
+| Slow 3D gaming FPS, choppy 4K video editing, or slow AI rendering | Underpowered integrated graphics | **Install a dedicated GPU** |
+| Slow batch video encoding / compiling huge codebases with CPU at 100% | Limited CPU cores / clock speed | **Upgrade to faster multi-core CPU** |
 
 ### 4.2 Utility Programs (公用程式) & Device Drivers (驅動程式)
 - **Device Driver (驅動程式):** Translates generic OS commands into hardware-specific control instructions for a particular device (e.g., printer, GPU, network card).

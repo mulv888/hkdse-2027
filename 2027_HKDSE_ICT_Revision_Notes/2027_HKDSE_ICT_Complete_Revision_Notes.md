@@ -1,17 +1,20 @@
-# 2027 HKDSE ICT Complete Revision Notes (Paper 1 Books A–E + Paper 2 Electives A & C)
+# 2027 HKDSE ICT Complete Revision Notes (Paper 1 Books A1–A2, B, C1–C2, D1–D2, E + Paper 2 Electives A & C)
 
-> **Complete English Revision Guide with Official Abbreviations, Traditional Chinese Key-Term Annotations & 12 Vector Technical Diagrams**  
-> Aligned with the **Revised HKDSE ICT Curriculum (2025–2027 Cohorts)** — Paper 1 Compulsory Part (**Books A to E**) + Paper 2 Elective Part (**Elective A: Databases** & **Elective C: Algorithm and Programming**).
+> **Complete English Revision Guide with Official Abbreviations, Traditional Chinese Key-Term Annotations & 14 Vector Technical Diagrams**  
+> Aligned strictly with the **Revised HKDSE ICT Curriculum (2025–2027 Cohorts)** — **8 Compulsory Textbook Volumes (A1, A2, B, C1, C2, D1, D2, E)** + **2 Paper 2 Electives (Elective A: Databases & Elective C: Algorithm and Programming)**.
 
 ## Quick Contents
 
-| Part | Module / Volume | Key Diagrams |
+| Part | Textbook Volume / Module | Key Diagrams |
 | :--- | :--- | :--- |
 | **00** | Syllabus Overview & Master A–Z Acronym Index | Exam Structure & Command Words |
-| **Book A** | Paper 1 · Information Processing (資訊處理) | IPO & Validation (`01`), Two's Complement & Multimedia (`02`) |
-| **Book B** | Paper 1 · Computer System Fundamentals (電腦系統基礎) | **CPU & System Buses (`03`)**, **Fetch–Decode–Execute (`04`)**, Memory/RAID (`05`), Logic Gates & OS (`06`) |
-| **Book C** | Paper 1 · Internet and its Applications (互聯網及其應用) | Topologies & Packet Switching (`07`), Encryption, Digital Signature & CSS Box Model (`08`) |
-| **Book D** | Paper 1 · Computational Thinking & Programming (計算思維與程式編寫) | CT Pillars, Flowchart Symbols & Control Structures (`09`) |
+| **Book A1** | Paper 1 · Information Processing I (資訊處理 一) | IPO & Validation (`01`), Two's Complement & Multimedia (`02`), Parity Check (`13`) |
+| **Book A2** | Paper 1 · Information Processing II (資訊處理 二) | Cell Referencing, VLOOKUP & Error Codes (`13`) |
+| **Book B** | Paper 1 · Computer System Fundamentals (電腦系統基礎) | **CPU & Buses (`03`)**, **Fetch–Decode–Execute (`04`)**, Memory/RAID (`05`), Logic Gates & OS (`06`) |
+| **Book C1** | Paper 1 · Internet & Applications I (互聯網及其應用 一) | Topologies & Packet Switching (`07`), IPv4 Subnet Masking (`14`) |
+| **Book C2** | Paper 1 · Internet & Applications II (互聯網及其應用 二) | Encryption, Digital Signature & CSS Box Model (`08`), Firewall/DMZ/Proxy/WPA3 (`14`) |
+| **Book D1** | Paper 1 · Computational Thinking & Programming I (計算思維與程式編寫 一) | CT Pillars, Flowchart Symbols & Control Structures (`09`) |
+| **Book D2** | Paper 1 · Computational Thinking & Programming II (計算思維與程式編寫 二) | 1D & Parallel Arrays, Core Algorithms, Modularity & Testing |
 | **Book E** | Paper 1 · Social Implications (社會影響) | Ergonomics, HK PDPO (DPP1–6) & Creative Commons (`10`) |
 | **Elective A** | Paper 2 · Databases (數據庫) | ER Diagram M:N Resolution, 1NF→3NF & SQL JOINs (`11`) |
 | **Elective C** | Paper 2 · Algorithm and Programming (演算法與程式編寫) | Stack, Circular Queue, Linked List, Merge Sort & Big-O (`12`) |
@@ -40,17 +43,22 @@ Under the revised **HKDSE ICT** framework (2025–2027 cohorts), candidates take
 
 ---
 
-## 2. Content Roadmap (Book A – Book E + Electives A & C)
+## 2. Complete Textbook-Aligned Roadmap (Books A1–A2, B, C1–C2, D1–D2, E + Electives A & C)
+
+Structured strictly to match the **8 Compulsory HKDSE ICT Textbook Volumes** (A1, A2, B, C1, C2, D1, D2, E) plus **2 Paper 2 Electives** (Elective A & Elective C):
 
 | Volume | Module / Paper | High-Yield Exam Focus | Included Diagrams |
 | :--- | :--- | :--- | :--- |
-| **[Book A](01_Book_A_Information_Processing.md)** | Paper 1 · **Information Processing** (資訊處理) | IPO cycle, Batch vs Real-Time, 9 Validation checks, Mod-11 Check Digit, Number Systems, 8-bit Two's Complement & Overflow, ASCII/Big5/GB/Unicode, Bitmap/Audio/Video file sizes, Spreadsheets (`VLOOKUP`, `IF`, `SUMIF`, Pivot Tables), Core single-table SQL | `01_ipo_and_data_validation.svg`<br>`02_twos_complement_and_multimedia.svg` |
-| **[Book B](02_Book_B_Computer_System_Fundamentals.md)** | Paper 1 · **Computer System Fundamentals** (電腦系統基礎) | Von Neumann Architecture, CPU internals (`CU`, `ALU`, `PC`, `IR`, `MAR`, `MDR`, `ACC`), System Buses, Fetch–Decode–Execute–Store cycle, Memory Hierarchy, RAM vs ROM, Virtual Memory & Thrashing, HDD vs SSD, RAID, I/O & Serial/Parallel, Logic Gates, OS functions, Compiler vs Interpreter | `03_cpu_architecture_and_buses.svg`<br>`04_cpu_fetch_decode_execute_cycle.svg`<br>`05_memory_hierarchy_and_virtual_memory.svg`<br>`06_logic_gates_and_os_architecture.svg` |
-| **[Book C](03_Book_C_Internet_and_its_Applications.md)** | Paper 1 · **Internet and its Applications** (互聯網及其應用) | LAN/WAN/WLAN/VPN, Topologies, Switch vs Router vs Modem, Packet Switching, TCP/IP 4-layer model, TCP vs UDP, IPv4/IPv6, DHCP, NAT, DNS, HTTP/HTTPS, Email (SMTP/POP3/IMAP), Cloud (IaaS/PaaS/SaaS), HTML5 & CSS Box Model, Accessibility, CIA Triad, Malware/Attacks, Encryption, Digital Signature & CA | `07_network_topologies_and_packet_switching.svg`<br>`08_cybersecurity_encryption_and_digital_signature.svg` |
-| **[Book D](04_Book_D_Computational_Thinking_and_Programming.md)** | Paper 1 · **Computational Thinking and Programming** (計算思維與程式編寫) | 4 Pillars of Computational Thinking, Top-down Modular Design, Flowcharts & Pseudocode, Sequence/Selection/Iteration (Pre-test vs Post-test), Dry-run Trace Tables, Python (types, operators, slicing, 1D lists, frequency counting, functions, scope), Errors & Normal/Boundary/Abnormal Test Data | `09_flowchart_symbols_and_control_structures.svg` |
-| **[Book E](05_Book_E_Social_Implications.md)** | Paper 1 · **Social Implications** (社會影響) | Digital Divide, Emerging Tech (GenAI, Deepfakes, Algorithmic Bias, Big Data, Blockchain, Smart City), Ergonomics (RSI, CTS, CVS, 20-20-20 rule), Green Computing & E-Waste, IP (Copyright, Fair Dealing, Creative Commons, OSS vs Proprietary), HK **PDPO** (DPP1–DPP6), Computer Crimes & Cyber Ethics | `10_ergonomics_and_pdpo_framework.svg` |
-| **[Elective A](06_Elective_A_Databases.md)** | Paper 2 · **Databases** (數據庫) | DBMS vs File Systems, Keys (PK/FK/Candidate/Composite), Integrity Constraints, ACID, ER Diagrams (1:1, 1:M, M:N Junction Table), Normalisation (**UNF → 1NF → 2NF → 3NF**), Full **SQL** (DDL, DML, `JOIN`, `GROUP BY`, `HAVING`, Subqueries, `UNION`, Views, Indexes), OLTP vs OLAP, Data Warehousing, Data Mining & NoSQL | `11_er_diagram_and_normalisation_3nf.svg` |
-| **[Elective C](07_Elective_C_Algorithm_and_Programming.md)** | Paper 2 · **Algorithm and Programming** (演算法與程式編寫) | 2D Arrays (shallow-copy trap), Pass-by-Value vs Pass-by-Reference, Recursion, Text/CSV File Handling, Linear Data Structures (**Stack**, **Circular Queue**, **Linked List** `data[]`/`next[]`), **Linear & Binary Search**, **Bubble / Insertion / Selection / Merge Sort**, **Big-O Complexity**, Event-Driven Programming & Software Testing | `12_data_structures_and_algorithms.svg` |
+| **[Book A1](01a_Book_A1_Information_Processing_Part1.md)** | Paper 1 · **Information Processing I** (資訊處理 一) | IPO cycle, Batch vs Real-Time, File Access, Auto-Capture (RFID/NFC/QR/OCR/OMR/MICR), Validation vs Verification, 9 Checks, **Mod-11 Check Digit**, **1D & 2D Parity Check**, Binary/Hex, **8-bit Two's Complement & Overflow**, ASCII/Big5/HKSCS/UTF-8 byte math, **Chinese Input Methods**, Bitmap/Vector, Audio/Video file size & Codec vs Container, Lossless vs Lossy | `01_ipo_and_data_validation.svg`<br>`02_twos_complement_and_multimedia.svg`<br>`13_book_a2_spreadsheets_and_parity.svg` |
+| **[Book A2](01b_Book_A2_Information_Processing_Part2.md)** | Paper 1 · **Information Processing II** (資訊處理 二) | Complete Spreadsheets (Relative/Absolute/Mixed refs, **7 Error Codes `#DIV/0!`–`#####`**, all HKEAA functions incl. `VLOOKUP TRUE/FALSE`, `INDEX/MATCH`, `SUMIFS`, `IFERROR`, `RANK`, Conditional Formatting, Multi-level Sort, Auto/Advanced Filter, **Pivot Tables**, Goal Seek, Charts) + Compulsory DBMS (**Tables, Forms, QBE Queries, Reports**, Paper 1 SQL, CSV/JSON/XML) | `13_book_a2_spreadsheets_and_parity.svg` |
+| **[Book B](02_Book_B_Computer_System_Fundamentals.md)** | Paper 1 · **Computer System Fundamentals** (電腦系統基礎) | Von Neumann Architecture, CPU internals (`CU`, `ALU`, `PC`, `IR`, `MAR`, `MDR`, `ACC`, `Cache`), GPU/Motherboard/CMOS, System Buses, **Fetch–Decode–Execute–Store cycle** & Assembly mnemonics, Memory Hierarchy, RAM/ROM, BIOS/POST/Bootstrap, Virtual Memory & Thrashing, HDD vs SSD, RAID 0/1/5, Backup types, Displays/Touchscreens, Serial/Parallel, Logic Gates, OS Process States, Compiler vs Interpreter & Hardware Upgrade Diagnostics | `03_cpu_architecture_and_buses.svg`<br>`04_cpu_fetch_decode_execute_cycle.svg`<br>`05_memory_hierarchy_and_virtual_memory.svg`<br>`06_logic_gates_and_os_architecture.svg` |
+| **[Book C1](03a_Book_C1_Networking_and_Internet_Basics.md)** | Paper 1 · **Internet & Applications I** (互聯網及其應用 一) | PAN/LAN/WLAN/MAN/WAN/VPN, Client-Server vs P2P, Topologies, Guided/Unguided Media, Switch vs Hub vs Router vs Modem vs **Proxy Server**, Broadband (FTTH/ADSL/5G), Packet Switching, TCP/IP & OSI, TCP vs UDP, **IPv4 Subnet Masking (Bitwise AND)**, Private IPs/DHCP/NAT/IPv6, DNS/TLD/URL, Email (`SMTP`/`POP3`/`IMAP`), Cookies, Streaming vs Downloading, CDN, Search Engines, Cloud (`IaaS`/`PaaS`/`SaaS`), E-Commerce (`B2C`/`B2B`/`C2C`/`O2O`) | `07_network_topologies_and_packet_switching.svg`<br>`14_book_c_subnetting_and_wifi_security.svg` |
+| **[Book C2](03b_Book_C2_Web_Authoring_and_Internet_Security.md)** | Paper 1 · **Internet & Applications II** (互聯網及其應用 二) | Complete **HTML5** (semantic tags, links/`mailto:`, tables, `GET`/`POST` forms, `<audio>`/`<video>`), **CSS Box Model**, **Responsive Web Design (RWD / `@media`)**, Client vs Server Scripting, WCAG Accessibility + Full **Internet Security**: CIA Triad, **Wi-Fi (`WEP`/`WPA2`/`WPA3`, MAC Filtering)**, **Firewall / DMZ / IDS / IPS**, Malware & Cyber Attacks, MFA & Biometrics (**FAR vs FRR**), Salted Hashing, Symmetric vs Asymmetric Encryption, **Digital Signature, CA Digital Certificate & HTTPS TLS Handshake** | `08_cybersecurity_encryption_and_digital_signature.svg`<br>`14_book_c_subnetting_and_wifi_security.svg` |
+| **[Book D1](04a_Book_D1_Computational_Thinking_and_Core_Programming.md)** | Paper 1 · **Computational Thinking & Programming I** (計算思維與程式編寫 一) | 4 Pillars of CT, IPO Charts, Flowcharts & **Official HKEAA Pseudocode (`DIV`/`MOD`/`CASE OF`/`REPEAT...UNTIL`)**, Data Types, `input()` cast trap, Operator Precedence, Short-Circuit & De Morgan's Laws, Pre-test vs Post-test Loops, **Nested Loops & Iteration Counting**, Sentinel/Flag/Accumulator Patterns, Dry-Run Trace Tables, Core **Python String & `ord()`/`chr()` ASCII Coding** | `09_flowchart_symbols_and_control_structures.svg` |
+| **[Book D2](04b_Book_D2_Modular_Programming_Arrays_and_Testing.md)** | Paper 1 · **Computational Thinking & Programming II** (計算思維與程式編寫 二) | **1D Arrays & Parallel Arrays**, **6 Core Paper 1 Array Algorithms** (Max/Min, Frequency Tally, **Linear Search**, Swap, In-Place Reverse, Palindrome), Top-Down Modular Design & Structure Charts, **Functions vs Procedures**, `return` vs `print`, Local vs Global Scope, `math`/`random`, **Syntax/Runtime/Logic Errors**, **Normal/Boundary/Abnormal Test Data**, IDE Debugging & Paper 1 vs Elective C Boundary Map | `09_flowchart_symbols_and_control_structures.svg` |
+| **[Book E](05_Book_E_Social_Implications.md)** | Paper 1 · **Social Implications** (社會影響) | Digital Divide, **Emerging Tech** (GenAI, Deepfakes, Algorithmic Bias, Big Data 5Vs, Blockchain, **HK Smart City: iAM Smart, eHealth, FPS, HKeToll, Open Data**), **Assistive Tech**, Ergonomics (RSI/CTS/CVS/20-20-20), Green Computing & E-Waste, IP (Copyright 50 yrs, DRM, Fair Dealing, Creative Commons, EULA/OSS), **HK PDPO (DPP1–DPP6)**, Digital Footprint, Echo Chambers & Computer Crimes | `10_ergonomics_and_pdpo_framework.svg` |
+| **[Elective A](06_Elective_A_Databases.md)** | Paper 2 · **Databases** (選修 A：數據庫) | DBMS & 3-Schema, 6 Key Types, Integrity Constraints & ACID, ER Diagrams (`1:1`, `1:M`, `M:N` Junction Table), **UNF → 1NF → 2NF → 3NF** Worked Case Study, Full **SQL** (DDL, DML, 3-Table `JOIN`, `LEFT JOIN IS NULL`, `GROUP BY`/`HAVING`, Subqueries, `UNION`, Views, Indexes), OLTP vs OLAP, Data Warehouse (ETL), Data Mining & NoSQL | `11_er_diagram_and_normalisation_3nf.svg` |
+| **[Elective C](07_Elective_C_Algorithm_and_Programming.md)** | Paper 2 · **Algorithm and Programming** (選修 C：演算法與程式編寫) | 2D Arrays (shallow-copy trap), Pass-by-Value vs Reference, Recursion, Text/CSV File Handling, **Stack (LIFO)**, **Circular Queue (`(rear+1)%MAX`)**, **Singly Linked List (`data[]`/`next[]`)**, **Binary Search**, **Bubble/Insertion/Selection/Merge Sort**, **Big-O Complexity**, Event-Driven Programming, SDLC, Testing (Unit/Integration/System/UAT, Black/White-Box) & Cutover | `12_data_structures_and_algorithms.svg` |
 
 ---
 
@@ -104,24 +112,30 @@ Every high-frequency acronym tested in **2027 HKDSE ICT** across Paper 1 and Pap
 | **DBMS** | Database Management System | 數據庫管理系統 | Book A / EA |
 | **DDL / DML / DQL** | Data Definition / Manipulation / Query Language | 數據定義／操作／查詢語言 | Elective A |
 | **DDoS / DoS** | Distributed Denial-of-Service / Denial-of-Service | 分散式阻斷服務攻擊／阻斷服務攻擊 | Book C |
-| **DHCP** | Dynamic Host Configuration Protocol | 動態主機組態協定 | Book C |
-| **DNS** | Domain Name System | 域名系統 | Book C |
-| **DPI / PPI** | Dots Per Inch / Pixels Per Inch | 每吋點數／每吋像素數 | Book A |
+| **DHCP** | Dynamic Host Configuration Protocol | 動態主機組態協定 | Book C1 |
+| **DMZ** | Demilitarised Zone | 非軍事區（網絡安全隔離區） | Book C2 |
+| **DNS** | Domain Name System | 域名系統 | Book C1 |
+| **DPI / PPI** | Dots Per Inch / Pixels Per Inch | 每吋點數／每吋像素數 | Book A1 |
 | **DPP** | Data Protection Principle (under Hong Kong PDPO) | 保障資料原則（《私隱條例》） | Book E |
 | **DRAM / SRAM** | Dynamic RAM / Static RAM | 動態／靜態隨機存取記憶體 | Book B |
+| **DRM** | Digital Rights Management | 數碼版權管理 | Book E |
 | **EEPROM** | Electrically Erasable Programmable Read-Only Memory | 電子抹除式可複寫唯讀記憶體 | Book B |
 | **EOF** | End of File | 檔案結尾 | Elective C |
 | **ER / ERD** | Entity-Relationship / Entity-Relationship Diagram | 實體關係／實體關係圖 | Elective A |
 | **ETL** | Extract, Transform, Load | 擷取、轉換與載入（數據倉庫） | Elective A |
+| **EULA** | End-User Licence Agreement | 最終用戶授權協議 | Book E |
+| **FAR / FRR** | False Acceptance Rate / False Rejection Rate | 錯誤接受率／錯誤拒絕率（生物特徵） | Book C2 |
 | **FD** | Functional Dependency | 函數依賴 | Elective A |
 | **FIFO / LIFO** | First-In, First-Out / Last-In, First-Out | 先入先出（佇列）／後入先出（堆疊） | Elective C |
-| **FK / PK** | Foreign Key / Primary Key | 外鍵／主鍵 | Book A / EA |
-| **FPS** | Frames Per Second | 每秒影格數 | Book A |
-| **FTP / SFTP** | File Transfer Protocol / SSH File Transfer Protocol | 檔案傳輸協定／安全檔案傳輸協定 | Book C |
-| **GIGO** | Garbage In, Garbage Out | 垃圾進，垃圾出 | Book A |
+| **FK / PK** | Foreign Key / Primary Key | 外鍵／主鍵 | Book A2 / EA |
+| **FPS** | Frames Per Second *(Video)* / Faster Payment System *(HK)* | 每秒影格數／轉數快 | Book A1 / E |
+| **FTP / SFTP** | File Transfer Protocol / SSH File Transfer Protocol | 檔案傳輸協定／安全檔案傳輸協定 | Book C1 |
+| **FTTH** | Fibre-to-the-Home | 光纖入屋 | Book C1 |
+| **GIGO** | Garbage In, Garbage Out | 垃圾進，垃圾出 | Book A1 |
 | **GPU** | Graphics Processing Unit | 圖形處理器 | Book B |
 | **HDD / SSD** | Hard Disk Drive / Solid-State Drive | 機械硬碟／固態硬碟 | Book B |
 | **HDMI** | High-Definition Multimedia Interface | 高畫質多媒體介面 | Book B |
+| **HKSCS** | Hong Kong Supplementary Character Set | 香港增補字符集 | Book A1 |
 | **HTML** | HyperText Markup Language | 超文本標記語言 | Book C |
 | **HTTP / HTTPS** | HyperText Transfer Protocol (Secure) | 超文本傳輸協定（安全版） | Book C |
 | **IaaS / PaaS / SaaS** | Infrastructure / Platform / Software as a Service | 基礎設施／平台／軟件即服務 | Book C |
@@ -153,14 +167,16 @@ Every high-frequency acronym tested in **2027 HKDSE ICT** across Paper 1 and Pap
 | **PCM** | Pulse-Code Modulation | 脈衝編碼調變 | Book A |
 | **PDPO** | Personal Data (Privacy) Ordinance *(Hong Kong)* | 《個人資料（私隱）條例》 | Book E |
 | **POST** | Power-On Self-Test | 開機自檢 | Book B |
-| **QR Code** | Quick Response Code | 二維碼 | Book A |
+| **QBE** | Query-by-Example | 範例查詢 | Book A2 |
+| **QR Code** | Quick Response Code | 二維碼 | Book A1 |
 | **RAID** | Redundant Array of Independent Disks | 獨立磁碟冗餘陣列 | Book B |
 | **RAM / ROM** | Random Access Memory / Read-Only Memory | 隨機存取記憶體／唯讀記憶體 | Book B |
 | **RDBMS** | Relational Database Management System | 關聯式數據庫管理系統 | Elective A |
-| **RGB** | Red, Green, Blue (Additive Colour Model) | 紅綠藍三原色模型 | Book A |
-| **RLE** | Run-Length Encoding | 行程長度編碼（無損壓縮） | Book A |
-| **RSA** | Rivest–Shamir–Adleman (Asymmetric Encryption) | RSA 非對稱加密演算法 | Book C |
+| **RGB** | Red, Green, Blue (Additive Colour Model) | 紅綠藍三原色模型 | Book A1 |
+| **RLE** | Run-Length Encoding | 行程長度編碼（無損壓縮） | Book A1 |
+| **RSA** | Rivest–Shamir–Adleman (Asymmetric Encryption) | RSA 非對稱加密演算法 | Book C2 |
 | **RSI** | Repetitive Strain Injury | 重複性勞損 | Book E |
+| **RWD** | Responsive Web Design | 響應式網頁設計 | Book C2 |
 | **SDLC** | Software Development Life Cycle | 軟件開發生命週期 | Elective C |
 | **SEO** | Search Engine Optimisation | 搜尋引擎優化 | Book C |
 | **SHA** | Secure Hash Algorithm | 安全雜湊演算法 | Book C |
@@ -179,311 +195,387 @@ Every high-frequency acronym tested in **2027 HKDSE ICT** across Paper 1 and Pap
 | **VoIP** | Voice over Internet Protocol | 互聯網語音協定（網絡電話） | Book C |
 | **VPN** | Virtual Private Network | 虛擬私人網絡 | Book C |
 | **WAP / WLAN** | Wireless Access Point / Wireless Local Area Network | 無線存取點／無線區域網絡 | Book C |
-| **WCAG** | Web Content Accessibility Guidelines | 無障礙網頁內容指引 | Book C |
-| **WWW** | World Wide Web | 萬維網 | Book C |
-| **XSS** | Cross-Site Scripting | 跨站腳本攻擊 | Book C |
+| **WCAG** | Web Content Accessibility Guidelines | 無障礙網頁內容指引 | Book C2 |
+| **WEP / WPA2 / WPA3** | Wired Equivalent Privacy / Wi-Fi Protected Access 2 & 3 | 無線網絡加密協定（WEP 已淘汰；WPA3 最強） | Book C2 |
+| **WWW** | World Wide Web | 萬維網 | Book C1 |
+| **XSS** | Cross-Site Scripting | 跨站腳本攻擊 | Book C2 |
 
 ---
 
-# Book A: Information Processing (資訊處理)
+# Book A1: Information Processing I — Data Organisation, Control & Representation (資訊處理 一)
 
-> **Paper 1 Compulsory Module A** — Covers how raw data is collected, organised, validated, represented digitally (numbers, text, images, audio, video), compressed, and analysed using spreadsheets and basic databases.
+> **Paper 1 Compulsory Module A (Volume 1 of 2)** — Covers **Introduction to Information Processing & IPO Cycle**, **Data Organisation & File Access**, **Data Control (Validation, Verification, Check Digits & Parity Bits)**, **Number Systems & Two's Complement**, **Character Encodings & Chinese Input Methods**, and **Multimedia Representation & Compression**.
 
 ---
 
-## A1. Introduction to Information Processing & IPO Cycle
+## A1.1 Introduction to Information Processing & IPO Cycle
 
-### 1.1 Data vs. Information vs. Knowledge
+### 1. Data vs. Information vs. Knowledge
 
-| Concept | Definition | Example |
+| Concept | Definition | Concrete Example |
 | :--- | :--- | :--- |
-| **Data (數據)** | Raw, unorganised facts, figures, or symbols without context or meaning on their own. | `85`, `92`, `78`, `6A` |
-| **Information (資訊)** | Processed, organised, and structured data that carries meaning and supports decision-making. | "Class 6A's mean ICT score is `85.0`, which is 7 marks above the form average." |
-| **Knowledge (知識)** | Insights, rules, and understanding derived by applying experience and judgement to information. | "Students in 6A have mastered Paper 1 theory and should focus next on Elective C tracing." |
+| **Data (數據)** | Raw, unorganised facts, figures, or symbols with no context or meaning on their own. | `85`, `92`, `78`, `6A` |
+| **Information (資訊)** | Processed, organised, and structured data that carries meaning and supports decision-making. | "Class 6A's mean ICT score is `85.0`, 7 marks above the form average." |
+| **Knowledge (知識)** | Insights, rules, and actionable judgement derived from experience and interpreting information. | "Class 6A has mastered Book A1 calculations and should allocate extra time to SQL joins." |
 
-### 1.2 The Input–Process–Output (IPO, 輸入–處理–輸出) Cycle
+### 2. Components of an Information System (IS, 資訊系統) & The IPO Cycle
 
-![Book A: IPO Cycle, Data Hierarchy, and Validation vs Verification](images/01_ipo_and_data_validation.svg)
+![Book A1: IPO Cycle, Data Hierarchy, and Validation vs Verification](images/01_ipo_and_data_validation.svg)
 
-An **Information System (IS, 資訊系統)** executes seven information processing stages across the **IPO Cycle**:
-1. **Collection (收集):** Capturing raw data via manual input or automatic sensors/scanners.
-2. **Organisation (組織):** Structuring data into fields, records, and tables; removing duplicates.
-3. **Storage (儲存):** Saving data and programs in primary or secondary storage for retrieval.
-4. **Processing (處理):** Sorting, calculating, filtering, validating, and transforming data into information.
-5. **Analysis (分析):** Discovering patterns, summaries, and trends (e.g., via Pivot Tables or SQL queries).
-6. **Transmission (傳輸):** Sending data/information across networks (LAN/Internet).
-7. **Presentation (展示):** Displaying results clearly via reports, charts, dashboards, or audio-visual output.
+An **Information System (IS, 資訊系統)** integrates five elements: **Purposes (目的)**, **Data (數據)**, **Processes (流程)**, **Technologies (Hardware/Software)**, and **Personnel (人員)** across **seven processing stages**:
+1. **Collection (收集):** Capturing raw data via manual input or automatic capture devices.
+2. **Organisation (組織):** Structuring raw inputs into fields, records, and tables; removing duplicates.
+3. **Storage (儲存):** Saving data/programs into primary or secondary storage.
+4. **Processing (處理):** Sorting, calculating, validating, filtering, and transforming data into information.
+5. **Analysis (分析):** Discovering patterns, summaries, and trends (Pivot Tables, SQL queries, charts).
+6. **Transmission (傳輸):** Distributing information over networks (LAN/WAN/Internet).
+7. **Presentation (展示):** Communicating information clearly via reports, dashboards, graphs, or multimedia.
 
-> **Garbage In, Garbage Out (GIGO, 垃圾進，垃圾出):** If the input data is inaccurate, incomplete, or corrupted, even a bug-free computer system will produce unreliable output.
+> **Garbage In, Garbage Out (GIGO, 垃圾進，垃圾出):** If input data is inaccurate, outdated, or corrupted, even a bug-free computer produces unreliable, misleading output.
 
-### 1.3 Five Attributes of Quality Information (優質資訊五大特質)
-1. **Accuracy (準確性):** Free from errors and distortion.
-2. **Completeness (完整性):** Contains all relevant details needed for the decision.
-3. **Timeliness (及時性):** Available when needed (e.g., live stock prices or real-time MTR arrival times).
-4. **Relevance (相關性):** Directly applicable to the user's specific task without irrelevant noise.
-5. **Conciseness / Clarity (簡潔清晰):** Easy to interpret (e.g., summary graphs instead of 10,000 raw rows).
+### 3. Five Attributes of Quality Information (優質資訊五大特質)
+1. **Accuracy (準確性):** Error-free and faithful to reality.
+2. **Completeness (完整性):** Contains all facts needed for the decision.
+3. **Timeliness (及時性):** Delivered before the decision deadline (e.g., real-time stock quotes, MTR arrival times).
+4. **Relevance (相關性):** Directly applicable to the user's task without irrelevant clutter.
+5. **Conciseness / Clarity (簡潔清晰):** Presented in a readable format (e.g., charts rather than 10,000 raw rows).
 
-### 1.4 Processing Modes: Batch vs. Real-Time vs. Interactive Processing
+### 4. Processing Modes: Batch vs. Real-Time vs. Interactive Processing
 
 | Feature | **Batch Processing (批次處理)** | **Real-Time Processing (實時處理)** | **Interactive Processing (互動處理)** |
 | :--- | :--- | :--- | :--- |
-| **Mechanism** | Transactions are collected over time into a batch and processed all at once, usually off-peak (overnight). | Input is processed immediately with guaranteed rapid response; output affects the ongoing event. | Continuous two-way dialogue between user and system; waits for user commands. |
-| **Human Intervention** | Minimal during execution (automated). | Minimal once automated (sensor-driven) or immediate feedback to operator. | High (user drives each action). |
-| **Hardware / Cost** | Lower cost; maximises off-peak CPU utilisation. | Expensive (dedicated fault-tolerant hardware & continuous uptime). | Moderate (standard PCs / web servers). |
-| **Examples** | Monthly payroll (薪金計算), utility/credit card billing, cheque clearing. | Airline ticket booking (prevents double booking!), Octopus tap-in, ATM withdrawal, autopilot/ICU monitors. | Word processing, online shopping cart browsing, video games. |
+| **Mechanism** | Transactions are accumulated over time into a batch and processed all at once, usually off-peak (overnight). | Every input is processed immediately with guaranteed rapid response; output immediately affects the system state. | Continuous two-way dialogue waiting for user commands. |
+| **Human Intervention** | Minimal during execution (automated). | Automated sensor/transaction response with instant feedback. | High (user drives each step). |
+| **Hardware / Cost** | Lower cost; maximises off-peak CPU usage. | Expensive (dedicated redundant hardware, 24/7 uptime). | Moderate (standard PCs / web servers). |
+| **HKDSE Examples** | Monthly payroll (薪金計算), utility/credit card billing, bank cheque clearing. | Airline/cinema seat booking (prevents double booking!), Octopus tap-in, ATM withdrawal, ICU/autopilot monitors. | Spreadsheets, online shopping cart, video games. |
 
 ---
 
-## A2. Data Organisation & Data Control
+## A1.2 Data Organisation, Collection & Data Control
 
-### 2.1 Data Hierarchy (數據層次結構)
+### 1. Data Hierarchy (數據層次結構) & File Types
 
-Ordered strictly from smallest to largest:
 $$\text{Bit (位元)} \rightarrow \text{Byte (位元組, 8 bits)} \rightarrow \text{Field (欄位)} \rightarrow \text{Record (記錄)} \rightarrow \text{File / Table (檔案 / 資料表)} \rightarrow \text{Database (數據庫)}$$
 
-- **Master File (主檔案):** Stores relatively permanent, authoritative records (e.g., `CUSTOMERS`, `INVENTORY`).
-- **Transaction File (交易檔案):** Stores temporary day-to-day events (e.g., daily sales orders) used to update the Master File.
+- **Master File (主檔案):** Stores relatively permanent authoritative records (e.g., `CUSTOMERS`, `INVENTORY`).
+- **Transaction File (交易檔案):** Stores temporary day-to-day events (e.g., daily sales) used to update the Master File.
 
-### 2.2 File Access Modes (檔案存取模式)
+### 2. File Access Modes (檔案存取模式)
 
-| Access Mode | How Records Are Accessed | Suitable Media / Use Case |
+| Mode | How Records Are Retrieved | Best Media / Scenario |
 | :--- | :--- | :--- |
-| **Sequential Access (順序存取)** | Must read records one by one from the beginning in order until the target is reached. | Magnetic tape; batch payroll processing (when nearly every record is processed). |
-| **Direct / Random Access (直接／隨機存取)** | Jumps directly to a record's address using a key or hash calculation without scanning prior records. | SSD, HDD, RAM; ATM banking, flight reservations (fast single-record lookup). |
-| **Indexed Sequential Access (索引順序存取)** | Maintains an **Index Table (索引表)** mapping key ranges to disk addresses; supports both fast direct lookup and sequential traversal. | Large enterprise databases and library catalogues. |
+| **Sequential Access (順序存取)** | Scans records strictly one-by-one from the start until the target is reached. | Magnetic tape; batch payroll where almost every record must be processed. |
+| **Direct / Random Access (直接／隨機存取)** | Jumps directly to a record's address via key/hash without reading earlier records. | SSD, HDD, RAM; ATM banking, flight booking (fast single-record lookup). |
+| **Indexed Sequential Access (索引順序存取)** | Uses an **Index Table (索引表)** mapping key ranges to disk addresses; supports both fast direct lookup and sequential batch scans. | Large enterprise databases and library catalogues. |
 
-### 2.3 Automatic Data Collection Technologies (自動數據收集技術)
+### 3. Automatic Data Collection Technologies (自動數據收集技術)
+Faster and far less error-prone than manual keyboard typing:
+- **Barcode (條碼, 1D):** Parallel bars storing a short product ID (e.g., EAN-13); actual price/description is retrieved from the POS database.
+- **QR Code (Quick Response Code, 二維碼, 2D):** Matrix barcode storing URLs, payment payloads, or UTF-8 text; readable at any angle with built-in **Reed–Solomon error correction**.
+- **RFID (Radio-Frequency Identification, 射頻識別):** Uses radio waves between tag (microchip + antenna) and reader. **No line-of-sight needed**; reads multiple tags simultaneously at distance (Octopus cards, HKeToll, warehouse logistics, library self-checkout).
+- **NFC (Near Field Communication, 近場通訊):** Ultra-short-range (~4 cm) secure two-way subset of RFID (Apple Pay, Google Pay, contactless credit cards).
+- **OCR (Optical Character Recognition, 光學字元辨識):** Converts scanned text images into editable characters (licence plates, digitising documents).
+- **OMR (Optical Mark Recognition, 光學標記辨識):** Detects pencil/pen marks in fixed grid boxes (**HKDSE MC answer sheets**, Mark Six tickets) — ultra-fast & accurate.
+- **MICR (Magnetic Ink Character Recognition, 磁墨字元辨識):** Reads iron-oxide magnetic ink digits on bank cheques; smudge-resistant and hard to forge.
 
-Automatic capture is **faster** and **eliminates manual typing errors** compared to keyboard entry:
-- **Barcode (條碼, 1D):** Parallel dark/light bars read by laser/optical scanner; stores numeric/short alphanumeric product IDs (e.g., EAN-13 in supermarkets); actual price is fetched from the database.
-- **QR Code (Quick Response Code, 二維碼, 2D):** Matrix barcode storing far more data (URLs, payment payloads, UTF-8 text), readable from any angle, with built-in **Reed–Solomon error correction** (works even if partially damaged).
-- **RFID (Radio-Frequency Identification, 射頻識別):** Uses radio waves between a tag (microchip + antenna) and reader. **No line-of-sight required**, reads multiple tags simultaneously at a distance (e.g., Octopus cards, library self-checkout, warehouse logistics, HKeToll).
-- **NFC (Near Field Communication, 近場通訊):** Short-range (~4 cm) subset of RFID enabling secure two-way communication (e.g., Apple Pay, Google Pay, contactless credit cards).
-- **OCR (Optical Character Recognition, 光學字元辨識):** Converts scanned images of printed/handwritten text into editable digital characters (e.g., car licence plate recognition, digitising books).
-- **OMR (Optical Mark Recognition, 光學標記辨識):** Detects pencil/pen marks in fixed positions on pre-printed forms (e.g., **HKDSE MC answer sheets**, lottery tickets). Extremely fast and accurate.
-- **MICR (Magnetic Ink Character Recognition, 磁墨字元辨識):** Reads characters printed in iron-oxide magnetic ink at the bottom of bank cheques; resistant to smudges/folds and hard to forge.
+### 4. Critical Exam Distinction: Data Validation vs. Data Verification
 
-### 2.4 Critical Exam Distinction: Data Validation vs. Data Verification
-
-| Dimension | **Data Validation (數據有效性檢驗)** | **Data Verification (數據校驗)** |
+| Criterion | **Data Validation (數據有效性檢驗)** | **Data Verification (數據校驗)** |
 | :--- | :--- | :--- |
-| **Purpose** | Checks whether input data is **reasonable, complete, and obeys predefined rules**. | Checks whether entered data **accurately matches the original source document**. |
-| **Performed By** | **Computer software** automatically at input time. | **Humans** (or computer comparing two human entries). |
-| **Can it guarantee truth/correctness?** | **NO!** E.g., typing age `19` instead of `17` passes a Range Check (`0–120`) even though it is factually wrong. | **Minimises transcription errors**, though if the original source paper itself had an error, verification cannot catch it. |
-| **Methods** | 9 Automated Validation Checks (see table below). | **1. Double Entry (雙重輸入):** Two operators (or one user entering password twice) input data; system compares both.<br>**2. Proofreading / Visual Check (人工核對):** Operator visually compares screen data against the source document. |
+| **Goal** | Ensures input data is **reasonable, complete, and obeys predefined rules**. | Ensures entered data **accurately matches the original source document**. |
+| **Performed By** | **Computer software** automatically at entry time. | **Humans** (or computer comparing two separate entries). |
+| **Guarantees Truth?** | **NO!** Typing age `19` instead of `17` passes a Range Check (`0–120`) despite being wrong. | Minimises **transcription errors (抄寫錯誤)**, though it cannot fix errors already present on the original paper form. |
+| **Methods** | 9 Automated Validation Checks (table below). | **1. Double Entry (雙重輸入):** Two operators (or retyping a new password twice) enter data; system compares both.<br>**2. Proofreading / Visual Check (人工核對):** Operator visually compares screen against source document. |
 
-### 2.5 Nine Essential Data Validation Checks (九大數據有效性檢驗)
+### 5. Nine Essential Data Validation Checks (九大數據有效性檢驗)
 
-| Validation Check | Chinese Name | Rule Checked | Concrete Example |
+| Check | Chinese Name | Rule Enforced | Concrete Example |
 | :--- | :--- | :--- | :--- |
-| **1. Presence Check** | 存在檢驗 | Mandatory field cannot be left blank (`NULL` / empty). | Student Name or HKID cannot be empty. |
-| **2. Range Check** | 範圍檢驗 | Numeric/date value falls within an allowed lower and upper bound. | Exam mark must satisfy `0 <= score <= 100`. |
-| **3. Data Type Check** | 數據類型檢驗 | Input matches the required data type (integer, float, date, boolean). | Rejecting `"ABC"` in a numeric `Age` field. |
-| **4. Format Check** | 格式檢驗 | Input follows a fixed character pattern (mask / regex). | HKID: `1–2 letters + 6 digits + (1 check char)`; Email must contain `@` and domain. |
-| **5. Length Check** | 長度檢驗 | Exact number (or min/max range) of characters. | Hong Kong phone number must be exactly `8` digits; password ≥ `8` characters. |
-| **6. Fixed Value / Lookup Check** | 固定值／查表檢驗 | Value must match an entry in a predefined valid list. | Gender must be `'M'` or `'F'`; Class must exist in `{'6A','6B','6C','6D'}`. |
-| **7. Consistency Check** | 一致性檢驗 | Logical relationship between **two or more fields** must hold. | `ReturnDate >= BorrowDate`; `Age` must match `DateOfBirth`. |
-| **8. Uniqueness Check** | 唯一性檢驗 | Value does not already exist in the database (prevents duplicates). | `StudentID`, `Email`, or `HKID` primary key must be unique. |
-| **9. Check Digit** | 檢驗數位 | Extra digit computed mathematically from the preceding digits and appended to detect transcription/transposition errors. | ISBN-13, HKID bracket character, EAN-13 barcode, Credit Card (Luhn algorithm). |
+| **1. Presence Check** | 存在檢驗 | Mandatory field cannot be empty / `NULL`. | `StudentName` or `HKID` cannot be blank. |
+| **2. Range Check** | 範圍檢驗 | Numeric/date value lies within valid min–max bounds. | Exam score: `0 <= score <= 100`. |
+| **3. Data Type Check** | 數據類型檢驗 | Input matches expected type (integer, float, date). | Rejecting `"ABC"` in an integer `Age` field. |
+| **4. Format Check** | 格式檢驗 | Input obeys a fixed pattern/mask. | HKID (`1–2 letters + 6 digits + check char`), email (`@` + domain), date `YYYY-MM-DD`. |
+| **5. Length Check** | 長度檢驗 | Exact or bounded character count. | Hong Kong phone number = exactly `8` digits; password ≥ `8` chars. |
+| **6. Fixed Value / Lookup** | 固定值／查表檢驗 | Matches an item from a predefined valid list. | Gender in `{'M','F'}`; Class in `{'6A','6B','6C','6D'}`. |
+| **7. Consistency Check** | 一致性檢驗 | Logical relationship across **two or more fields** holds. | `ReturnDate >= BorrowDate`; `Age` agrees with `DateOfBirth`. |
+| **8. Uniqueness Check** | 唯一性檢驗 | Value does not already exist in the table. | `StudentID`, `HKID`, `Email` primary key. |
+| **9. Check Digit** | 檢驗數位 | Mathematical digit appended to catch transcription & transposition errors. | ISBN-13, HKID bracket char, EAN-13, Credit Card (Luhn). |
 
 #### Worked Exam Example: Weighted Modulus-11 Check Digit
-**Question:** Calculate the Modulus-11 check digit for code `3528` using weights `5, 4, 3, 2` respectively, where `Check Digit = Weighted Sum mod 11` (use `'X'` if remainder is `10`).
+Compute the Mod-11 check digit for `3528` with positional weights `5, 4, 3, 2` (`Check Digit = Weighted Sum mod 11`, `'X'` if `10`):
+1. Weighted sum $= (3 \times 5) + (5 \times 4) + (2 \times 3) + (8 \times 2) = 15 + 20 + 6 + 16 = 57$
+2. $57 \bmod 11 = 2$ (since $11 \times 5 = 55$) → Validated code: **`35282`**.
 
-1. **Multiply each digit by its positional weight:**  
-   $$(3 \times 5) + (5 \times 4) + (2 \times 3) + (8 \times 2) = 15 + 20 + 6 + 16 = 57$$
-2. **Take remainder modulo 11:**  
-   $$57 \bmod 11 = 2 \quad (\text{since } 11 \times 5 = 55,\; 57 - 55 = 2)$$
-3. **Final Validated Code:** `35282`.
+> **Exam Trap — Why Distinct Positional Weights?** Without distinct weights, a **Transposition Error (對調錯誤)** (swapping adjacent digits, e.g., `3528` → `5328`) produces the exact same unweighted sum (`18`) and escapes detection! Distinct weights change `5328` to `(5×5)+(3×4)+(2×3)+(8×2) = 59`, giving `59 mod 11 = 4 ≠ 2`.
 
-> **Exam Trap — Why use DISTINCT positional weights (5, 4, 3, 2) instead of simple digit sum?**  
-> Without distinct weights, a **Transposition Error (對調錯誤)** — accidentally swapping two adjacent digits such as typing `5328` instead of `3528` — produces the exact same unweighted sum (`3+5+2+8 = 5+3+2+8 = 18`) and goes **undetected**! With distinct weights, `5328` gives `(5×5)+(3×4)+(2×3)+(8×2) = 59`, and `59 mod 11 = 4 ≠ 2`, catching the swap immediately.
+### 6. Error Detection in Data Transmission: Parity Check (奇偶校驗位 — 1D & 2D)
+
+![Book A1 & A2: Parity Bit Error Detection, Cell Referencing & VLOOKUP](images/13_book_a2_spreadsheets_and_parity.svg)
+
+A **Parity Bit (奇偶校驗位)** is an extra bit added to a binary data unit before transmission so the total count of `1`s obeys an agreed rule:
+- **Even Parity (偶校驗):** Set parity bit (`0` or `1`) so the total number of `1`s in the byte is **EVEN**.  
+  *Example:* 7-bit ASCII `'A'` = `1000001` (two `1`s — already even) → Parity bit = **`0`** → transmitted byte = **`01000001`**.
+- **Odd Parity (奇校驗):** Set parity bit so the total number of `1`s is **ODD**.  
+  *Example:* `'A'` = `1000001` (two `1`s) → Parity bit = **`1`** → transmitted byte = **`11000001`**.
+- **Limitations of 1D Parity Check (Frequently Tested!):**
+  1. Detects any **odd** number of bit flips (1, 3, 5 bits), requesting retransmission.
+  2. **CANNOT detect an EVEN number of bit flips** (e.g., if 2 bits flip simultaneously, parity stays unchanged!).
+  3. **CANNOT identify which specific bit was corrupted** (cannot self-correct).
+- **2D Parity Check (Parity Block, 二維奇偶校驗):** Adds both **Row Parity** and **Column Parity** bits across a block of bytes. If a single bit flips, **exactly one row AND one column fail parity** — their intersection pinpoints the exact corrupted bit so the receiver can **automatically flip and correct it**!
 
 ---
 
-## A3. Data Representation (數據表示法)
+## A1.3 Data Representation (數據表示法)
 
-### 3.1 Number Systems & Conversions (進制與轉換)
+### 1. Analogue vs. Digital Data & Number Systems
 
-Computers use **Binary (Base-2, 二進制)** because electronic circuits (transistors) reliably represent two stable voltage states: `ON (1)` and `OFF (0)`.
+- **Analogue Data (類比數據):** Continuous physical wave varying smoothly over infinite values (e.g., natural sound, mercury thermometer). Degrades permanently with noise when copied/transmitted.
+- **Digital Data (數碼數據):** Discrete binary states (`0` and `1`). **Immune to minor noise** (signals can be regenerated cleanly), easily compressed, encrypted, searched, and copied losslessly!
 
-| Number System | Base (Radix) | Digits Used | Example | Relationship to Binary |
+| Number System | Base | Symbols | Example | Binary Grouping |
 | :--- | :---: | :--- | :--- | :--- |
-| **Denary / Decimal (十進制)** | 10 | `0–9` | `173₁₀` | Standard human counting |
-| **Binary (二進制)** | 2 | `0, 1` | `10101101₂` | Native machine representation |
+| **Denary / Decimal (十進制)** | 10 | `0–9` | `173₁₀` | Human standard |
+| **Binary (二進制)** | 2 | `0, 1` | `10101101₂` | Transistor ON/OFF states |
 | **Octal (八進制)** | 8 | `0–7` | `255₈` | 1 octal digit = **3 bits** |
-| **Hexadecimal (十六進制)** | 16 | `0–9, A–F` (`A=10 … F=15`) | `AD₁₆` (`0xAD`) | 1 hex digit = **4 bits (1 nibble)** |
+| **Hexadecimal (十六進制)** | 16 | `0–9, A–F` (`A=10..F=15`) | `AD₁₆` (`0xAD`) | 1 hex digit = **4 bits (1 nibble)** |
 
-**Quick Conversion Rules:**
-- **Denary → Binary:** Repeatedly divide by `2` and read remainders from **bottom to top**.
-- **Binary ↔ Hexadecimal:** Split binary into **4-bit groups from right to left** (pad leading zeros on the left if needed), and map each 4-bit group directly to `0–F`.  
-  *Example:* `1010 1101₂` → `1010₂ = 10 = A`, `1101₂ = 13 = D` → **`AD₁₆`**.
-- **Why do programmers use Hexadecimal?**
-  1. Much **shorter and easier for humans to read/write** than long strings of `0`s and `1`s (reduces human error).
-  2. **Exact 1-to-4 mapping** between 1 hex digit and 4 bits makes conversion to/from binary trivial (used in MAC addresses, IPv6, memory addresses, RGB colour codes like `#FF5733`).
+- **Why Hexadecimal?** (1) Much **shorter & less error-prone** for humans to read/write than long binary strings; (2) **Exact 1-to-4 bit mapping** makes binary↔hex conversion effortless (MAC addresses, IPv6, RAM addresses, RGB `#FF5733`).
+- **Storage vs. Network Units:**
+  - **IEC Binary:** `1 KiB = 1024 B`, `1 MiB = 1024 KiB`, `1 GiB = 1024 MiB` *(in HKDSE exam file-size questions, check whether `1 KB = 1024 B` is stated!)*.
+  - **SI Decimal:** `1 KB = 1000 B`, `1 MB = 1000 KB` (disk labels & network bandwidth).
+  - **Bits vs. Bytes Trap:** `1 Byte (B) = 8 bits (b)` → `100 Mbps = 12.5 MB/s`! Always divide `bps` by `8` to obtain `B/s`.
 
-### 3.2 Storage & Transmission Units (儲存與傳輸單位)
+### 2. Signed Integers: Two's Complement & Overflow
 
-| Prefix Type | Units | Exact Multiplier | Usage Context |
-| :--- | :--- | :--- | :--- |
-| **Binary Prefixes (IEC)** | **KiB, MiB, GiB, TiB** (often written KB/MB/GB in HKDSE file-size calculations!) | $1024 = 2^{10}$ per step (`1 KiB = 1024 B`, `1 MiB = 1024² B`) | OS memory/RAM & HKDSE exam calculations *(check question note: `1 KB = 1024 B` vs `1000 B`)*. |
-| **Decimal Prefixes (SI)** | **KB, MB, GB, TB** | $1000 = 10^3$ per step | Hard drive/SSD manufacturers, network speeds. |
-| **Bandwidth vs. Transfer Rate** | **bps** (bits/s) vs. **Bps** (Bytes/s) | $1\text{ Byte} = 8\text{ bits} \Rightarrow 100\text{ Mbps} = 12.5\text{ MB/s}$ | **Trap:** Lowercase `b` = bits; uppercase `B` = Bytes! Always divide `bps` by `8` to get `B/s`. |
+![Book A1: Two's Complement, Overflow, Bitmap vs Vector, and Audio Sampling](images/02_twos_complement_and_multimedia.svg)
 
-### 3.3 Signed Integer Representation: Two's Complement & Overflow
-
-![Book A: Two's Complement, Overflow, Bitmap vs Vector, and Audio Sampling](images/02_twos_complement_and_multimedia.svg)
-
-For an **$n$-bit** representation:
-
-| Representation | Positive `+0` / `-0` Issue? | $n$-bit Range | 8-bit Range | Notes |
+| Representation | Zero Duplicate? | $n$-bit Range | 8-bit Range | Key Property |
 | :--- | :---: | :---: | :---: | :--- |
-| **Unsigned Binary (無符號二進制)** | N/A | $0$ to $2^n - 1$ | `0` to `255` | Non-negative integers only. |
-| **Sign-and-Magnitude (符號與數值)** | Yes (`00000000` & `10000000`) | $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ | `-127` to `+127` | MSB `0`=`+`, `1`=`-`; awkward for ALU subtraction. |
-| **One's Complement (一進制補碼)** | Yes (`00000000` & `11111111`) | $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ | `-127` to `+127` | Invert all bits to negate. |
-| **Two's Complement (二進制補碼)** | **NO (unique zero!)** | $-2^{n-1}$ to $+(2^{n-1}-1)$ | **`-128` to `+127`** | **Standard in all modern CPUs!** Subtraction becomes addition: $A - B = A + (-B)$. |
+| **Unsigned Binary (無符號二進制)** | N/A | $0$ to $2^n - 1$ | `0` to `255` | Non-negative only. |
+| **Sign-and-Magnitude (符號與數值)** | Yes (`+0`, `-0`) | $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ | `-127` to `+127` | MSB `0`=`+`, `1`=`-`. |
+| **One's Complement (一進制補碼)** | Yes (`+0`, `-0`) | $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ | `-127` to `+127` | Invert all bits to negate. |
+| **Two's Complement (二進制補碼)** | **NO (unique `0`)** | $-2^{n-1}$ to $+(2^{n-1}-1)$ | **`-128` to `+127`** | **Standard in CPUs:** $A - B = A + (-B)$ using one adder circuit! |
 
-**Fast Two's Complement Rules (8-bit):**
-1. **Bit Weights Method:** The **MSB (Most Significant Bit, 最高有效位元)** carries weight **$-128$**; remaining bits carry $+64, +32, +16, +8, +4, +2, +1$.  
-   *Example:* `11101011₂` = $-128 + 64 + 32 + 8 + 2 + 1 = -21_{10}$.
-2. **Negation ("Flip & Add 1"):** To represent $-21$: write $+21$ (`00010101`) → invert all bits (`11101010`) → add `1` (`11101011`).
-3. **Shortcut ("Copy from right up to first `1`, flip the rest"):** Starting from LSB of `00010101`, keep the rightmost `1`, then invert every bit to its left → `11101011`.
+- **Bit-Weight Method (8-bit):** MSB has weight **$-128$**; remaining bits $+64, +32, +16, +8, +4, +2, +1$.  
+  *Example:* `11101011₂` $= -128 + 64 + 32 + 8 + 2 + 1 = -21_{10}$.
+- **Negation Method ("Invert & Add 1"):** $+21 = \texttt{00010101} \rightarrow \text{Invert: } \texttt{11101010} \rightarrow +1 = \texttt{11101011}$.
 
-> **Classic HKDSE Exam Trap — Overflow Error (溢出錯誤) in Two's Complement:**  
-> Overflow happens when the mathematical result exceeds the representable range (`[-128, +127]` for 8-bit):
-> - `(+ve) + (+ve)` yields a `(-ve)` result (MSB becomes `1`) → **OVERFLOW!** (e.g., `80 + 60 = 140 > 127`)
-> - `(-ve) + (-ve)` yields a `(+ve)` result (MSB becomes `0`) → **OVERFLOW!** (e.g., `-90 + (-50) = -140 < -128`)
+> **Classic Exam Trap — Overflow Detection (溢出判斷):**  
+> - `(+ve) + (+ve) = (-ve)` → **OVERFLOW!** (e.g., `80 + 60 = 140 > 127`)  
+> - `(-ve) + (-ve) = (+ve)` → **OVERFLOW!** (e.g., `-90 + (-50) = -140 < -128`)  
 > - `(+ve) + (-ve)` → **CAN NEVER OVERFLOW!**  
-> - **CRITICAL:** A **carry-out bit** past the 8th bit is **simply discarded** in Two's Complement and does **NOT** automatically mean overflow! E.g., `(-1) + (+1) = 11111111 + 00000001 = (1)00000000 = 0` (discard carry `1`; result `0` is completely valid with NO overflow!).
+> - A **carry-out beyond MSB** is simply **discarded** and does **NOT** imply overflow! (`(-1)+(+1) = 11111111 + 00000001 = (1)00000000 = 0`, valid!).
 
-### 3.4 Character Encoding Standards (字符編碼標準)
+### 3. Character Encoding Standards & Chinese Input Methods (字符編碼與中文輸入法)
 
-| Standard | Bit Length / Bytes | Character Set Supported | Key HKDSE Exam Facts |
+| Encoding | Bytes / Char | Coverage | Exam Notes |
 | :--- | :--- | :--- | :--- |
-| **ASCII** *(American Standard Code for Information Interchange)* | **7-bit** (128 chars; stored in 1 byte / 8-bit extended = 256) | English letters (`A–Z`, `a–z`), digits (`0–9`), punctuation, control chars. | Memorise anchor codes: `'0' = 48`, `'A' = 65`, `'a' = 97` (`'a' - 'A' = 32`). Cannot represent Chinese! |
-| **Big5 (大五碼)** | **2 bytes (16-bit)** per Chinese char | ~13,000 **Traditional Chinese** characters (Hong Kong / Taiwan). | Backwards compatible with 1-byte ASCII; does NOT cover Simplified Chinese or HKSCS without extension. |
-| **GB2312 / GBK / GB18030** | **2 bytes** (GB18030: 1–4 bytes) | **Simplified Chinese** (Mainland China; GB18030 also covers Traditional & minority scripts). | Incompatible with Big5 code points! |
-| **Unicode (萬國碼) — UTF-8 / UTF-16 / UTF-32** | **UTF-8:** Variable **1–4 bytes** (ASCII=1B, Chinese=3B)<br>**UTF-16:** 2 or 4 bytes<br>**UTF-32:** Fixed 4 bytes | **Universal** (>149,000 characters: Traditional + Simplified Chinese, English, Japanese, Arabic, Emojis in ONE document!). | **UTF-8** is the global web standard because it is ASCII-compatible, space-efficient for English/HTML tags, and prevents **Mojibake / Garbled Text (亂碼)**. |
+| **ASCII** *(American Standard Code for Information Interchange)* | **7-bit** (stored in 1 byte; Extended ASCII = 8-bit) | 128 English letters, digits, punctuation, control chars. | Memorise: `'0' = 48`, `'A' = 65`, `'a' = 97` (`'a' - 'A' = 32`). Cannot encode Chinese! |
+| **Big5 (大五碼) / HKSCS** | **2 bytes** per Chinese char (1 byte for ASCII) | ~13,000 Traditional Chinese (+ **HKSCS 香港增補字符集** for Cantonese chars like 邨、嘅、喺). | Incompatible with GB2312/GBK! |
+| **GB2312 / GBK / GB18030** | **2 bytes** (GB18030: 1–4 B) | Simplified Chinese (Mainland China; GB18030 covers Traditional too). | Mixing Big5 & GBK causes **Mojibake / Garbled Text (亂碼)**! |
+| **Unicode (萬國碼) — UTF-8 / UTF-16 / UTF-32** | **UTF-8:** 1 B (ASCII), **3 B** (common Chinese), 4 B (emojis)<br>**UTF-16:** 2 or 4 B<br>**UTF-32:** Fixed 4 B | **Universal** (>149,000 chars: Traditional + Simplified + English + Japanese + Emojis together!). | **UTF-8** is the web standard (ASCII-compatible, compact for HTML/English, eliminates garbled text). |
 
-> **Why does Garbled Text (亂碼) occur?** When a text file encoded in one standard (e.g., **Big5**) is opened and decoded by software assuming a different standard (e.g., **GBK** or **UTF-8**), the same binary byte sequences are mapped to completely wrong characters. **Solution:** Standardise on **Unicode (UTF-8)** across both sender and receiver.
+#### Worked Exam Calculation — Text Byte Size Comparison
+How many bytes are needed to store the string **`"ICT香港27"`** (5 ASCII chars + 2 Chinese chars)?
+- **Big5:** $(5 \times 1) + (2 \times 2) = \mathbf{9\text{ bytes}}$
+- **UTF-8:** $(5 \times 1) + (2 \times 3) = \mathbf{11\text{ bytes}}$
+- **UTF-16 (BMP):** $7 \times 2 = \mathbf{14\text{ bytes}}$
 
-### 3.5 Multimedia Representation & Uncompressed File Size Formulas
+#### Chinese Input Methods (中文輸入法 — Book A1 Exam Comparison!)
 
-#### A. Digital Images: Bitmap (Raster) vs. Vector Graphics
+| Category | Input Method | Mechanism | Pros | Cons |
+| :--- | :--- | :--- | :--- | :--- |
+| **Shape / Radical-Based (字形碼)** | **Cangjie (倉頡)** / **Sucheng / Quick (速成)** / **Stroke (筆劃)** | Breaks characters into structural radicals or stroke order. | Very **fast** once mastered; **few homophone candidates**; works even if you don't know pronunciation! | **Steep learning curve** (must memorise radical keyboard mapping); fails if you forget how to write the character. |
+| **Phonetic-Based (語音碼)** | **Pinyin (拼音)** / **Jyutping (粵拼)** | Types Mandarin or Cantonese romanised pronunciation. | Easy to learn if fluent in speech; no need to remember exact stroke structure. | **Many homophones (同音字)** requiring candidate selection; fails if pronunciation is unknown. |
+| **Non-Keyboard (非鍵盤)** | **Handwriting (手寫)** / **Speech-to-Text (語音)** / **OCR** | Draws on touchscreen, speaks into mic, or scans printed text. | Extremely **intuitive for elderly/beginners**; zero coding rules to learn. | Handwriting is slow; speech fails in noisy environments or with accents/homophones. |
 
-| Criterion | **Bitmap / Raster Graphics (點陣圖)** | **Vector Graphics (向量圖)** |
+### 4. Multimedia Representation, File Sizes & Compression
+
+- **Bitmap / Raster (點陣圖):** 2D grid of **Pixels (像素)** with **Colour Depth** (e.g., 24-bit RGB = $2^{24} \approx 16.7\text{M}$ colours). Enlarging causes **pixelation/jagged edges**; best for photos (`BMP`, `PNG`, `JPEG`, `GIF`, `WebP`). **DPI/PPI** = pixels per inch ($4\text{"}\times 6\text{"}$ at $300\text{ DPI} = 1200 \times 1800\text{ px}$).
+- **Vector Graphics (向量圖):** Mathematical definitions of lines, curves, shapes (`SVG`, `AI`, `EPS`). **Resolution-independent** (never blurs when zoomed), tiny file size; best for logos, icons, maps, diagrams; poor for realistic photographs.
+- **Digital Audio (數碼音訊):** Converted via **ADC (Analogue-to-Digital Converter)** using **Sampling Rate (取樣率, Hz)** (CD = $44.1\text{ kHz}$), **Bit Depth (位元深度, bits)** (CD = 16-bit → $2^{16}$ quantisation levels), and **Channels** (Mono=1, Stereo=2). **PCM/WAV** stores sampled waveforms (any sound/voice); **MIDI** stores musical event commands (tiny, editable tempo/instruments, **cannot store human vocals**).
+- **Digital Video — Codec vs. Container (編解碼器 vs. 容器格式):**
+  - **Codec (編解碼器 — e.g., `H.264 / AVC`, `H.265 / HEVC`, `AV1`, `AAC`):** Algorithm that compresses and decompresses raw video/audio streams.
+  - **Container (容器 — e.g., `.mp4`, `.mkv`, `.mov`, `.avi`):** Wrapper file bundling compressed video track, audio track, subtitles, and metadata together.
+
+#### Uncompressed File Size Formulas (in **Bytes** — MUST MEMORISE!)
+
+| Media | Formula (Bytes) | Worked Example |
 | :--- | :--- | :--- |
-| **Representation** | 2D grid of coloured **Pixels (像素)**; each pixel stores a colour code (e.g., 24-bit RGB = 8 bits each for R, G, B → $2^{24} \approx 16.7\text{M}$ colours). | Mathematical formulas defining geometric primitives (lines, curves, polygons, coordinates, stroke, fill). |
-| **Scaling / Zooming** | Loses sharpness; exhibits **pixelation / jagged edges (起格／鋸齒)** when enlarged. | **Resolution-independent** — scales to billboard size with razor-sharp edges! |
-| **File Size** | Depends on **Resolution ($W \times H$)** and **Colour Depth (色彩深度, bits/pixel)**; generally larger. | Depends on **number of geometric objects** (independent of display dimensions); generally very small. |
-| **Best Use Cases** | Realistic photographs, scanned artwork, complex textures. | Company logos, icons, maps, fonts, technical CAD diagrams. |
-| **Common Formats** | `BMP` (uncompressed), `PNG` (lossless + transparency), `JPEG` (lossy), `GIF` (256 colours, animation), `WebP`. | `SVG`, `AI`, `EPS`, `PDF` (vector elements). |
+| **Bitmap Image** | $\dfrac{\text{Width} \times \text{Height} \times \text{Colour Depth (bits)}}{8}$ | $1920 \times 1080$, 24-bit → $6,220,800\text{ B} \approx 5.93\text{ MiB}$ |
+| **Digital Audio** | $\dfrac{\text{Sampling Rate (Hz)} \times \text{Bit Depth (bits)} \times \text{Channels} \times \text{Duration (s)}}{8}$ | 3 min (180 s), 44.1 kHz, 16-bit Stereo → $31,752,000\text{ B} \approx 30.28\text{ MiB}$ |
+| **Digital Video** | $\dfrac{W \times H \times \text{Colour Depth} \times \text{FPS} \times \text{Duration (s)}}{8}$ | 10 s, $1280\times 720$, 24-bit, 30 fps → $829,440,000\text{ B} \approx 791.0\text{ MiB}$ |
 
-- **DPI (Dots Per Inch, 每吋點數) / PPI (Pixels Per Inch, 每吋像素數):** Measures physical print/display density. A $4\text{"} \times 6\text{"}$ photo scanned at $300\text{ DPI}$ has pixel dimensions $(4 \times 300) \times (6 \times 300) = 1200 \times 1800\text{ pixels}$.
-
-#### B. Digital Audio (數碼音訊)
-Converting continuous **Analogue Sound Waves (類比聲波)** into digital binary via an **ADC (Analogue-to-Digital Converter, 類比數碼轉換器)** requires:
-1. **Sampling (取樣):** Measuring wave amplitude at regular time intervals. **Sampling Rate (取樣率, Hz)** = samples per second (CD quality = $44.1\text{ kHz} = 44,100\text{ Hz}$). Higher rate captures higher frequencies more faithfully.
-2. **Quantisation (量化):** Rounding each sample's amplitude to the nearest discrete binary level. **Bit Depth / Sample Size (位元深度 / 取樣大小, bits)** = bits per sample (CD = $16\text{-bit} \rightarrow 2^{16} = 65,536$ levels). Higher bit depth improves dynamic range and reduces quantisation noise.
-3. **Channels (聲道):** Mono (`1` channel) vs. Stereo (`2` channels).
-- **Waveform Audio (PCM/WAV, MP3, FLAC)** stores actual recorded sound samples (large, supports vocals/any sound). **MIDI (Musical Instrument Digital Interface)** stores musical performance instructions (note pitch, duration, instrument ID, velocity) — tiny file size, easy to edit tempo/instrument, but **cannot record human voice** and playback depends on the device's synthesiser.
-
-#### C. Digital Video (數碼視訊)
-A sequence of bitmap frames displayed rapidly (**Frame Rate — FPS, 每秒影格數**, typically 24, 30, or 60 fps) synchronised with an audio track.
-
-#### D. Essential Uncompressed File Size Formulas (MUST MEMORISE!)
-
-| Media Type | Uncompressed Size Formula (in **Bytes**) | Worked HKDSE Example |
-| :--- | :--- | :--- |
-| **Bitmap Image** | $\text{Size (B)} = \dfrac{\text{Width} \times \text{Height} \times \text{Colour Depth (bits)}}{8}$ | $1920 \times 1080$ image, 24-bit colour:<br>$\frac{1920 \times 1080 \times 24}{8} = 6,220,800\text{ B} \approx 5.93\text{ MiB}$ |
-| **Digital Audio** | $\text{Size (B)} = \dfrac{\text{Sampling Rate (Hz)} \times \text{Bit Depth (bits)} \times \text{Channels} \times \text{Duration (s)}}{8}$ | 3-min (180 s) Stereo CD audio ($44,100\text{ Hz}$, 16-bit):<br>$\frac{44100 \times 16 \times 2 \times 180}{8} = 31,752,000\text{ B} \approx 30.28\text{ MiB}$ |
-| **Digital Video** *(video track)* | $\text{Size (B)} = \dfrac{W \times H \times \text{Colour Depth} \times \text{FPS} \times \text{Duration (s)}}{8}$ | 10-sec 720p ($1280 \times 720$), 24-bit, 30 fps:<br>$\frac{1280 \times 720 \times 24 \times 30 \times 10}{8} = 829,440,000\text{ B} \approx 791.0\text{ MiB}$ |
-
-### 3.6 Data Compression: Lossless vs. Lossy (無損壓縮 vs. 有損壓縮)
-
-$$\text{Compression Ratio (壓縮比)} = \dfrac{\text{Original File Size}}{\text{Compressed File Size}}$$
-
-| Criterion | **Lossless Compression (無損壓縮)** | **Lossy Compression (有損壓縮)** |
-| :--- | :--- | :--- |
-| **Data Fidelity** | **100% exact bit-for-bit reconstruction** upon decompression; zero data lost. | **Permanently discards** less-perceptible details (e.g., frequencies outside human hearing, subtle colour differences). |
-| **Compression Ratio** | Lower (moderate reduction, e.g. 2:1). | Much higher (dramatic reduction, e.g. 10:1 to 50:1). |
-| **Algorithms / Formats** | **RLE (Run-Length Encoding, 行程長度編碼)** (e.g., `AAAAABBB` → `5A3B`), Huffman/LZ77; `ZIP`, `PNG`, `FLAC`, `GIF`. | Psychoacoustic masking / DCT transform; `JPEG`, `MP3`, `AAC`, `MP4 (H.264 / H.265)`. |
-| **Mandatory Uses** | **Text documents, program executables, source code, databases, medical X-rays** (losing even 1 bit corrupts the file!). | Streaming video/audio, web photos where small size and fast loading outweigh imperceptible quality loss. |
+- **Compression Ratio (壓縮比):** $\dfrac{\text{Original File Size}}{\text{Compressed File Size}}$
+- **Lossless Compression (無損壓縮 — `ZIP`, `PNG`, `FLAC`, `GIF`, RLE `AAAAABBB`→`5A3B`):** 100% exact reconstruction, moderate compression ratio — **mandatory for text, source code, executables, databases, medical scans**.
+- **Lossy Compression (有損壓縮 — `JPEG`, `MP3`, `AAC`, `MP4/H.264`):** Permanently discards imperceptible details for huge size savings (10:1–50:1) — ideal for streaming media & web photos.
 
 ---
 
-## A4. Data Manipulation & Analysis: Spreadsheets & Core Databases
+## Book A1 Quick Revision Checklist
+- [ ] Distinguish **Data vs. Information**, **Batch vs. Real-Time**, and **Sequential / Direct / Indexed Sequential** file access.
+- [ ] Compare **Validation vs. Verification**, all **9 Validation Checks**, **Mod-11 Check Digit**, and **1D/2D Parity Checks**.
+- [ ] Master **Binary / Hex / Denary**, **8-bit Two's Complement & Overflow**, **Big5/UTF-8/UTF-16 byte math**, and **Chinese Input Methods**.
+- [ ] Compute uncompressed **Image / Audio / Video** file sizes accurately and distinguish **Lossless vs. Lossy** & **Codec vs. Container**.
 
-### 4.1 Spreadsheet Cell Referencing (儲存格參照)
+---
 
-| Reference Type | Syntax | Behaviour When Copied Across Rows / Columns | Typical Use |
-| :--- | :---: | :--- | :--- |
-| **Relative Reference (相對參照)** | `A1` | Both column and row adjust relative to new position. | Row-by-row calculations (`=B2*C2`). |
-| **Absolute Reference (絕對參照)** | `$A$1` | Both column and row stay **locked**. | Tax rate, exchange rate, `VLOOKUP` table array, `RANK` range! |
-| **Mixed Reference (混合參照)** | `$A1` or `A$1` | Only the column (`$A`) or only the row (`$1`) stays locked. | Multiplication tables / 2D cross-tables. |
+# Book A2: Information Processing II — Spreadsheets & Core Databases (資訊處理 二)
 
-### 4.2 High-Yield HKDSE Spreadsheet Functions
+> **Paper 1 Compulsory Module A (Volume 2 of 2)** — Comprehensive coverage of **Data Manipulation, Modelling & Analysis** using **Spreadsheets** (all HKEAA functions, cell referencing, 7 error codes, conditional formatting, sorting, filtering, Pivot Tables, What-If analysis, charts) and **Compulsory Database Management** (relational tables, keys, forms, queries/QBE, reports, core SQL, and CSV/JSON/XML data exchange).
 
-| Category | Function & Syntax | Exam Traps & Notes |
+---
+
+## A2.1 Spreadsheet Architecture & Cell Referencing (電子試算表與儲存格參照)
+
+*(See Diagram 13 in Book A1 for the visual Cell Referencing & VLOOKUP guide.)*
+
+### 1. Relative, Absolute & Mixed Cell Referencing (相對、絕對與混合參照)
+
+| Type | Syntax | If Copied 2 Columns Right & 3 Rows Down | Mandatory Exam Use Case |
+| :--- | :---: | :---: | :--- |
+| **Relative (相對參照)** | `B2` | Becomes `D5` (both shift) | Row-by-row formulas (`=B2*C2`). |
+| **Absolute (絕對參照)** | `$B$2` | Stays `$B$2` (both locked!) | Constant rate (tax/exchange rate), `VLOOKUP` table array (`$G$2:$H$6`), `RANK` reference range (`$E$2:$E$40`)! |
+| **Mixed — Col Locked** | `$B2` | Becomes `$B5` (col locked, row shifts) | Multiplying a fixed left header column across a 2D table. |
+| **Mixed — Row Locked** | `B$2` | Becomes `D$2` (row locked, col shifts) | Multiplying a fixed top header row down a 2D table. |
+
+### 2. Seven Must-Know Spreadsheet Error Codes (試算表七大錯誤碼 — Classic Paper 1 Question!)
+
+| Error Code | Exact Cause | Concrete Example & Fix |
+| :---: | :--- | :--- |
+| **`#DIV/0!`** | Division by zero or dividing by an empty cell. | `=A2/B2` where `B2` is `0` or blank → wrap with `=IF(B2=0, 0, A2/B2)` or `IFERROR(...)`. |
+| **`#VALUE!`** | Wrong operand / argument **data type** (e.g., arithmetic on text). | `="ABC" + 5` or `=A2*B2` when `B2` contains `"N/A"`. |
+| **`#NAME?`** | Unrecognised function name, undefined named range, or **missing quotes around text**. | Typing `=AVEREGE(A1:A5)` (typo!) or `=IF(A1=Pass, 1, 0)` (missing quotes around `"Pass"`!). |
+| **`#REF!`** | Invalid cell reference because referenced row/column/sheet was **deleted**. | Formula pointed to `D2`, then Column D was deleted. |
+| **`#N/A`** | Lookup value **Not Available / not found** in `VLOOKUP`/`HLOOKUP`/`MATCH`. | Exact-match `=VLOOKUP("X99", $A$2:$C$10, 2, FALSE)` when `"X99"` does not exist! |
+| **`#NUM!`** | Invalid numeric operation or number out of representable range. | `=SQRT(-4)` or `=LARGE(A1:A3, 5)` (asking for 5th largest in 3 numbers). |
+| **`#####`** | **NOT a formula error!** Column width is simply **too narrow** to display the number/date (or negative date/time). | **Fix:** Widen the column! |
+
+---
+
+## A2.2 Complete HKEAA Examinable Spreadsheet Functions
+
+| Category | Function & Syntax | Exact Behaviour & HKDSE Exam Traps |
 | :--- | :--- | :--- |
-| **Aggregation** | `SUM(range)`, `AVERAGE(range)`, `MAX(range)`, `MIN(range)` | `AVERAGE` **ignores empty cells and text**, but **includes `0`**! |
-| **Counting** | `COUNT(range)` — numbers only<br>`COUNTA(range)` — non-empty cells (numbers + text)<br>`COUNTBLANK(range)` — empty cells | **Trap:** Using `COUNT` on a column of student names returns `0`! Use `COUNTA` for text. |
-| **Conditional** | `COUNTIF(range, criteria)`<br>`SUMIF(criteria_range, criteria, sum_range)`<br>`COUNTIFS(...)`, `SUMIFS(...)` | Criteria with operators MUST be in quotes: `">=50"`, `"<>0"`, `"6A"`. |
-| **Logical** | `IF(cond, val_true, val_false)`<br>`AND(c1, c2, ...)`, `OR(c1, c2, ...)`, `NOT(c)` | Nested `IF` evaluates left-to-right; first true branch stops evaluation. |
-| **Lookup** | `VLOOKUP(lookup_val, table_array, col_idx, [range_lookup])`<br>`HLOOKUP(...)` | **CRITICAL TRAP:**<br>• `FALSE` (0) = **Exact Match** (table need NOT be sorted; returns `#N/A` if not found).<br>• `TRUE` (1, default!) = **Approximate Match** (1st column **MUST be sorted ascending**, finds largest value `<= lookup_val`, used for Grade Bands!).<br>• Always lock `table_array` with `$` (e.g., `$G$2:$H$6`)! |
-| **Ranking & Math** | `RANK(num, ref, [order])`<br>`ROUND(n, d)`, `INT(n)`, `MOD(n, div)` | `order = 0` (or omitted) = **Descending** (highest score is Rank 1); `order = 1` = **Ascending** (fastest race time is Rank 1). Lock `ref` with `$`! |
-| **Text** | `LEFT(s, n)`, `RIGHT(s, n)`, `MID(s, start, n)`, `LEN(s)`, `FIND(sub, s)`, `UPPER(s)`, `LOWER(s)` | Spreadsheet string positions are **1-indexed** (unlike Python's 0-indexed!). E.g., extract username from email `A2`: `=LEFT(A2, FIND("@", A2)-1)`. |
+| **Basic Math & Stats** | `SUM(range)`, `AVERAGE(range)`, `MAX(range)`, `MIN(range)`, `MEDIAN(range)`, `MODE(range)` | • `AVERAGE` **ignores blank cells and text**, but **INCLUDES `0`**!<br>• `MEDIAN` = middle value (robust against outliers); `MODE` = most frequent value. |
+| **Counting** | `COUNT(range)`<br>`COUNTA(range)`<br>`COUNTBLANK(range)` | • `COUNT` counts **numbers ONLY** (dates count as numbers; text is ignored!).<br>• `COUNTA` counts **all non-empty cells** (text + numbers — use for counting student names!).<br>• `COUNTBLANK` counts empty cells. |
+| **Conditional Stats** | `COUNTIF(range, crit)`<br>`SUMIF(crit_range, crit, [sum_range])`<br>`AVERAGEIF(...)`<br>`COUNTIFS(...)`, `SUMIFS(...)` | • Operators MUST be in quotes: `COUNTIF($E$2:$E$40, ">=50")`, `"<>Absent"`.<br>• Wildcards supported: `COUNTIF(A2:A40, "Chan*")` (`*` = any chars, `?` = 1 char).<br>• **Trap:** In `SUMIFS(sum_range, crit_range1, crit1, ...)`, `sum_range` comes **FIRST** (opposite of `SUMIF` where `sum_range` is LAST!). |
+| **Logical & Error** | `IF(cond, t_val, f_val)`<br>`AND(c1, c2, ...)`<br>`OR(c1, c2, ...)`, `NOT(c)`<br>`IFERROR(expr, fallback)` | • Nested `IF` evaluates left-to-right; first `True` condition stops further checks.<br>• `IFERROR(VLOOKUP(...), "Not Found")` cleanly replaces `#N/A` or `#DIV/0!`. |
+| **Lookup & Reference** | `VLOOKUP(val, table, col_idx, [approx])`<br>`HLOOKUP(val, table, row_idx, [approx])`<br>`INDEX(range, row_num)`<br>`MATCH(val, range, 0)` | • **`VLOOKUP` searches ONLY the FIRST (leftmost) column** of `table`!<br>• **`FALSE` (0) = Exact Match** (unsorted OK; returns `#N/A` if missing).<br>• **`TRUE` (1, default!) = Approximate Match** (1st col **MUST be sorted ASC**; finds largest key `<= val` — used for Grade Bands / Tax Brackets!).<br>• **`INDEX` + `MATCH` advantage over `VLOOKUP`:** Can look up values to the **LEFT** of the search column and does not break if columns are inserted! |
+| **Ranking & Rounding** | `RANK(num, ref, [order])`<br>`LARGE(range, k)`, `SMALL(range, k)`<br>`ROUND(n, d)`, `INT(n)`, `MOD(n, div)` | • `RANK`: `order = 0` (default) = **Descending** (highest mark = Rank 1); `order = 1` = **Ascending** (shortest 100m sprint time = Rank 1). Always lock `ref` with `$`!<br>• `INT(-3.2)` rounds **down** to `-4` (towards $-\infty$). |
+| **Text Processing** | `LEFT(s, n)`, `RIGHT(s, n)`, `MID(s, start, n)`<br>`LEN(s)`, `FIND(sub, s)`, `TRIM(s)`<br>`UPPER(s)`, `LOWER(s)`, `CONCAT` / `&` | • Spreadsheet indices are **1-based**! (`MID("HKDSE", 3, 3)` → `"DSE"`).<br>• `FIND` is **case-sensitive** (whereas `SEARCH` is case-insensitive).<br>• Extract domain after `@`: `=RIGHT(A2, LEN(A2) - FIND("@", A2))`. |
 
-### 4.3 Data Analysis Tools in Spreadsheets
-- **Sorting (排序):** Reorders rows by primary key (and secondary tie-breaker key) in ascending/descending order.
-- **Filtering (篩選):** Temporarily hides rows that do not satisfy criteria without deleting underlying data.
-- **Pivot Table (樞紐分析表):** Interactive summary tool that dynamically groups, cross-tabulates, counts, sums, and averages large datasets by dragging fields into **Rows, Columns, Values, and Filters** without writing complex formulas.
-- **What-If Analysis (假設分析):** Tests how changing input assumptions affects outcomes (e.g., **Goal Seek 目標搜尋** finds the input needed to reach a target profit).
-- **Chart Selection Guide:**
-  - **Bar / Column Chart:** Compare discrete categories (e.g., sales by branch).
-  - **Line Chart:** Show continuous trends over time (e.g., monthly temperature/revenue).
-  - **Pie Chart:** Show proportions/percentages of a single whole (total = 100%).
-  - **Scatter Plot:** Show correlation between two continuous numerical variables.
+#### High-Yield Worked Spreadsheet Formulas
+```excel
+' 1. Grade lookup from ascending boundary table $G$2:$H$6 (Approximate Match = TRUE)
+=VLOOKUP(B2, $G$2:$H$6, 2, TRUE)
 
-### 4.4 Core Database Concepts & Paper 1 Single-Table SQL
+' 2. Product unit price lookup by ProductID A2 (Exact Match = FALSE + clean error fallback)
+=IFERROR(VLOOKUP(A2, $J$2:$L$50, 3, FALSE), "Invalid ID")
 
-*(Full ER modelling, 1NF–3NF normalisation, multi-table JOINs, and subqueries are detailed in [Elective A: Databases](06_Elective_A_Databases.md).)*
+' 3. Pass only if Chinese(B2), English(C2), Maths(D2) >= 50 AND Attendance(E2) >= 80%
+=IF(AND(B2>=50, C2>=50, D2>=50, E2>=0.8), "Pass", "Fail")
 
-| Criterion | **Spreadsheet (電子試算表)** | **Relational Database / DBMS (關聯式數據庫)** |
-| :--- | :--- | :--- |
-| **Best Used For** | Financial modelling, complex numerical formulas, charts, small single-user datasets. | Large structured datasets, multiple linked tables, multi-user concurrent access, strict validation & security. |
-| **Data Redundancy** | High (flat tables force repeating data). | Minimised through normalisation & Foreign Key links. |
-| **Concurrency & Access Control** | Limited (usually one editor at a time or coarse permissions). | Fine-grained user privileges & simultaneous multi-user transactions. |
+' 4. Total ICT score for Class "6A" females (Multi-criteria SUMIFS — sum_range FIRST!)
+=SUMIFS($E$2:$E$100, $A$2:$A$100, "6A", $C$2:$C$100, "F")
 
-**Paper 1 Core Single-Table SQL Syntax:**
-```sql
--- Retrieve Class 6A students scoring >= 80, sorted highest score first
-SELECT StudentID, Name, Score
-FROM STUDENT
-WHERE Class = '6A' AND Score >= 80
-ORDER BY Score DESC;
+' 5. Reverse lookup (find Student Name in Col A who achieved the HIGHEST score in Col E!)
+=INDEX($A$2:$A$40, MATCH(MAX($E$2:$E$40), $E$2:$E$40, 0))
 
--- Pattern matching with wildcards: '%' (0 or more chars), '_' (exactly 1 char)
-SELECT Name FROM STUDENT
-WHERE Name LIKE 'Chan%';
-
--- Summary statistics using aggregate functions
-SELECT COUNT(*) AS TotalStudents, AVG(Score) AS MeanScore, MAX(Score) AS Highest
-FROM STUDENT
-WHERE Class IN ('6A', '6B');
+' 6. Class ranking (highest = Rank 1)
+=RANK(E2, $E$2:$E$40, 0)
 ```
 
 ---
 
-## Book A Quick Revision Checklist
-- [ ] Explain **Data vs. Information** and trace the **IPO Cycle** with feedback.
-- [ ] Contrast **Batch Processing** vs. **Real-Time Processing** with concrete Hong Kong examples.
-- [ ] Distinguish **Data Validation** vs. **Data Verification**, and name all **9 validation checks**.
-- [ ] Compute a **Weighted Modulus-11 Check Digit** and explain why distinct weights catch transposition errors.
-- [ ] Convert fluently between **Denary, Binary, and Hexadecimal**, and explain why Hex is used.
-- [ ] Convert negative integers to **8-bit Two's Complement** and apply the **Overflow** rule accurately.
-- [ ] Contrast **ASCII, Big5, GBK, and Unicode (UTF-8)** and explain **garbled text (亂碼)**.
-- [ ] Compute **uncompressed file sizes** for Bitmap Image, Digital Audio, and Video (watching bits vs. Bytes!).
-- [ ] Master `$A$1` locking, `VLOOKUP(..., FALSE/TRUE)`, `SUMIF`, `COUNTIF`, `RANK`, `LEFT/FIND`, and Pivot Tables.
+## A2.3 Data Analysis, Modelling & Presentation in Spreadsheets
+
+1. **Multi-Level Sorting (多層排序):** Sorts rows by a Primary Key (e.g., `Class ASC`) and breaks ties using a Secondary Key (e.g., `Score DESC`). **Exam Trap:** Always select the **entire table** before sorting — sorting only one column decouples student names from their scores and corrupts the dataset!
+2. **Filtering (篩選):** Temporarily hides rows failing criteria without deleting data:
+   - **AutoFilter (自動篩選):** Quick dropdown filters (top 10, `>= 50`, specific classes).
+   - **Advanced Filter (進階篩選):** Supports complex `OR` criteria across different columns and extracts unique records to another range.
+3. **Pivot Table (樞紐分析表 — Super High-Yield Exam Topic!):**
+   - Dynamically groups, cross-tabulates, and summarises thousands of rows without manual formulas by dragging fields into **Rows (列)**, **Columns (欄)**, **Values (值: Sum/Count/Average)**, and **Filters (篩選器)**.
+   - *Key Benefit:* Instant multidimensional slicing (e.g., Sales by `Region × Quarter`) and auto-updates with one click ("Refresh") when source data changes.
+4. **Data Validation & Conditional Formatting (數據驗證與條件格式):**
+   - **Spreadsheet Data Validation:** Restricts cell input via dropdown lists, integer ranges, or custom rules, displaying custom input/error alerts to prevent GIGO.
+   - **Conditional Formatting:** Automatically highlights cells meeting rules (e.g., red fill if `Score < 50`, colour scales, data bars) for rapid visual outlier spotting.
+   - **Freeze Panes (凍結窗格):** Keeps header rows/columns visible on screen while scrolling through large worksheets.
+5. **What-If Analysis (假設分析):**
+   - **Goal Seek (目標搜尋):** Works backwards to find the exact input value (e.g., required selling price) needed to achieve a target output (e.g., break-even profit = `\$0`).
+   - **Scenario Manager (情境管理員):** Saves and compares multiple sets of input assumptions (Best / Expected / Worst case).
+6. **Chart Selection Guide (圖表選用原則):**
+
+| Chart Type | Best Used For | HKDSE Exam Example |
+| :--- | :--- | :--- |
+| **Bar / Column Chart (棒形圖)** | Comparing discrete categories side-by-side. | Comparing average ICT marks across 6A, 6B, 6C, 6D. |
+| **Line Chart (折線圖)** | Showing continuous trends or rates of change over time. | Monthly electricity consumption from Jan to Dec. |
+| **Pie Chart (圓形圖)** | Showing percentage/proportion share of **one single whole** (total = 100%). | Budget allocation breakdown across 5 school clubs. *(Avoid with >6 slices or negative values!)* |
+| **Scatter Plot (散點圖)** | Revealing correlation/relationship between **two numerical variables**. | Study hours per week vs. HKDSE mock exam score. |
+| **Combination Chart (複合圖表)** | Displaying two series with different units/scales using a secondary Y-axis. | Monthly rainfall (bars, mm) + average temperature (line, °C). |
+
+---
+
+## A2.4 Compulsory Database Management (Book A2 DBMS Fundamentals)
+
+*(Advanced ER diagrams, 1NF–3NF normalisation, multi-table JOINs, subqueries, OLAP, and NoSQL are covered in [Elective A: Databases](06_Elective_A_Databases.md).)*
+
+### 1. Flat-File vs. Relational Database & Spreadsheet vs. DBMS
+
+| Feature | **Spreadsheet (試算表)** | **Relational Database / DBMS (關聯式數據庫)** |
+| :--- | :--- | :--- |
+| **Core Strength** | Complex numerical calculations, financial What-If modelling, quick charts & Pivot Tables. | Managing large volumes of structured records across linked tables with minimal redundancy. |
+| **Data Redundancy & Integrity** | Flat tables repeat data (risk of update inconsistency); weak cross-table referential integrity. | Linked via **Primary Keys (PK)** and **Foreign Keys (FK)** enforcing Entity & Referential Integrity automatically. |
+| **Multi-User Concurrency & Security** | Limited simultaneous editing & coarse file-level password. | Row/table locking for simultaneous multi-user transactions + fine-grained role-based access control. |
+
+### 2. Four Core Database Objects in Compulsory DBMS (數據庫四大核心物件)
+
+| Object | Chinese Name | Primary Purpose & Exam Advantage |
+| :--- | :--- | :--- |
+| **1. Table (資料表)** | 資料表 | Stores structured data in rows (**Records**) and columns (**Fields**) with defined data types (`INT`, `VARCHAR`, `DATE`, `BOOLEAN`), **Primary Key (PK)**, and **Foreign Key (FK)**. |
+| **2. Form (表單)** | 表單 | User-friendly GUI screen displaying **one record at a time** for data entry/editing; embeds **validation rules, dropdown lists, and hides sensitive fields** to reduce human input error. |
+| **3. Query (查詢 — SQL / QBE)** | 查詢 | Extracts, filters, sorts, and aggregates dynamic subsets of records matching criteria using **QBE (Query-by-Example, 範例查詢)** visual grids or **SQL (Structured Query Language)**. |
+| **4. Report (報表)** | 報表 | Professionally formatted, read-only summary layout with headers, footers, groupings, subtotals, and page numbers ready for **printing or PDF distribution** (e.g., student report cards, monthly invoices). |
+
+### 3. Paper 1 Core SQL Queries (Single-Table & Basic Aggregation)
+
+```sql
+-- 1. Filter, Logical Operators, Sorting (ASC / DESC)
+SELECT StudentID, Name, Score
+FROM STUDENT
+WHERE Class = '6A' AND Score >= 80
+ORDER BY Score DESC, Name ASC;
+
+-- 2. Range (BETWEEN is INCLUSIVE!), List (IN), Wildcard (LIKE), Distinct Values
+SELECT DISTINCT Class FROM STUDENT;
+SELECT Name FROM STUDENT WHERE Score BETWEEN 60 AND 79;
+SELECT Name FROM STUDENT WHERE Class IN ('6A', '6B') AND Name LIKE 'Chan%';
+
+-- 3. Aggregate Functions & Grouping
+SELECT Class, COUNT(*) AS NumStudents, AVG(Score) AS MeanScore, MAX(Score) AS TopScore
+FROM STUDENT
+GROUP BY Class
+HAVING AVG(Score) >= 75;
+
+-- 4. Core Data Modification (DML)
+INSERT INTO STUDENT (StudentID, Name, Class, Score) VALUES ('S108', 'Lee Ka Ming', '6A', 88);
+UPDATE STUDENT SET Score = Score + 2 WHERE Class = '6A';
+DELETE FROM STUDENT WHERE StudentID = 'S108';
+```
+
+### 4. Data Interchange & Export/Import Formats (數據交換格式)
+Moving data seamlessly between Spreadsheets, Databases, and Python programs requires open plain-text interchange formats:
+- **CSV (Comma-Separated Values, 逗號分隔值):** Lightweight plain text where each line is a record and commas separate fields. Universally supported by Excel, DBMS, and Python, **but cannot preserve formulas, formatting, or multi-sheet structures** (and values containing commas must be enclosed in `"quotes"`).
+- **TSV (Tab-Separated Values):** Uses Tab characters (`\t`) instead of commas — cleaner when text contains commas (like addresses).
+- **JSON (JavaScript Object Notation) / XML (Extensible Markup Language):** Hierarchical self-describing text formats widely used in Web APIs and modern data exchange.
+
+---
+
+## Book A2 Quick Revision Checklist
+- [ ] Apply **Relative (`B2`), Absolute (`$B$2`), and Mixed (`$B2`, `B$2`)** references flawlessly when copying formulas.
+- [ ] Identify the exact cause & fix of all **7 Spreadsheet Error Codes** (`#DIV/0!`, `#VALUE!`, `#NAME?`, `#REF!`, `#N/A`, `#NUM!`, `#####`).
+- [ ] Master `COUNT` vs `COUNTA`, `SUMIF` vs `SUMIFS`, **`VLOOKUP(..., TRUE/FALSE)`**, `INDEX/MATCH`, `RANK`, `LEFT/MID/RIGHT/FIND`, **Pivot Tables**, **Goal Seek**, and **Chart Selection**.
+- [ ] Explain the roles of **Tables, Forms, Queries (QBE/SQL), and Reports** in a DBMS, write clean Paper 1 SQL, and explain **CSV/JSON** data exchange.
 
 ---
 
@@ -550,7 +642,17 @@ Every machine-code instruction executes through four repeating stages synchronis
 4. **Store / Write-Back (寫回儲存):**
    - The **ALU** writes the result into the **Accumulator (ACC)**, or (for a `STORE` instruction) copies the destination address to `MAR`, data to `MDR`, and issues a `WRITE` signal on the Control Bus to save it into RAM.
 
-> **Pipelining (管線處理):** Modern CPUs overlap stages of consecutive instructions like a factory assembly line — while Instruction 1 is being **Executed**, Instruction 2 is being **Decoded**, and Instruction 3 is being **Fetched** — dramatically boosting instruction throughput!
+#### Common Assembly / Machine-Code Instruction Set (常見組合語言助記符 — Exam Trace Reference)
+| Mnemonic | Meaning | Register / Memory Effect |
+| :--- | :--- | :--- |
+| **`LOAD addr`** | Load value from RAM into ACC | `ACC ← Memory[addr]` |
+| **`STORE addr`** | Store ACC value into RAM | `Memory[addr] ← ACC` |
+| **`ADD addr` / `SUB addr`** | Add / Subtract RAM value with ACC | `ACC ← ACC ± Memory[addr]` |
+| **`JMP addr` (`BRA`)** | Unconditional Jump / Branch | `PC ← addr` |
+| **`BRZ addr` / `BRP addr`** | Branch if `ACC == 0` / if `ACC >= 0` | Conditional `PC ← addr` (implements `if` & loops!) |
+| **`INP` / `OUT` / `HLT`** | Input to ACC / Output ACC / Halt CPU | I/O transfer or stop program |
+
+> **Pipelining (管線處理) & Complementary Hardware:** Modern CPUs overlap stages of consecutive instructions like a factory assembly line (fetching Instruction 3 while decoding Instruction 2 and executing Instruction 1). Meanwhile, the **Motherboard (主機板)** links the CPU, RAM, and **Chipset (晶片組)**, a **CMOS Battery (CMOS 電池)** preserves real-time clock & BIOS settings when powered off, and a **GPU (Graphics Processing Unit, 圖形處理器)** uses thousands of small parallel cores to accelerate 3D graphics rendering, video encoding, and AI/machine-learning matrix math!
 
 ### 1.5 Five Key Factors Affecting CPU Performance (影響 CPU 效能五大因素)
 
@@ -627,6 +729,9 @@ Every machine-code instruction executes through four repeating stages synchronis
   - **Inkjet Printer (噴墨打印機):** Sprays liquid ink droplets; **cheap upfront, vivid photo quality**, slower, expensive ink cartridges, ink smears if wet.
   - **Thermal Printer (熱感打印機):** Heats special coated paper without ink/toner; compact and fast (POS receipts, shipping labels), fades over time.
   - **3D Printer (三維打印機):** Additive manufacturing laying melted filament/resin layer-by-layer (prototyping, medical models).
+- **Display & Touchscreen Technologies (顯示器與觸控屏規格):**
+  - **Monitor Key Specs:** **Resolution** (e.g., `1920×1080` Full HD, `3840×2160` 4K), **Refresh Rate (更新率, Hz — 60/120/144 Hz)** for smooth motion, **Response Time (反應時間, ms)** to prevent ghosting, **Aspect Ratio** (`16:9`), and **Panel Type**: **OLED (Organic LED)** offers self-lit pixels (true blacks, infinite contrast, thin/flexible, risk of burn-in) vs. **LCD/LED** (uses backlight, cheaper, durable, lower contrast).
+  - **Touchscreens:** **Capacitive (電容式 — smartphones/tablets)** detects human finger's electrical conductivity → supports **multi-touch**, sharp glass, fails with thick gloves; **Resistive (電阻式 — legacy POS/ATMs)** detects physical pressure between two layers → works with stylus/gloves, cheap, single-touch only.
 - **Common Interfaces / Ports:** **USB-C / USB 3.x** (universal data + power delivery), **Thunderbolt** (ultra-high-speed data + video), **HDMI / DisplayPort** (digital HD audio+video), **RJ-45 Ethernet** (wired LAN), **Bluetooth** (short-range low-power PAN peripherals).
 - **Serial vs. Parallel Data Transmission (序列傳輸 vs. 並行傳輸):**
   - **Serial (序列):** Sends **1 bit at a time** over a single wire/pair (e.g., USB, SATA, PCIe, Ethernet). Reliable over long distances and at **ultra-high clock speeds** because it avoids **Data Skew (數據偏移 — bits arriving out of sync)** and **Crosstalk (串擾)**.
@@ -669,13 +774,22 @@ Every machine-code instruction executes through four repeating stages synchronis
 
 ## B4. System Software & Application Software (系統軟件與應用軟件)
 
-### 4.1 Operating System (OS, 作業系統) — Six Core Functions
-1. **Process Management & Scheduling (行程管理與排程):** Allocates CPU time slices among running programs to achieve **Multitasking (多工處理)**; manages process states (Ready, Running, Waiting).
+### 4.1 Operating System (OS, 作業系統) — Six Core Functions & Process States
+1. **Process Management & Scheduling (行程管理與排程):** Allocates CPU time slices among running programs to achieve **Multitasking (多工處理)**; performs **Context Switching (上下文切換)** across process states (**New → Ready → Running ↔ Waiting/Blocked → Terminated**).
+   - *Key Distinction:* **Multitasking (多工)** = OS rapidly switches 1+ CPU cores among multiple programs; **Multithreading (多執行緒)** = one program runs multiple concurrent threads (e.g., browser rendering + downloading); **Multiprocessing (多處理器並行)** = using multiple physical CPU cores simultaneously!
 2. **Memory Management (記憶體管理):** Allocates and frees RAM blocks for active processes, prevents one app from overwriting another's memory, and manages **Virtual Memory**.
 3. **File Management (檔案管理):** Organises hierarchical folders/directories, file naming, read/write permissions, and tracks physical storage allocation on SSD/HDD.
 4. **Device / I/O Management (裝置管理):** Communicates with hardware peripherals via **Device Drivers (驅動程式)**, manages interrupts, buffers, and print **spooling**.
 5. **User Interface (用戶介面):** Provides interaction via **GUI (Graphical User Interface, 圖形介面 — WIMP: Windows, Icons, Menus, Pointer)** (intuitive, beginner-friendly, uses more RAM/CPU) or **CLI (Command-Line Interface, 命令列介面)** (text commands, low resource usage, fast & scriptable for experts/admins), plus Touch/Voice UI.
 6. **Security & Account Management (保安與帳戶管理):** User authentication (passwords/biometrics), access privileges (Admin vs. Standard user), and file encryption.
+
+#### Classic Paper 1 Scenario — Diagnosing Hardware Bottlenecks & Upgrade Decisions
+| Observed Symptom | Root Hardware Bottleneck | Most Effective Upgrade |
+| :--- | :--- | :--- |
+| Severe lag & constant disk noise when opening 20 browser tabs + Photoshop | **Insufficient physical RAM** (causing Virtual Memory **Thrashing**) | **Add more RAM** (e.g., 8 GB → 16/32 GB) |
+| Slow OS boot-up & slow loading of large files/games on an older PC | Slow mechanical **HDD** (seek time + rotational latency) | **Upgrade HDD to NVMe/SATA SSD** |
+| Slow 3D gaming FPS, choppy 4K video editing, or slow AI rendering | Underpowered integrated graphics | **Install a dedicated GPU** |
+| Slow batch video encoding / compiling huge codebases with CPU at 100% | Limited CPU cores / clock speed | **Upgrade to faster multi-core CPU** |
 
 ### 4.2 Utility Programs (公用程式) & Device Drivers (驅動程式)
 - **Device Driver (驅動程式):** Translates generic OS commands into hardware-specific control instructions for a particular device (e.g., printer, GPU, network card).
@@ -720,325 +834,441 @@ Every machine-code instruction executes through four repeating stages synchronis
 
 ---
 
-# Book C: Internet and its Applications (互聯網及其應用)
+# Book C1: Internet and its Applications I — Networking, Protocols & Internet Services (互聯網及其應用 一)
 
-> **Paper 1 Compulsory Module C** — Covers computer networking, topologies, packet switching, **TCP/IP**, **IPv4/IPv6**, **DNS**, Internet services & cloud computing, elementary web authoring (**HTML5**, **CSS Box Model**, **Web Accessibility**), and **Internet Security** (CIA Triad, Malware, Cyber Attacks, Encryption, Digital Signatures, Digital Certificates, HTTPS).
+> **Paper 1 Compulsory Module C (Volume 1 of 2)** — Covers **Network Types & Architectures**, **Topologies & Transmission Media**, **Network Hardware (Switch, Router, Modem, Proxy)**, **Internet Access & Broadband**, **Packet Switching**, **TCP/IP & OSI Models**, **IPv4 Subnet Masking / DHCP / NAT / IPv6**, **DNS & URL Anatomy**, **Email / Web / Streaming Protocols**, **Search Engines**, **Cloud Computing**, and **E-Commerce**.
 
 ---
 
-## C1. Networking & Internet Basics (網絡與互聯網基礎)
+## C1.1 Network Types, Architectures & Topologies
 
-### 1.1 Network Types by Geographic Scope (按覆蓋範圍分類)
+### 1. Network Classification by Geographic Scope (按覆蓋範圍分類)
 
-| Type | Full Name & Chinese | Coverage & Characteristics | Example |
+| Type | Full Name & Chinese | Coverage & Characteristics | Concrete Example |
 | :--- | :--- | :--- | :--- |
-| **PAN** | **Personal Area Network (個人區域網絡)** | Short range (~1–10 m) around one individual via Bluetooth/USB/NFC. | Smartphone paired with wireless earbuds & smartwatch. |
-| **LAN** | **Local Area Network (區域網絡)** | Single room, school campus, or office building; high speed (1–10 Gbps), privately owned cables/switches. | School computer lab connected via Ethernet. |
-| **WLAN** | **Wireless LAN (無線區域網絡)** | LAN using **Wi-Fi (IEEE 802.11)** radio waves via **WAPs (Wireless Access Points)**; high mobility, slightly lower security/stability than wired Ethernet. | Campus Wi-Fi network. |
-| **MAN** | **Metropolitan Area Network (都會區域網絡)** | Spans a city or large university district, linking multiple LANs via fibre-optic rings. | City-wide university backbone or MTR station network. |
-| **WAN** | **Wide Area Network (廣域網絡)** | Spans countries/continents using leased telecom lines, undersea fibre cables, and satellites. | **The Internet** (the largest public WAN); multinational bank network. |
-| **VPN** | **Virtual Private Network (虛擬私人網絡)** | Creates an **encrypted tunnel** over the public Internet so remote users securely access a private LAN and hide IP traffic. | Staff working from home accessing company intranet safely over public Wi-Fi. |
+| **PAN** | **Personal Area Network (個人區域網絡)** | Short range (~1–10 m) around one person via Bluetooth / NFC / USB. | Smartphone paired with wireless earbuds & smartwatch. |
+| **LAN** | **Local Area Network (區域網絡)** | Single building/campus; high speed (1–10 Gbps), privately managed switches/cables. | School computer lab connected via Cat6 Ethernet. |
+| **WLAN** | **Wireless LAN (無線區域網絡)** | LAN using **Wi-Fi (IEEE 802.11)** radio waves via **WAPs**; high mobility, more interference & security exposure than wired LAN. | Campus Wi-Fi network. |
+| **MAN** | **Metropolitan Area Network (都會區域網絡)** | Spans a city or university district connecting multiple LANs via fibre rings. | MTR station inter-branch backbone / HK academic network. |
+| **WAN** | **Wide Area Network (廣域網絡)** | Spans countries/continents via leased telecom lines, undersea fibre, satellites. | **The Internet** (largest public WAN); multinational bank WAN. |
+| **VPN** | **Virtual Private Network (虛擬私人網絡)** | Creates an **encrypted tunnel** over the public Internet so remote staff safely access a private LAN and conceal IP traffic. | Remote employee accessing company intranet over café Wi-Fi. |
 
-### 1.2 Network Architectures: Client–Server vs. Peer-to-Peer (P2P)
+### 2. Network Architectures: Client–Server vs. Peer-to-Peer (P2P)
 
 | Criterion | **Client–Server (主從式架構)** | **Peer-to-Peer — P2P (點對點架構)** |
 | :--- | :--- | :--- |
-| **Role of Nodes** | Dedicated **Server (伺服器)** provides centralised resources/services; **Clients (客戶端)** send requests. | Every computer (**Peer**) acts as **both client and server**, sharing files/bandwidth directly. |
-| **Security & Management** | **Centralised** user accounts, access control, and backups — easy to manage and secure. | Decentralised — difficult to control permissions, enforce backups, or prevent malware spread. |
-| **Cost & Scalability** | Higher initial hardware/admin cost; **Server is a single point of failure (單點故障)** and bandwidth bottleneck. | Low setup cost (no dedicated server); scales bandwidth well as more peers seed files (e.g., BitTorrent). |
-| **Examples** | Web browsing (HTTP), school LMS, banking, email servers. | BitTorrent file sharing, blockchain networks, small home workgroups. |
+| **Roles** | Dedicated **Server** serves centralised files/apps; **Clients** send requests. | Every node (**Peer**) acts as **both client and server**, sharing directly. |
+| **Management & Security** | **Centralised** user accounts, access control, and backups — easy to secure. | Decentralised — hard to enforce permissions, backups, or block malware. |
+| **Cost & Fault Tolerance** | Higher hardware/admin cost; **Server = single point of failure (單點故障)** & bottleneck. | Low setup cost (no server); aggregate upload bandwidth scales as more peers join. |
+| **Examples** | WWW (HTTP/S), school LMS, banking, email servers. | BitTorrent, blockchain networks, small home workgroups. |
 
-### 1.3 Network Topologies & Packet Switching (網絡拓撲與封包交換)
+### 3. Network Topologies & Packet Switching
 
-![Book C: Network Topologies, Packet Switching & TCP/IP 4-Layer Model](images/07_network_topologies_and_packet_switching.svg)
+![Book C1: Network Topologies, Packet Switching & TCP/IP 4-Layer Model](images/07_network_topologies_and_packet_switching.svg)
 
-| Topology | Pros | Cons |
+| Topology | Advantages | Disadvantages |
 | :--- | :--- | :--- |
-| **Star (星型)** *(Most common in LANs)* | One broken cable affects only 1 node; easy to add devices & diagnose faults; dedicated switch bandwidth (no collisions). | Requires more cabling; **central Switch is a single point of failure**. |
-| **Bus (匯流排型)** | Cheapest, minimal cable needed. | Single backbone break downs entire LAN; heavy collisions under high traffic; requires **terminators** at both ends to prevent signal reflection. |
-| **Ring (環狀)** | Orderly token-passing avoids collisions even under heavy load. | A single cable/node break disrupts the entire unidirectional ring; hard to add/remove nodes without downtime. |
-| **Mesh (網狀)** | **Highest fault tolerance** (multiple redundant paths); traffic reroutes automatically (backbone of the Internet). | Extremely expensive and complex cabling (full mesh requires $\frac{n(n-1)}{2}$ links). |
+| **Star (星型)** *(Standard LAN)* | One broken cable isolates only 1 PC; easy expansion & fault diagnosis; dedicated switch bandwidth (no collisions). | More cable required; **central Switch is a single point of failure**. |
+| **Bus (匯流排型)** | Minimal cable, lowest upfront cost. | Backbone cable break kills entire LAN; collisions slow heavy traffic; requires **terminators** at both ends to prevent signal reflection. |
+| **Ring (環狀)** | Token-passing eliminates collisions even under heavy traffic. | Single cable/node break halts unidirectional ring; adding a node disrupts traffic. |
+| **Mesh (網狀)** | **Highest fault tolerance** (multiple redundant paths; basis of the Internet). | Extremely costly & complex cabling (full mesh = $\frac{n(n-1)}{2}$ links). |
 
-### 1.4 Transmission Media (傳輸媒介)
+---
 
-- **Guided (Wired, 有線):**
-  - **Twisted Pair Cable — UTP / STP (雙絞線 — Cat5e / Cat6 / Cat6a):** Twisted copper pairs cancel **Electromagnetic Interference (EMI)**; cheap, flexible, standard for Ethernet LANs (max ~100 m per segment).
-  - **Coaxial Cable (同軸電纜):** Shielded copper core; better EMI resistance than UTP; used in cable TV / broadband.
-  - **Optical Fibre (光纖):** Transmits **pulses of light** via total internal reflection inside glass/plastic fibres. **Ultra-high bandwidth, very long distance (km without repeaters), completely immune to EMI, hard to tap (high security)**; more expensive and fragile to sharp bends.
-- **Unguided (Wireless, 無線):**
-  - **Wi-Fi (IEEE 802.11 — 2.4 GHz / 5 GHz / 6 GHz):** 2.4 GHz has wider range/wall penetration but slower speed & more interference; 5/6 GHz gives much faster throughput over shorter range.
-  - **Bluetooth:** Short-range (~10 m), low-power PAN peripherals.
-  - **Cellular (4G LTE / 5G):** Wide mobile broadband coverage; 5G offers ultra-low latency and high device density for IoT/autonomous vehicles.
-  - **Satellite / Microwave:** Line-of-sight long-distance transmission for remote/rural areas and maritime/aviation links (higher latency for geostationary satellites).
+## C1.2 Transmission Media, Network Hardware & Broadband Access
 
-### 1.5 Core Network Hardware Devices (核心網絡硬件)
+### 1. Guided (Wired) vs. Unguided (Wireless) Transmission Media
 
-| Device | Chinese Name | Key Function & Exam Distinction |
+- **Twisted Pair Cable — UTP / STP (雙絞線 — Cat5e / Cat6 / Cat6a):** Twisted copper pairs cancel **Electromagnetic Interference (EMI)**; cheap, flexible, standard for LANs (max ~100 m per run).
+- **Coaxial Cable (同軸電纜):** Shielded copper core; better EMI shielding than UTP; used in cable TV / broadband.
+- **Optical Fibre (光纖):** Transmits **light pulses** via total internal reflection inside glass/plastic core. **Ultra-high bandwidth, long distance (km without repeaters), completely immune to EMI, difficult to wiretap**; higher cost & fragile to sharp bending.
+- **Wi-Fi (IEEE 802.11 — 2.4 GHz / 5 GHz / 6 GHz):** 2.4 GHz travels farther through walls but suffers congestion/slower speeds; 5/6 GHz delivers much faster speeds over shorter distances.
+- **Bluetooth / Cellular (4G LTE / 5G) / Satellite / Microwave:** Bluetooth = low-power PAN; 5G = ultra-low latency & high IoT density; Satellite = remote/maritime coverage (higher propagation latency for geostationary orbits).
+
+### 2. Core Network Devices (核心網絡硬件)
+
+| Device | Chinese Name | Key Function & HKEAA Exam Distinction |
 | :--- | :--- | :--- |
-| **NIC** *(Network Interface Card)* | 網絡介面卡 | Hardware enabling a device to connect to a network; burned-in globally unique **48-bit MAC Address (媒體存取控制位址)** (e.g., `00:1A:2B:3C:4D:5E`). |
-| **Switch** | 交換器 | Connects devices **within a LAN**; inspects destination **MAC address** and forwards frames **ONLY to the intended target port** (reduces collisions & improves security compared to a legacy **Hub 集線器**, which blindly broadcasts to all ports!). |
-| **Router** | 路由器 | Connects **different networks** (e.g., home LAN to ISP WAN/Internet); inspects destination **IP address**, consults its **Routing Table (路由表)** to choose the best path for packets, and performs **NAT** & **DHCP**. |
-| **Modem** *(Modulator-Demodulator)* | 數據機 | Converts digital computer signals to analogue/optical carrier signals for ISP transmission lines (fibre/telephone/coax) and vice versa. |
-| **WAP** *(Wireless Access Point)* | 無線存取點 | Bridges wireless Wi-Fi devices into a wired Ethernet LAN. |
+| **NIC** *(Network Interface Card)* | 網絡介面卡 | Connects a host to a network; carries a globally unique **48-bit MAC Address (媒體存取控制位址)** (e.g., `00:1A:2B:3C:4D:5E`). |
+| **Switch** | 交換器 | Connects devices **within the SAME LAN**; reads destination **MAC address** and forwards frames **ONLY to the target port** (prevents collisions & eavesdropping unlike a legacy **Hub 集線器**, which blindly broadcasts to all ports!). |
+| **Router** | 路由器 | Connects **DIFFERENT networks** (e.g., LAN ↔ ISP WAN); inspects destination **IP address**, uses its **Routing Table (路由表)** to pick the best path, and runs **NAT** & **DHCP**. |
+| **Modem** *(Modulator–Demodulator)* | 數據機 | Converts digital LAN signals into analogue/optical carrier signals for ISP lines (fibre/telephone/coax) and vice versa. |
+| **WAP** *(Wireless Access Point)* | 無線存取點 | Bridges Wi-Fi wireless clients into a wired Ethernet LAN. |
+| **Proxy Server** | 代理伺服器 | Intermediary between internal clients and the Internet providing **(1) Web Caching** (faster repeat loads, saves bandwidth), **(2) Content Filtering** (blocks restricted sites), and **(3) IP Anonymity** (hides internal client IPs). |
+| **Repeater / Gateway** | 中繼器／閘道器 | **Repeater** amplifies/regenerates weak signals over long cables; **Gateway** translates between dissimilar network protocols/architectures. |
 
-### 1.6 Packet Switching (封包交換) vs. Circuit Switching (電路交換)
+### 3. Broadband & Internet Access Technologies (寬頻與互聯網接入方式)
+- **FTTH (Fibre-to-the-Home, 光纖入屋):** Direct optical fibre to home/school — symmetrical gigabit speeds (`1000 Mbps+`), ultra-low latency, immune to EMI.
+- **ADSL (Asymmetric Digital Subscriber Line):** Uses existing copper telephone lines; download speed >> upload speed; speed degrades sharply with distance from exchange.
+- **Mobile Broadband (4G LTE / 5G) & Tethering (手機熱點分享):** Connects anywhere with cellular coverage; subject to data caps, signal congestion, and battery drain.
 
-- **Circuit Switching (電路交換 — legacy telephone):** Reserves a dedicated physical path exclusively between caller and receiver for the entire call → steady quality, but wastes bandwidth during silences and drops call if the link breaks.
-- **Packet Switching (封包交換 — the Internet):** Splits messages into small **Packets (封包)**, each containing:
+---
+
+## C1.3 Packet Switching, TCP/IP, IP Addressing & Subnetting
+
+### 1. Packet Switching (封包交換) vs. Circuit Switching (電路交換)
+- **Circuit Switching (legacy phone):** Reserves an exclusive dedicated physical circuit for the whole call → constant quality, wastes idle capacity, disconnects if the line breaks.
+- **Packet Switching (the Internet):** Splits messages into **Packets (封包)**, each with:
   1. **Header (標頭):** Source IP, Destination IP, **Sequence Number (序號)**, Protocol.
-  2. **Payload (有效載荷):** Chunk of actual user data.
-  3. **Trailer (尾端):** Error-checking code such as **CRC (Cyclic Redundancy Check, 循環冗餘校驗)** / Checksum.
-  - Packets travel **independently** across different router paths around congestion or broken links, may arrive **out of order**, and are **reassembled** in sequence by TCP at the destination (corrupted/missing packets are automatically retransmitted).
+  2. **Payload (有效載荷):** Chunk of user data.
+  3. **Trailer (尾端):** Error-checking code (**CRC — Cyclic Redundancy Check** / Checksum).
+  - Packets travel **independently** via dynamic router paths around congestion/outages, may arrive **out of order**, and are **reassembled** in order by TCP at the destination (missing/corrupted packets are retransmitted).
 
-### 1.7 TCP/IP 4-Layer Model, TCP vs. UDP & IP Addressing
+### 2. TCP/IP 4-Layer Model (& OSI 7-Layer Reference)
 
-| TCP/IP Layer | Protocols | Core Responsibility |
-| :--- | :--- | :--- |
-| **4. Application Layer (應用層)** | `HTTP/HTTPS`, `DNS`, `SMTP`, `POP3`, `IMAP`, `FTP`, `SSH` | Interfaces directly with user applications and formats application messages. |
-| **3. Transport Layer (傳輸層)** | **`TCP`**, **`UDP`** | Breaks data into segments, assigns **Port Numbers**, manages reliability & flow control. |
-| **2. Internet Layer (網際層)** | **`IP`** (`IPv4`, `IPv6`) | Assigns logical **IP Addresses** and routes packets across interconnected networks. |
-| **1. Network Access Layer (網絡存取層)** | `Ethernet`, `Wi-Fi`, `MAC` | Physical transmission over cables/radio and local LAN frame delivery via MAC addresses. |
+| TCP/IP Layer | Corresponding OSI Layers | Protocols | Responsibility |
+| :--- | :--- | :--- | :--- |
+| **4. Application** | Application, Presentation, Session | `HTTP/S`, `DNS`, `SMTP`, `POP3`, `IMAP`, `FTP`, `SSH` | Interfaces with user software & formats messages. |
+| **3. Transport** | Transport | **`TCP`**, **`UDP`** | Port numbers, segmentation, reliability, flow control. |
+| **2. Internet** | Network | **`IP`** (`IPv4`, `IPv6`) | Logical IP addressing & cross-network routing. |
+| **1. Network Access** | Data Link, Physical | `Ethernet`, `Wi-Fi`, `MAC` | Physical medium transmission & local MAC frame delivery. |
 
-#### TCP vs. UDP (Classic DSE Comparison!)
-- **TCP (Transmission Control Protocol, 傳輸控制協定):** **Connection-oriented** (3-way handshake), **reliable** (acknowledgements `ACK`, retransmits lost packets, guarantees **in-order delivery**). Higher overhead/latency → used for **web pages (HTTP/S), email, file downloads, banking**.
-- **UDP (User Datagram Protocol, 用戶數據報協定):** **Connectionless**, **unreliable** (no handshake, no retransmission, may arrive out of order or drop packets). **Very low latency / fast** → used for **live video streaming, VoIP calls, online gaming, DNS lookups**.
+#### TCP vs. UDP (Classic Exam Comparison)
+- **TCP (Transmission Control Protocol, 傳輸控制協定):** Connection-oriented (3-way handshake), **reliable** (`ACK` acknowledgements, retransmits lost packets, **guarantees in-order delivery**). Higher overhead → **web browsing, email, banking, file downloads**.
+- **UDP (User Datagram Protocol, 用戶數據報協定):** Connectionless, **unreliable** (no handshake, no retransmission, may drop/reorder packets). **Minimal latency** → **live video streaming, VoIP calls, online gaming, DNS queries**.
 
-#### IP Addressing, DHCP, NAT & DNS
+### 3. IPv4 Subnet Masking, Private IPs, DHCP, NAT & IPv6
+
+![Book C1 & C2: IPv4 Subnet Masking & Secure LAN Architecture](images/14_book_c_subnetting_and_wifi_security.svg)
+
 - **IPv4 vs. IPv6:**
-  - **IPv4:** **32-bit** (4 octets `0–255` separated by dots, e.g., `192.168.1.10`) → $2^{32} \approx 4.3\text{ billion}$ addresses (**exhausted!**).
-  - **IPv6:** **128-bit** (8 groups of 4 hex digits separated by colons, e.g., `2001:0db8::1`) → $2^{128} \approx 3.4 \times 10^{38}$ addresses (virtually inexhaustible for IoT, built-in IPsec security, simpler header).
-- **Public IP vs. Private IP & NAT (Network Address Translation, 網絡位址轉換):**
-  - Private IP ranges (`10.x.x.x`, `172.16–31.x.x`, `192.168.x.x`) are reused inside every LAN and are **not routable** on the public Internet.
-  - A home/school Router uses **NAT** to translate multiple internal Private IPs into **one shared Public IP** — conserving scarce IPv4 addresses and hiding internal device IPs!
-- **Static IP vs. Dynamic IP (DHCP — Dynamic Host Configuration Protocol, 動態主機組態協定):**
-  - **Static IP:** Manually fixed permanently — essential for **web servers, DNS servers, network printers**.
-  - **Dynamic IP (via DHCP Server):** Automatically leased temporarily to connecting devices — eliminates manual configuration errors and prevents IP conflicts!
-- **Subnet Mask (子網絡遮罩, e.g., `255.255.255.0`):** Splits an IP address into **Network ID** and **Host ID** to determine whether a destination is on the same LAN or must be sent to the **Default Gateway (預設閘道 — Router)**.
-- **DNS (Domain Name System, 域名系統):** Distributed directory translating human-friendly **Domain Names** (e.g., `www.hkeaa.edu.hk`) into numerical **IP Addresses** (e.g., `202.x.x.x`) so browsers can connect to the server.
-- **URL (Uniform Resource Locator, 統一資源定位符) Anatomy:**  
-  `https://www.hkeaa.edu.hk:443/en/hkdse/index.html?year=2027#ict`
-  - `https` = **Protocol / Scheme** · `www.hkeaa.edu.hk` = **Domain Name (Host)** · `:443` = **Port** · `/en/hkdse/index.html` = **File Path** · `?year=2027` = **Query String** · `#ict` = **Fragment/Anchor**.
+  - **IPv4:** **32-bit** (4 decimal octets `0–255`, e.g., `192.168.1.20`) → $2^{32} \approx 4.3\text{ billion}$ addresses (**exhausted**).
+  - **IPv6:** **128-bit** (8 groups of 4 hex digits, e.g., `2001:0db8::1`) → $2^{128} \approx 3.4 \times 10^{38}$ addresses (virtually limitless for IoT, built-in IPsec, simpler header).
+- **Subnet Mask (子網絡遮罩) & Same-LAN Bitwise `AND` Check:**
+  - Applying **Bitwise `AND`** between an IP address and its **Subnet Mask** (e.g., `255.255.255.0` or `/24`) extracts the **Network ID** (`192.168.1.0`), separating it from the **Host ID** (`.20`).
+  - **Usable Hosts in `/24`:** $2^8 - 2 = 254$ hosts (`.1` to `.254`), because `.0` is reserved as the **Network Address** and `.255` is reserved as the **Broadcast Address**!
+  - **Routing Rule:** If Source & Destination share the **same Network ID**, traffic goes **directly via the LAN Switch**; if **different**, the host sends packets to its **Default Gateway (預設閘道 — Router)**!
+- **Private IP + NAT (Network Address Translation) + DHCP:**
+  - Private IP blocks (`10.x.x.x`, `172.16–31.x.x`, `192.168.x.x`) are reused inside every private LAN. **NAT** on the router maps many internal Private IPs onto **one shared Public IP** (conserves IPv4 & conceals internal device IPs).
+  - **DHCP (Dynamic Host Configuration Protocol)** automatically leases IP, Subnet Mask, Default Gateway, and DNS settings to connecting devices (eliminates manual config errors & IP conflicts). **Static IPs** are reserved for servers & network printers.
+- **DNS (Domain Name System, 域名系統):** Distributed directory translating human-friendly domain names (e.g., `www.hkeaa.edu.hk`) into numerical IP addresses. **Top-Level Domains (TLDs)** indicate type/region (`.com`, `.org`, `.hk`, `.edu.hk`, `.gov.hk`).
+- **URL Anatomy:** `https://www.hkeaa.edu.hk:443/en/hkdse/index.html?year=2027#ict` → Protocol · Domain/Host · Port · Path · Query String · Anchor/Fragment.
 
 ---
 
-## C2. Internet Services, Email Protocols & Cloud Computing
+## C1.4 Internet Services, Streaming, Cloud Computing & E-Commerce
 
-### 2.1 Common Application Protocols & Default Ports
+### 1. Core Application Protocols & Default Ports
 
-| Protocol | Port | Purpose |
+| Protocol | Port | Function |
 | :--- | :---: | :--- |
-| **HTTP / HTTPS** | `80` / `443` | Transfers web pages; **HTTPS** encrypts traffic via **TLS/SSL** to prevent eavesdropping & tampering. |
-| **DNS** | `53` | Translates domain names into IP addresses. |
-| **SMTP** *(Simple Mail Transfer Protocol)* | `25` / `587` | **Sends (pushes)** outgoing emails from client to mail server and between mail servers. |
-| **POP3** *(Post Office Protocol v3)* | `110` / `995` | **Downloads** emails to a single local device and typically **deletes** them from the server → offline access, saves server space, **does NOT sync across multiple devices**. |
-| **IMAP** *(Internet Message Access Protocol)* | `143` / `993` | **Synchronises** emails & folders directly on the mail server → read/sent status stays synced across phone, tablet, and PC (requires more server storage). |
-| **FTP / SFTP** | `21` / `22` | Transfers files between client and server; **SFTP** runs encrypted over **SSH (Secure Shell, Port 22)** (unlike plain FTP/Telnet which send passwords in plaintext!). |
+| **HTTP / HTTPS** | `80` / `443` | Web page transfer; **HTTPS** encrypts via TLS/SSL. |
+| **DNS** | `53` | Domain Name → IP resolution. |
+| **SMTP** *(Simple Mail Transfer Protocol)* | `25` / `587` | **Sends (pushes)** outgoing emails client → server and server → server. |
+| **POP3** *(Post Office Protocol v3)* | `110` / `995` | **Downloads** emails to 1 local device & usually deletes from server → works offline, **no multi-device sync**. |
+| **IMAP** *(Internet Message Access Protocol)* | `143` / `993` | **Synchronises** emails & folders on the server → read/sent status synced across phone, tablet & PC. |
+| **FTP / SFTP** | `21` / `22` | File transfer; **SFTP** runs encrypted over **SSH (Port 22)** (never send credentials over plaintext FTP/Telnet!). |
 
-### 2.2 Web Mechanics, Search Engines & Cloud Computing
-- **Cookies (小型文字檔案):** Small key-value files stored on the **client's browser** by a website to remember login sessions, shopping carts, language preferences, and tracking analytics (since HTTP is **stateless**).
-- **Web Caching (網頁快取):** Temporarily stores static web assets (images, CSS, JS) locally in the browser or on a **Proxy Server / CDN (Content Delivery Network)** → speeds up repeat loads and reduces server/ISP bandwidth!
-- **Search Engines (搜尋引擎):** Operate in 3 phases: (1) **Web Crawling / Spidering (網絡爬蟲)** follows links to discover pages → (2) **Indexing (建立索引)** extracts keywords into a massive inverted index → (3) **Ranking (排序)** scores relevance & authority (**SEO — Search Engine Optimisation** improves organic ranking).
-- **Cloud Computing (雲端運算) Service Models:**
-  - **IaaS (Infrastructure as a Service, 基礎設施即服務):** Rents raw virtual servers, storage, and networking (e.g., AWS EC2, Azure VMs). Maximum control; user manages OS & apps.
-  - **PaaS (Platform as a Service, 平台即服務):** Provides managed runtime/database environment for developers to deploy code without managing OS patches (e.g., Heroku, Google App Engine, Supabase).
-  - **SaaS (Software as a Service, 軟件即服務):** Ready-to-use applications accessed via web browser on subscription (e.g., Google Docs, Microsoft 365, Canva, Gmail). Zero installation, automatic updates, cross-device collaboration.
-  - **Trade-offs of Cloud:** *Pros:* Elastic scalability, anywhere access, lower upfront CapEx, automatic backups. *Cons:* Dependent on Internet speed/uptime, ongoing subscription cost, data sovereignty & third-party security/privacy risks, vendor lock-in.
+### 2. Cookies, Caching, Streaming & Search Engines
+- **Cookies (小型文字檔案):** Small browser-stored text files maintaining state over stateless HTTP (logins, shopping carts, preferences):
+  - **Session Cookie** (deleted when browser closes) vs. **Persistent Cookie** (stored until expiry date — "Remember Me").
+  - **First-Party Cookie** (set by visited site) vs. **Third-Party Cookie** (set by external ad trackers across multiple sites → privacy concern!).
+- **Streaming vs. Downloading:** **Downloading** saves the complete file before playback (offline replay, consumes local storage); **Streaming** plays media continuously while downloading ahead into a **Buffer (緩衝區)** (instant start, saves storage, requires stable bandwidth; **Adaptive Bitrate Streaming** dynamically lowers resolution on slow links to prevent stalls!).
+- **CDN (Content Delivery Network, 內容傳遞網絡):** Geographically distributed edge servers caching static web assets & videos near users → slashes latency and offloads the origin server.
+- **Search Engines:** (1) **Crawling / Spidering** follows links → (2) **Indexing** builds inverted keyword index → (3) **Ranking** orders results by relevance/authority (**SEO — Search Engine Optimisation**).
+
+### 3. Cloud Computing Models & E-Commerce
+- **Cloud Service Models:**
+  - **IaaS (Infrastructure as a Service):** Virtual servers, storage, networks (AWS EC2, Azure VMs) — user manages OS & apps.
+  - **PaaS (Platform as a Service):** Managed runtime/database for developers (Google App Engine, Supabase, Heroku).
+  - **SaaS (Software as a Service):** Browser-ready apps (Google Docs, Microsoft 365, Canva, Gmail) — zero install, auto-updates.
+  - *Deployment:* **Public Cloud** (shared, cheapest) · **Private Cloud** (dedicated, highest compliance/security) · **Hybrid Cloud** (sensitive data private + burst workloads public).
+- **E-Commerce Models:** **B2C** (Business-to-Consumer: HKTVmall, Amazon), **B2B** (Business-to-Business: Alibaba wholesale), **C2C** (Consumer-to-Consumer: Carousell, eBay), **O2O** (Online-to-Offline: food delivery / online booking picked up in physical store).
 
 ---
 
-## C3. Elementary Web Authoring (HTML5, CSS & Accessibility)
+## Book C1 Quick Revision Checklist
+- [ ] Compare **PAN/LAN/WLAN/MAN/WAN/VPN**, **Client–Server vs. P2P**, **Star/Bus/Ring/Mesh**, and **Optical Fibre vs. UTP**.
+- [ ] Distinguish **NIC/MAC**, **Switch vs. Hub**, **Router**, **Modem**, **WAP**, and **Proxy Server**.
+- [ ] Explain **Packet Switching**, **TCP/IP 4 layers**, and **TCP vs. UDP**.
+- [ ] Perform a **Subnet Mask Bitwise AND** check, explain **NAT & DHCP**, **IPv4 vs. IPv6**, **DNS**, and **SMTP vs. POP3 vs. IMAP**.
+- [ ] Contrast **Cookies (Session/Persistent, 1st/3rd-party)**, **Streaming vs. Downloading**, **CDN**, **IaaS/PaaS/SaaS**, and **B2C/B2B/C2C/O2O**.
 
-### 3.1 HTML5 Document Structure & Essential Tags
+---
 
-**HTML (HyperText Markup Language, 超文本標記語言)** defines the **structure and content** of a web page using nested tags:
+# Book C2: Internet and its Applications II — Web Authoring & Internet Security (互聯網及其應用 二)
+
+> **Paper 1 Compulsory Module C (Volume 2 of 2)** — Covers **Elementary Web Authoring (HTML5, Forms, Multimedia, CSS Box Model, Responsive Web Design, Client vs. Server-Side Scripting, WCAG Accessibility)** and **Comprehensive Internet Security (CIA Triad, Wi-Fi WPA3/MAC Filtering, Firewall/DMZ/IDS, Malware & Attacks, Authentication/Biometrics FAR/FRR, Encryption, Digital Signatures, CA Certificates & HTTPS)**.
+
+---
+
+## C2.1 Elementary Web Authoring: HTML5 & CSS (基礎網頁編寫)
+
+### 1. Complete HTML5 Structure, Tables, Forms & Multimedia
+
+**HTML (HyperText Markup Language, 超文本標記語言)** structures web page content semantically:
 
 ```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8"> <!-- Prevents Chinese Mojibake! -->
-  <title>2027 HKDSE ICT Revision</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Enables RWD! -->
+  <title>2027 HKDSE ICT Notes</title>
   <link rel="stylesheet" href="style.css"> <!-- External CSS -->
 </head>
 <body>
-  <header><h1>ICT Study Portal</h1></header>
-  <main>
-    <p>Visit <a href="https://www.hkeaa.edu.hk" target="_blank">HKEAA</a>.</p>
+  <header><h1>ICT Portal</h1></header>
+  <nav>
+    <a href="#sec1">Jump to Section 1</a> |
+    <a href="https://www.hkeaa.edu.hk" target="_blank">HKEAA</a> |
+    <a href="mailto:ict@school.edu.hk">Email Us</a>
+  </nav>
+  <main id="sec1">
     <img src="images/cpu.svg" alt="Von Neumann CPU Diagram" width="600">
+    <!-- Native HTML5 Multimedia -->
+    <audio controls><source src="clip.mp3" type="audio/mpeg"></audio>
+    <video controls width="480"><source src="demo.mp4" type="video/mp4"></video>
 
     <!-- Table with colspan & rowspan -->
     <table border="1">
-      <tr><th colspan="2">2027 ICT Exam</th></tr>
-      <tr><td>Paper 1</td><td>55%</td></tr>
+      <tr><th colspan="2">2027 HKDSE ICT</th></tr>
+      <tr><td rowspan="2">Papers</td><td>Paper 1 (55%)</td></tr>
+      <tr><td>Paper 2 (25%)</td></tr>
     </table>
 
-    <!-- Form: POST hides sensitive payload from URL; GET puts params in URL -->
-    <form action="/submit" method="POST">
-      <label for="u">Username:</label>
-      <input type="text" id="u" name="username" required>
-      <button type="submit">Login</button>
+    <!-- Form: POST hides sensitive payload from URL; radio shares same 'name' -->
+    <form action="/register" method="POST">
+      <label for="u">Email:</label>
+      <input type="email" id="u" name="email" required>
+      <input type="password" name="pwd" minlength="8" required>
+      <input type="radio" name="elec" value="A"> Elective A
+      <input type="radio" name="elec" value="C"> Elective C
+      <input type="checkbox" name="agree" required> Agree to Privacy Policy
+      <button type="submit">Register</button>
     </form>
   </main>
 </body>
 </html>
 ```
 
-- **Relative URL vs. Absolute URL:**
-  - **Absolute URL:** Full address including protocol and domain (`https://example.com/images/cpu.svg`) — required for external websites.
-  - **Relative URL:** Path relative to current HTML file (`images/cpu.svg` or `../index.html`) — **portable** when moving an entire website folder to a new domain or local disk!
-- **Form Methods — `GET` vs. `POST`:**
-  - **`GET`:** Appends data to URL query string (`?q=cpu`); bookmarkable & cacheable, length-limited, **visible in browser history/URL (NEVER use for passwords!)**.
-  - **`POST`:** Sends data inside the HTTP request body; no practical size limit, not shown in URL — mandatory for logins, file uploads, and database updates.
+- **Relative URL (`images/cpu.svg`, `../index.html`) vs. Absolute URL (`https://domain.hk/img/a.png`):** Relative URLs stay intact when moving an entire website directory to another server or testing offline; Absolute URLs are required for external sites.
+- **Form `GET` vs. `POST`:**
+  - **`GET`:** Appends key-value pairs to the URL (`?q=cpu&sort=asc`); bookmarkable & cacheable, length-limited, **exposed in URL bar & browser history (NEVER use for passwords or personal data!)**.
+  - **`POST`:** Sends form data inside the HTTP request body; supports large uploads, not visible in URL — mandatory for logins, registrations, and database writes.
 
-### 3.2 CSS (Cascading Style Sheets, 層疊樣式表) & Box Model
+### 2. CSS (Cascading Style Sheets), Box Model & Responsive Web Design (RWD)
 
-**CSS** separates **visual presentation (styling)** from HTML structure — changing one external `.css` file updates the appearance of an entire multi-page website consistently!
-- **Three Ways to Apply CSS (Priority from HIGHEST to LOWEST):**
-  1. **Inline CSS:** `<p style="color: red;">` *(highest priority, poor maintainability)*
-  2. **Internal CSS:** `<style> p { color: blue; } </style>` inside `<head>` *(applies to 1 page)*
-  3. **External CSS:** `<link rel="stylesheet" href="style.css">` *(best practice — reusable across all pages + browser-cached!)*
-- **Selector Specificity:** **ID (`#header`)** > **Class (`.highlight`)** > **Element (`p`)**.
-- **CSS Box Model (盒模型 — see Diagram 08 below):** From innermost to outermost: **`Content` → `Padding` (inner space) → `Border` → `Margin` (outer transparent spacing)**.
+- **Why Separate CSS from HTML?** Consistent site-wide styling from a single external `.css` file, easier maintenance, cleaner HTML readability, and faster page loads (browser caches `.css` once).
+- **Three CSS Application Methods (Priority Highest → Lowest):**
+  1. **Inline CSS:** `<p style="color:red">` *(highest priority, worst maintainability)*
+  2. **Internal CSS:** `<style> ... </style>` in `<head>` *(applies to 1 page)*
+  3. **External CSS:** `<link rel="stylesheet" href="style.css">` *(best practice — shared across all pages!)*
+- **Selector Specificity:** **ID (`#banner`)** > **Class (`.card`)** > **Element (`p`)**; pseudo-classes like `a:hover` add interactive feedback.
+- **CSS Box Model (see Diagram 08 below):** Innermost to outermost → **`Content`** → **`Padding` (內邊距)** → **`Border` (邊框)** → **`Margin` (外邊距)**.
+- **Responsive Web Design (RWD, 響應式網頁設計):** Adapts one single website layout seamlessly across phones, tablets, and desktops using:
+  1. `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+  2. Fluid layouts & relative CSS units (`%`, `vw`, `rem`, Flexbox / CSS Grid) + `max-width: 100%` on images.
+  3. **CSS Media Queries** (e.g., `@media (max-width: 768px) { .sidebar { display: none; } }`).
 
-### 3.3 Static vs. Dynamic Web Pages & Web Accessibility (WCAG)
+### 3. Static vs. Dynamic Pages, Client vs. Server Scripting & Web Accessibility (WCAG)
 
-| Feature | **Static Web Page (靜態網頁)** | **Dynamic Web Page (動態網頁)** |
+| Aspect | **Client-Side Scripting (客戶端腳本 — JavaScript)** | **Server-Side Scripting (伺服器端腳本 — Python / PHP / Node.js)** |
 | :--- | :--- | :--- |
-| **Content** | Fixed pre-written HTML files; identical for every visitor until manually edited. | Generated on-the-fly based on user input, login state, or database queries (e.g., e-commerce, social media). |
-| **Execution** | **Client-Side Scripting (JavaScript)** handles instant UI validation & animations in the browser (fast response, reduces server load, but code is visible & bypassable!). | **Server-Side Scripting (Python / PHP / Node.js)** queries databases & validates securely on the server (hides business logic & credentials). |
+| **Runs On** | User's **web browser** immediately without round-trip to server. | Remote **web server** before sending generated HTML to browser. |
+| **Strengths** | Instant UI feedback, animations, form pre-validation; reduces server CPU load. | Securely accesses **databases**, hides business logic/API keys, enforces **unbypassable security validation**. |
+| **Limitation** | Source code is visible to user and **can be bypassed/disabled** — NEVER trust client-side validation alone! | Requires network round-trip; increases server load under heavy traffic. |
 
-- **Web Accessibility (無障礙網頁設計 — W3C WCAG):** Ensures users with visual, hearing, motor, or cognitive disabilities can use the site effectively:
-  - Provide meaningful **`alt` text** on all `<img>` elements (read aloud by **Screen Readers 螢幕閱讀器**).
-  - Ensure **high colour contrast** between text and background (and never convey meaning by colour alone for colour-blind users).
-  - Provide **captions/transcripts** for videos and audio.
-  - Support full **keyboard navigation** (`Tab` order), resizable text, and proper semantic headings (`<h1>`–`<h6>`).
+- **Good Web Design Principles:** Clear navigation hierarchy, visual consistency, readable typography, fast loading (optimised/compressed WebP/JPEG images), mobile responsiveness.
+- **Web Accessibility (無障礙網頁 — W3C WCAG):** Meaningful **`alt` text** on images for **Screen Readers (螢幕閱讀器)**, high text-background **colour contrast**, never relying on colour alone (colour-blind users), video **captions/transcripts**, keyboard-only `Tab` navigation, semantic headings (`<h1>`–`<h6>`), and resizable text.
 
 ---
 
-## C4. Threats and Security on the Internet (網絡威脅與安全)
+## C2.2 Threats and Security on the Internet (網絡威脅與安全)
 
-![Book C: Encryption, Digital Signatures, CIA Triad & CSS Box Model](images/08_cybersecurity_encryption_and_digital_signature.svg)
+![Book C2: Encryption, Digital Signatures, CIA Triad & CSS Box Model](images/08_cybersecurity_encryption_and_digital_signature.svg)
 
-### 4.1 The CIA Triad (資訊安全鐵三角)
-1. **Confidentiality (保密性):** Ensuring data is accessible **only to authorised users** (protected by **Encryption**, strong authentication, Access Control Lists).
-2. **Integrity (完整性):** Ensuring data remains **accurate, complete, and unaltered** in transit or storage (protected by **Hashing**, **Digital Signatures**, checksums).
-3. **Availability (可用性):** Ensuring systems and data remain **accessible when needed** by legitimate users (protected by **Redundancy/RAID**, **Backups**, **UPS**, **Anti-DDoS** filtering).
+### 1. The CIA Triad (資訊安全鐵三角)
+- **Confidentiality (保密性):** Only authorised users can read data → protected by **Encryption**, Access Control, MFA.
+- **Integrity (完整性):** Data stays accurate & untampered → protected by **Hashing**, **Digital Signatures**, Checksums.
+- **Availability (可用性):** Authorised users can access systems reliably → protected by **Backups**, **RAID**, **UPS**, **Anti-DDoS / Redundancy**.
 
-### 4.2 Malware (惡意軟件) & Common Cyber Attacks (網絡攻擊)
+### 2. Complete Malware & Cyber Attack Taxonomy (惡意軟件與網絡攻擊大全)
 
-| Threat | Chinese Name | Mechanism & Impact |
+| Threat / Attack | Chinese Name | Mechanism & Primary Countermeasure |
 | :--- | :--- | :--- |
-| **Virus** | 電腦病毒 | Attaches itself to legitimate executable/host files; requires **human action** (opening/running) to spread and damage/corrupt files. |
-| **Worm** | 蠕蟲 | **Self-replicating** standalone malware that spreads automatically across networks via OS vulnerabilities without human interaction, saturating bandwidth. |
-| **Trojan Horse** | 木馬程式 | Disguises itself as useful/legitimate software (e.g., free game crack) to trick users into installing a backdoor; does NOT self-replicate. |
-| **Ransomware** | 勒索軟件 | **Encrypts** the victim's files/drives and demands cryptocurrency ransom for the decryption key. *(Best defence: offline immutable backups!)* |
-| **Spyware / Keylogger** | 間諜軟件／鍵盤記錄器 | Secretly monitors user activity and records keystrokes to steal banking passwords and personal data. |
-| **Phishing** | 網絡釣魚 | Fraudulent emails/SMS (**Smishing**) pretending to be trusted institutions (banks, HK Post) luring victims to fake websites to steal credentials. |
-| **Pharming** | 網址嫁接 | Poisons local hosts file or DNS cache so typing a **genuine URL** silently redirects the victim to a counterfeit site! |
-| **Social Engineering** | 社交工程 | Manipulating human psychology (urgency, fear, authority) to trick staff into disclosing confidential passwords or wiring money. |
-| **DoS / DDoS** | 阻斷服務／分散式阻斷服務攻擊 | Floods a target server with massive fake traffic (in DDoS, coordinated from thousands of infected **Botnet / Zombie** devices) until legitimate users cannot connect — attacks **Availability**! |
-| **MITM** *(Man-in-the-Middle)* | 中間人攻擊 | Attacker intercepts and secretly reads or alters communications between two parties (common on unsecured public Wi-Fi) — prevented by **HTTPS / VPN**. |
-| **SQL Injection (SQLi)** | SQL 注入攻擊 | Injecting malicious SQL syntax (e.g., `' OR '1'='1`) into unvalidated web input fields to bypass login or dump/delete database tables — prevented by **Parameterised Queries (Prepared Statements)** & input validation! |
-| **XSS** *(Cross-Site Scripting)* | 跨站腳本攻擊 | Injecting malicious `<script>` code into web pages viewed by other users to hijack session cookies — prevented by **HTML output escaping/sanitisation**. |
-| **Brute-Force / Dictionary Attack** | 暴力破解／字典攻擊 | Systematically trying every character combination or common password list — mitigated by **long complex passwords, account lockout, rate limiting, CAPTCHA, and 2FA/MFA**. |
+| **Virus** | 電腦病毒 | Infects host executable/document; requires **human action** to spread. → Updated antivirus, avoid unknown attachments. |
+| **Worm** | 蠕蟲 | **Self-replicating** standalone malware spreading automatically across networks via OS bugs, choking bandwidth. → **OS security patches**, firewall. |
+| **Trojan Horse** | 木馬程式 | Masquerades as legitimate/free software to install a secret backdoor (does NOT self-replicate). → Download only from trusted stores. |
+| **Ransomware** | 勒索軟件 | **Encrypts** victim's files and demands ransom for decryption key. → **Offline/immutable 3-2-1 backups**, patching, least privilege. |
+| **Spyware / Keylogger / Adware / Rootkit** | 間諜軟件／鍵盤記錄器／廣告軟件／Rootkit | Secretly logs keystrokes/credentials, injects ads, or hides deep inside the OS kernel (**Rootkit**). → Anti-malware, OS integrity checks. |
+| **Phishing / Smishing** | 網絡釣魚／短訊釣魚 | Fake emails/SMS impersonating banks/gov luring users to spoofed login pages. → Check exact URL/domain, enable **2FA**, user awareness training. |
+| **Pharming** | 網址嫁接 | Corrupts local hosts file or DNS cache so typing the **correct URL** silently redirects to a fake site! → Verify **HTTPS Digital Certificate**, secure DNS. |
+| **Social Engineering** | 社交工程 | Exploits human psychology (urgency, authority, fear) to trick people into leaking passwords or wiring funds. → Staff training, out-of-band verification. |
+| **DoS / DDoS** | 阻斷服務／分散式阻斷服務 | Floods a server with massive traffic (in DDoS, from thousands of hijacked **Botnet / Zombie** devices) exhausting bandwidth/CPU → attacks **Availability**! → Rate limiting, Anti-DDoS scrubbing/CDN. |
+| **MITM & Packet Sniffing** | 中間人攻擊與封包嗅探 | Intercepting/eavesdropping or altering unencrypted traffic (especially on public Wi-Fi). → **HTTPS (TLS)**, **VPN**, **WPA3**. |
+| **SQL Injection (SQLi)** | SQL 注入攻擊 | Typing SQL code (e.g., `' OR '1'='1`) into web forms to bypass auth or dump/drop tables. → **Parameterised Queries (Prepared Statements)** & strict input validation! |
+| **XSS** *(Cross-Site Scripting)* | 跨站腳本攻擊 | Injecting malicious `<script>` into a site viewed by other users to steal session cookies. → **HTML output escaping/sanitisation**, `HttpOnly` cookies. |
+| **Spoofing (IP / Email / MAC)** | 欺騙／偽造位址 | Forging sender IP, email header, or MAC address to bypass filters or impersonate trusted sources. → SPF/DKIM email checks, cryptographic auth (not MAC-only!). |
+| **Clickjacking / Credential Stuffing / Zero-Day** | 點擊劫持／撞庫攻擊／零日漏洞 | Invisible overlay tricking clicks (**Clickjacking**); replaying leaked passwords from another site (**Credential Stuffing** → unique passwords + 2FA); exploiting an **unpatched unknown bug (Zero-Day)** → timely updates & Defence-in-Depth. |
 
-### 4.3 Security Controls, Cryptography & HTTPS
+### 3. Network, Wi-Fi & Access Security Controls (網絡、Wi-Fi 與驗證防護)
 
-- **Firewall (防火牆):** Monitors and filters incoming/outgoing network traffic based on predefined rules (IP addresses, port numbers, protocols) to block unauthorised access. *(Note: a firewall alone cannot stop malware opened voluntarily from an email attachment!)*
-- **Authentication (身分驗證 — 2FA / MFA):** Combines ≥2 independent factors: **Something you know** (password/PIN), **Something you have** (SMS/Authenticator OTP, hardware key, smart card), **Something you are** (biometrics: fingerprint, Face ID).
-- **Password Storage Best Practice:** Websites must **NEVER** store passwords in plaintext — store a **Salted Cryptographic Hash** (e.g., **SHA-256** + unique random **Salt** per user). Because hashing is **one-way (irreversible)**, even if the database leaks, attackers cannot reverse hashes or use precomputed rainbow tables!
+*(See Diagram 14 in Book C1 for the visual Firewall / DMZ / Proxy / WPA3 architecture.)*
 
-#### Symmetric vs. Asymmetric Encryption (對稱加密 vs. 非對稱加密)
+- **Wi-Fi Security Standards Comparison (Book C2 High-Frequency Topic!):**
+  - **WEP (Wired Equivalent Privacy):** Obsolete & completely broken (crackable in minutes) — **NEVER use!**
+  - **WPA2 (Wi-Fi Protected Access 2):** Uses strong **AES** encryption — widely deployed baseline standard.
+  - **WPA3 (Latest Standard):** Strongest protection using **SAE (Simultaneous Authentication of Equals)** — resists offline dictionary attacks and protects open public Wi-Fi traffic!
+  - **MAC Address Filtering (MAC 地址過濾) & Hidden SSID (隱藏無線名稱):** Useful extra layers restricting allowed hardware NICs, **BUT easily bypassed by MAC Spoofing and Wi-Fi packet sniffers** — must ALWAYS be paired with **WPA2/WPA3**!
+- **Firewall, DMZ, IDS & IPS:**
+  - **Firewall (防火牆):** Filters inbound/outbound packets by IP, port, and protocol rules (note: does NOT stop a user voluntarily opening a malicious email attachment!).
+  - **DMZ (Demilitarised Zone, 非軍事區):** Isolated buffer subnet hosting public-facing servers (Web/Mail). If compromised, attackers still cannot directly reach the protected internal LAN & database!
+  - **IDS (Intrusion Detection System, 入侵偵測系統)** passively monitors and alerts admins to suspicious traffic; **IPS (Intrusion Prevention System, 入侵防禦系統)** actively blocks attacks in real time.
+- **Authentication, MFA & Biometrics (FAR vs. FRR):**
+  - **3 Authentication Factors:** **Knowledge** (password/PIN), **Possession** (OTP app, hardware token, smart card), **Inherence / Biometrics** (fingerprint, Face ID, iris). **2FA / MFA** requires ≥2 distinct factors.
+  - **CAPTCHA:** Blocks automated bots from brute-forcing logins or spamming forms.
+  - **Biometric Accuracy Trade-off:** **FAR (False Acceptance Rate, 錯誤接受率)** = probability an impostor is wrongly granted access (**security risk**); **FRR (False Rejection Rate, 錯誤拒絕率)** = probability a genuine user is wrongly denied (**inconvenience**). Tightening security threshold lowers FAR but raises FRR!
+- **Password Storage Best Practice:** Store a **one-way Cryptographic Hash** (**SHA-256**) combined with a unique random **Salt (加鹽)** per user — prevents reversing leaked passwords and defeats precomputed **Rainbow Tables (彩虹表)**!
 
-| Criterion | **Symmetric Encryption (對稱加密 — e.g., AES)** | **Asymmetric / Public-Key Encryption (非對稱加密 — e.g., RSA)** |
+### 4. Cryptography, Digital Signatures, CA Certificates & HTTPS
+
+| Criterion | **Symmetric Encryption (對稱加密 — AES)** | **Asymmetric / Public-Key Encryption (非對稱加密 — RSA)** |
 | :--- | :--- | :--- |
-| **Keys Used** | **One single shared secret key** for both encryption and decryption. | **Key Pair (一對密鑰):** mathematically linked **Public Key (公鑰, shared openly)** + **Private Key (私鑰, kept strictly secret)**. |
-| **Speed** | **Very fast** — ideal for encrypting large files and streaming traffic. | **Much slower** (heavy prime-number math) — used for small payloads (keys, hashes). |
-| **Key Distribution** | **Major weakness:** How to transmit the secret key safely over an insecure network? | **Solves key distribution:** Anyone can encrypt using Receiver's **Public Key**; ONLY Receiver's **Private Key** can decrypt! |
+| **Keys** | **1 shared secret key** encrypts & decrypts. | **Key Pair:** **Public Key (公鑰)** + **Private Key (私鑰)**. |
+| **Speed** | **Very fast** — ideal for bulk files & live traffic. | **Much slower** — used for key exchange & signing hashes. |
+| **Key Exchange** | Risky to share the secret key over an insecure channel. | **Solves key exchange:** Encrypt with **Receiver's Public Key**; ONLY **Receiver's Private Key** can decrypt! |
 
-#### Digital Signature (數碼簽署) vs. Digital Certificate (數碼證書) — MUST MASTER!
-- **Digital Signature Process:**
-  1. Sender computes a fixed-length **Hash / Message Digest ($H_1$)** of the message using a hash algorithm (e.g., SHA-256).
-  2. Sender encrypts $H_1$ with **SENDER's PRIVATE Key** → this encrypted hash is the **Digital Signature**.
-  3. Receiver decrypts the signature using **SENDER's PUBLIC Key** to recover $H_1$, independently hashes the received message to get $H_2$, and checks if **$H_1 == H_2$**.
-  4. **Three Guarantees Provided:** **Authentication (身分驗證)** (only sender has that private key), **Integrity (完整性)** (any 1-bit tampering changes $H_2 \neq H_1$), and **Non-repudiation (不可否認性)** (sender cannot deny signing it). *(Note: A digital signature by itself does NOT encrypt the message body for confidentiality!)*
-- **Digital Certificate (數碼證書) & Certificate Authority (CA, 核證機關):** An electronic "passport" digitally signed by a trusted third-party **CA** binding a website's domain/identity to its genuine **Public Key** — preventing an attacker from impersonating a bank with a fake public key in a MITM attack.
-- **How HTTPS (TLS/SSL Handshake) Works (Hybrid Encryption):**
-  1. Browser connects to `https://` server; server sends its **Digital Certificate** (containing its **Public Key**).
-  2. Browser verifies the certificate signature against its built-in trusted **CA** list.
-  3. Browser generates a random **Symmetric Session Key**, encrypts it with the server's **Public Key**, and sends it to the server (only the server's Private Key can decrypt it).
-  4. Both sides now encrypt all webpage data quickly using that shared **Symmetric Session Key**!
+- **Digital Signature (數碼簽署):**
+  1. Sender hashes message $M \rightarrow H_1$, then encrypts $H_1$ with **SENDER's PRIVATE Key** = Digital Signature.
+  2. Receiver decrypts signature with **SENDER's PUBLIC Key** $\rightarrow H_1$, independently hashes $M \rightarrow H_2$, checks **$H_1 == H_2$**.
+  3. **Guarantees:** **Authentication (身分驗證)**, **Integrity (完整性)**, and **Non-repudiation (不可否認性)** *(does NOT encrypt message confidentiality by itself!)*.
+- **Digital Certificate (數碼證書) & Certificate Authority (CA, 核證機關):** Digitally signed credential issued by a trusted **CA** proving a website's Public Key genuinely belongs to its stated owner (defeats MITM fake-key impersonation!).
+- **HTTPS (TLS/SSL Hybrid Handshake):**
+  1. Server sends its **Digital Certificate** (with Server's **Public Key**); browser verifies CA signature.
+  2. Browser creates a random **Symmetric Session Key**, encrypts it with Server's **Public Key**, and sends it back (only Server's **Private Key** can decrypt it).
+  3. Both sides now encrypt all web traffic rapidly with that shared **Symmetric Session Key**!
 
 ---
 
-## Book C Quick Revision Checklist
-- [ ] Compare **LAN, WLAN, WAN, VPN**, **Client-Server vs. P2P**, and **Star / Bus / Ring / Mesh** topologies.
-- [ ] Distinguish **Switch (MAC, LAN)**, **Router (IP, between networks)**, **Modem**, and **NIC (MAC address)**.
-- [ ] Describe **Packet Switching** (Header, Payload, Trailer/CRC, independent routing, reassembly) and **TCP vs. UDP**.
-- [ ] Explain **IPv4 vs. IPv6**, **DHCP**, **NAT**, **DNS resolution**, and **SMTP vs. POP3 vs. IMAP**.
-- [ ] Contrast **IaaS, PaaS, SaaS** cloud models with concrete examples.
-- [ ] Know **HTML5 forms (`GET` vs. `POST`)**, **relative vs. absolute URLs**, **CSS priority & Box Model**, and **WCAG Accessibility**.
-- [ ] Distinguish every malware/attack (**Virus, Worm, Trojan, Ransomware, Phishing vs. Pharming, DDoS, MITM, SQLi, XSS**).
-- [ ] Trace **Asymmetric Encryption** (Receiver's Public → Receiver's Private) vs. **Digital Signature** (Sender's Private → Sender's Public) + **CA Digital Certificate** + **HTTPS Hybrid Handshake**!
+## Book C2 Quick Revision Checklist
+- [ ] Write clean **HTML5** (semantic tags, links/`mailto:`/anchors, `colspan`/`rowspan`, `GET` vs `POST` forms, `<audio>`/`<video>`), **CSS priority & Box Model**, **RWD (`viewport`, `@media`)**, and **WCAG Accessibility**.
+- [ ] Compare **Client-Side (JS)** vs. **Server-Side** scripting and explain why server-side validation is mandatory.
+- [ ] Distinguish **WEP / WPA2 / WPA3**, **MAC Filtering**, **Firewall vs. DMZ vs. IDS/IPS**, **FAR vs. FRR**, and **Salted Hashing**.
+- [ ] Trace **Asymmetric Encryption** vs. **Digital Signature** vs. **CA Digital Certificate** vs. **HTTPS Hybrid Handshake** without mixing up whose key is used!
 
 ---
 
-# Book D: Computational Thinking and Programming (計算思維與程式編寫)
+# Book D1: Computational Thinking and Programming I — Algorithms, Control Flow & Strings (計算思維與程式編寫 一)
 
-> **Paper 1 Compulsory Module D** — Massively expanded in the revised 2025–2027 HKDSE ICT syllabus (~48 hours). Covers computational thinking, modular design, **flowcharts**, **pseudocode**, **control structures**, **trace tables (dry runs)**, core **Python** programming (data types, operators, strings, 1D lists, functions, scope), and systematic **testing & debugging**.
-
----
-
-## D1. Computational Thinking & Problem Formulation (計算思維與問題分析)
-
-### 1.1 Four Pillars of Computational Thinking (計算思維四大支柱)
-
-![Book D: Computational Thinking Pillars, Flowchart Symbols & Control Structures](images/09_flowchart_symbols_and_control_structures.svg)
-
-1. **Decomposition (問題分解):** Breaking a large, complex problem into smaller, manageable sub-problems that can be solved and tested independently.
-2. **Pattern Recognition (模式識別):** Spotting similarities, trends, and recurring logic across sub-problems so reusable loops or functions can replace duplicated code.
-3. **Abstraction (抽象化):** Filtering out irrelevant real-world details and focusing only on the essential attributes and rules needed to model the problem (e.g., an MTR route map hides exact street turns and shows only stations and interchanges).
-4. **Algorithm Design (演算法設計):** Formulating a finite, unambiguous, step-by-step procedure that transforms valid inputs into the required output.
-
-### 1.2 Problem Analysis, Top-Down Design & Modularity
-- **IPO Chart (輸入–處理–輸出表):** Explicitly lists all **Inputs**, **Processing steps/rules**, and **Outputs** before writing a single line of code.
-- **Top-Down Design / Stepwise Refinement (由上而下設計／逐步求精):** Starts from the main system goal and repeatedly subdivides it into finer **Modules / Subprograms (模組／副程式)** visualised in a **Structure Chart (結構圖)**.
-- **Four Marking-Scheme Advantages of Modular Programming (模組化設計四大優點):**
-  1. **Easier Debugging & Testing:** Each small module can be unit-tested independently; errors are isolated quickly.
-  2. **Code Reusability (程式碼重用):** Common functions (e.g., `validate_date()`) can be called repeatedly without copy-pasting.
-  3. **Team Collaboration (團隊分工):** Multiple programmers can develop different modules concurrently once interfaces (parameters/return values) are agreed.
-  4. **Improved Readability & Maintainability (可讀性與可維護性):** Changes to one rule (e.g., new tax rate) only need to be updated inside one module.
+> **Paper 1 Compulsory Module D (Volume 1 of 2)** — Covers the **Four Pillars of Computational Thinking**, **IPO Charts**, **Standard Flowcharts**, **Official HKEAA Pseudocode Conventions**, **Data Types & Operators (`DIV`/`MOD`, Short-Circuit, De Morgan)**, **Control Structures (Selection, Pre-test / Post-test / Count-Controlled & Nested Loops)**, **Dry-Run Trace Tables**, and **Core Python String & ASCII Manipulation**.
 
 ---
 
-## D2. Algorithm Design: Flowcharts, Pseudocode & Control Structures
+## D1.1 Computational Thinking & Problem Formulation (計算思維與問題分析)
 
-### 2.1 Three Fundamental Control Structures (三大控制結構)
+![Book D1: Computational Thinking Pillars, Flowchart Symbols & Control Structures](images/09_flowchart_symbols_and_control_structures.svg)
 
-Every computable algorithm can be constructed from just three structures:
-1. **Sequence (順序結構):** Statements execute strictly one after another in order from top to bottom.
-2. **Selection / Branching (選擇結構):** Chooses between alternative paths based on a Boolean condition (`if` / `if-else` / `if-elif-else` / nested `if`).
-3. **Iteration / Repetition (迴圈／重複結構):** Repeats a block of statements until a condition changes:
+### 1. Four Pillars of Computational Thinking (計算思維四大支柱)
+1. **Decomposition (問題分解):** Breaking a complex task into smaller, independent sub-problems that are easier to solve, code, and test.
+2. **Pattern Recognition (模式識別):** Identifying repeated structures, rules, or commonalities so loops and reusable functions replace duplicated code.
+3. **Abstraction (抽象化):** Removing irrelevant details to focus solely on essential inputs, rules, and outputs (e.g., an MTR map hides exact geographic street bends to highlight stations and interchanges).
+4. **Algorithm Design (演算法設計):** Specifying a finite, clear, step-by-step procedure that transforms valid inputs into the required output.
 
-| Loop Type | Pseudocode | Python Equivalent | Runs How Many Times? | Best Use Case |
-| :--- | :--- | :--- | :---: | :--- |
-| **Count-Controlled Loop (計數式迴圈)** | `FOR i ← 1 TO 10 STEP 1` | `for i in range(1, 11):` | Exact known count ($N$ times) | Traversing arrays/lists, fixed repetitions. |
-| **Pre-Test Loop (前測式迴圈)** | `WHILE cond DO ... ENDWHILE` | `while cond:` | **0 or more times** *(skips body if initially False)* | Reading until a **Sentinel Value (哨兵值)** like `-1`, unknown count. |
-| **Post-Test Loop (後測式迴圈)** | `REPEAT ... UNTIL stop_cond` | `while True:`<br>`    ...`<br>`    if stop_cond: break` | **At least 1 time** *(body executes BEFORE condition check!)* | Menu prompts and input validation loops that must prompt at least once. |
+### 2. Problem Specification & IPO Chart (輸入–處理–輸出圖)
+Before coding, analysts define an **IPO Chart**:
+- **Input (輸入):** Exact data items, types, and valid ranges received from user/sensors.
+- **Process (處理):** Formulas, validation checks, branching rules, and loop logic.
+- **Output (輸出):** Required format, rounding precision, and display messages.
 
-> **Exam Trap — `WHILE` vs. `REPEAT...UNTIL` Logic Inversion!**  
-> `WHILE` loops **while the condition is TRUE** (stops when False).  
-> `REPEAT...UNTIL` loops **while the condition is FALSE** (stops when **TRUE**)!  
-> Example: Accepting only marks in `0..100`:
-> - **Pre-test (`WHILE`):** `while mark < 0 or mark > 100:` *(keep looping while INVALID)*
-> - **Post-test (`REPEAT...UNTIL`):** `REPEAT input mark UNTIL mark >= 0 AND mark <= 100` *(stop once VALID)*
+---
 
-### 2.2 Dry Run & Trace Tables (乾跑與追蹤表)
+## D1.2 Flowcharts & Official HKEAA Pseudocode Conventions
 
-A **Trace Table (追蹤表)** records the exact value of every variable, loop counter, condition, and printed output step-by-step to verify an algorithm manually without a computer.
+### 1. Official HKEAA Pseudocode vs. Python Quick Reference
 
-#### Worked HKDSE Trace Table Example
-Trace the following algorithm for input `n = 4`:
+| Concept | HKEAA Pseudocode Convention | Python Equivalent (2027 HKDSE) |
+| :--- | :--- | :--- |
+| **Assignment (賦值)** | `total ← 0` | `total = 0` |
+| **Input / Output** | `INPUT x` / `OUTPUT "Ans =", y` | `x = int(input())` / `print("Ans =", y)` |
+| **Integer Div / Mod** | `7 DIV 2` (`= 3`), `7 MOD 2` (`= 1`) | `7 // 2` (`= 3`), `7 % 2` (`= 1`) |
+| **Selection (`IF`)** | `IF cond THEN ... ELSE ... ENDIF` | `if cond: ... else: ...` |
+| **Multi-way Branch** | `CASE OF grade` / `'A': ...` / `OTHERWISE: ...` / `ENDCASE` | `if grade == 'A': ... elif ...: ... else: ...` |
+| **Count Loop (`FOR`)** | `FOR i ← 1 TO 10 STEP 2 ... NEXT i` *(inclusive of `10`!)* | `for i in range(1, 11, 2):` *(`11` is EXCLUDED!)* |
+| **Pre-Test Loop** | `WHILE cond DO ... ENDWHILE` *(runs 0+ times)* | `while cond:` |
+| **Post-Test Loop** | `REPEAT ... UNTIL stop_cond` *(runs ≥1 time; stops when TRUE!)* | `while True: ...; if stop_cond: break` |
+
+> **CRITICAL Exam Trap — `FOR` Endpoint & `REPEAT...UNTIL` Inversion:**
+> 1. Pseudocode `FOR i ← 1 TO N` **INCLUDES `N`**, whereas Python `range(1, N)` **STOPS at `N - 1`**! Always write `range(1, N + 1)` in Python!
+> 2. `WHILE` repeats **while condition is TRUE**; `REPEAT...UNTIL` repeats **while condition is FALSE** (stops once condition becomes **TRUE**)!
+
+---
+
+## D1.3 Variables, Data Types & Operators in Python
+
+### 1. Core Data Types, Constants & `input()` Casting
+
+| Data Type | Python | Examples & Exam Notes |
+| :--- | :---: | :--- |
+| **Integer (整數)** | `int` | `-42`, `0`, `2027`. Exact arbitrary precision. |
+| **Floating-Point (浮點數)** | `float` | `3.14`, `5.0`. Subject to binary rounding precision (`0.1 + 0.2 != 0.3` exactly — use `round()` or tolerance!). |
+| **String (字串)** | `str` | `"HKDSE"`, `'6A'`. Immutable sequence of Unicode characters. |
+| **Boolean (布爾值)** | `bool` | `True` or `False` (capitalised!). |
+
+- **Constants (常數):** Named values that never change during execution (convention: `UPPER_SNAKE_CASE`, e.g., `PI = 3.14159`, `MAX_SCORE = 100`) → improves readability and prevents accidental modification.
+- **Identifier Naming Rules:** Start with letter or `_`; letters/digits/`_` only; no spaces; case-sensitive; no reserved keywords (`if`, `for`, `def`, `and`, `or`, `not`, `return`).
+- **`input()` Always Returns `str`:** Must wrap with `int(input())` or `float(input())` before arithmetic, otherwise `"5" + "3"` yields `"53"` instead of `8`!
+
+### 2. Operators, Precedence, Short-Circuit & De Morgan's Laws
+
+| Priority (High → Low) | Operators | Crucial Exam Notes |
+| :---: | :--- | :--- |
+| **1** | `()` | Parentheses override all precedence. |
+| **2** | `**` | Exponentiation (right-associative: `2 ** 3 ** 2 == 2 ** 9 == 512`). |
+| **3** | `*`, `/`, `//`, `%` | • `/` **ALWAYS returns `float`** (`8 / 2 == 4.0`).<br>• `//` floors toward $-\infty$ (`7 // 2 == 3`, **`-7 // 2 == -4`**).<br>• `%` (Modulo): even check `n % 2 == 0`, extract last digit `n % 10`, cyclic wrap `i % n`. |
+| **4** | `+`, `-` | Addition / Subtraction (or string concatenation `"a" + "b"`). |
+| **5** | `==`, `!=`, `<`, `<=`, `>`, `>=` | `=` assigns; `==` compares! Python allows chained `0 <= x <= 100`. |
+| **6 → 7 → 8** | **`not`** → **`and`** → **`or`** | **Short-Circuit Evaluation (短路求值):** In `A and B`, if `A` is `False`, `B` is skipped (prevents crash in `x != 0 and 10/x > 2`!). In `A or B`, if `A` is `True`, `B` is skipped. |
+
+- **De Morgan's Laws (Rewriting Loop/Validation Conditions!):**
+  - `not (A and B)` $\equiv$ `(not A) or (not B)`
+  - `not (A or B)` $\equiv$ `(not A) and (not B)`
+  - *Example:* Negating valid score `0 <= s and s <= 100` gives invalid loop condition `s < 0 or s > 100`!
+
+---
+
+## D1.4 Loops, Nested Loops, Design Patterns & Dry-Run Trace Tables
+
+### 1. Classic Core Algorithm Design Patterns (Paper 1 Must-Know Patterns)
+- **Counter (計數器):** `count = count + 1` (initialised to `0`).
+- **Accumulator (累加器):** `total = total + x` (initialised to `0`; for running product, initialise to `1`!).
+- **Sentinel Value (哨兵值):** Special termination value outside valid data (e.g., enter `-1` to stop entering marks) handled via a `while` loop ("priming read" before loop + next read at end of loop).
+- **Flag Variable (旗標變數):** Boolean (`found = False`) tracking whether an event occurred.
+- **Input Validation Loop (輸入驗證迴圈):** Keeps prompting until input falls in valid range:
+  ```python
+  score = int(input("Enter score (0-100): "))
+  while score < 0 or score > 100:       # Pre-test validation loop
+      print("Invalid! Try again.")
+      score = int(input("Enter score (0-100): "))
+  ```
+
+### 2. Nested Loops (巢狀迴圈) & Exact Iteration Counting
+
+In a nested loop, the **inner loop runs completely from start to finish for EVERY single iteration of the outer loop**:
+
+```python
+# Example A: Rectangular Grid — Total inner executions = 3 × 4 = 12
+for r in range(1, 4):          # r = 1, 2, 3
+    for c in range(1, 5):      # c = 1, 2, 3, 4
+        print(f"{r*c:3}", end="")
+    print()                    # Newline after each row!
+
+# Example B: Right-Angle Star Triangle — Inner count depends on outer variable!
+# Total stars printed = 1 + 2 + 3 + 4 = 10
+for i in range(1, 5):          # i = 1, 2, 3, 4
+    for j in range(i):         # runs i times
+        print("*", end="")
+    print()
+# Output:
+# *
+# **
+# ***
+# ****
+```
+
+### 3. Dry-Run Trace Tables (乾跑追蹤表 — Worked HKDSE Examples)
+
+**Trace 1 (Loop + Selection):** Trace the output and final value of `i`:
 ```python
 s = 0
 i = 1
@@ -1054,131 +1284,232 @@ print(s)
 | Step | `i` | `i <= 4` | `i % 2 == 1` | `s` | Output |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Init | `1` | — | — | `0` | — |
-| Iter 1 | `1 → 2` | `True` | `True` (`1%2==1`) | `0 + 2 = 2` | — |
-| Iter 2 | `2 → 3` | `True` | `False` (`2%2==0`) | `2 - 2 = 0` | — |
-| Iter 3 | `3 → 4` | `True` | `True` (`3%2==1`) | `0 + 6 = 6` | — |
-| Iter 4 | `4 → 5` | `True` | `False` (`4%2==0`) | `6 - 4 = 2` | — |
-| Exit | `5` | `False` | — | `2` | **`2`** |
+| Iter 1 | `1 → 2` | `True` | `True` | `0 + 2 = 2` | — |
+| Iter 2 | `2 → 3` | `True` | `False` | `2 - 2 = 0` | — |
+| Iter 3 | `3 → 4` | `True` | `True` | `0 + 6 = 6` | — |
+| Iter 4 | `4 → 5` | `True` | `False` | `6 - 4 = 2` | — |
+| Exit | **`5`** | `False` | — | `2` | **`2`** |
 
-> **5\*\* Tracing Discipline:** Always record the **final loop counter value AFTER exit** (`i = 5`, not `4`!) — HKEAA frequently awards marks specifically for showing the terminating counter value!
+> **5\*\* Tracing Tip:** Always show the **final terminating value of `i`** (`5`, not `4`) and keep careful track of `print(..., end="")` vs. newline `print()`!
 
 ---
 
-## D3. Core Programming in Python (2027 HKDSE Primary Language)
+## D1.5 Core Python String Manipulation & ASCII Coding (字串與 ASCII 操作)
 
-### 3.1 Data Types, Type Casting & Naming Rules
-
-| Python Type | Keyword | Description & Examples |
-| :--- | :---: | :--- |
-| **Integer (整數)** | `int` | Whole numbers of arbitrary precision: `-42`, `0`, `2027`. |
-| **Floating-Point (浮點數)** | `float` | Numbers with decimal parts: `3.14`, `-0.5`, `5.0`. *(Note: binary floating-point rounding means `0.1 + 0.2 == 0.30000000000000004`!)* |
-| **String (字串)** | `str` | Immutable sequence of Unicode characters: `"HKDSE"`, `'6A'`. |
-| **Boolean (布爾值)** | `bool` | Strictly `True` or `False` (capitalised!). |
-| **List / 1D Array (串列／陣列)** | `list` | Ordered, mutable, 0-indexed sequence: `[85, 92, 78]`. |
-
-- **CRITICAL `input()` Trap:** `input()` in Python **ALWAYS returns a `str` (string)**! You MUST cast with `int(input())` or `float(input())` before arithmetic, otherwise `"5" + "3"` concatenates to `"53"` instead of `8`!
-- **Identifier Naming Rules:** Must start with a letter or `_`, contain only letters/digits/`_`, no spaces, case-sensitive (`score != Score`), and cannot be a reserved keyword (`if`, `for`, `def`, `class`, `return`, `and`, `or`, `not`).
-
-### 3.2 Operators & Precedence (運算子與優先次序)
-
-| Category | Operators | Key Python Exam Traps |
-| :--- | :--- | :--- |
-| **Arithmetic (算術)** | `**` (power) → `*`, `/`, `//`, `%` → `+`, `-` | • `/` **ALWAYS returns a `float`** (`10 / 2 == 5.0`)!<br>• `//` is **Floor / Integer Division (整數除法)** (`7 // 2 == 3`, **`-7 // 2 == -4`** — rounds toward $-\infty$!).<br>• `%` is **Modulo / Remainder (取餘數)** (`7 % 2 == 1`; great for even/odd `n % 2 == 0`, last digit `n % 10`, cyclic wrap-around!). |
-| **Relational (關係)** | `==`, `!=`, `<`, `<=`, `>`, `>=` | `=` is **assignment**; `==` is **equality comparison**! Python supports chained comparisons: `0 <= x <= 100`. |
-| **Logical (邏輯)** | `not` → `and` → `or` *(strict precedence!)* | **Short-Circuit Evaluation (短路求值):** In `A and B`, if `A` is `False`, `B` is **never evaluated** (prevents `ZeroDivisionError` in `x != 0 and 10 / x > 2`!). In `A or B`, if `A` is `True`, `B` is skipped. |
-
-### 3.3 Strings & Slicing (字串操作與切片)
-
-For `s = "HKDSE27"` (length 7, indices `0..6` or negative `-7..-1`):
-- `s[0]` → `'H'` · `s[-1]` → `'7'` (last char) · `len(s)` → `7`
-- **Slicing `s[start : stop : step]`** *(includes `start`, **EXCLUDES `stop`**!)*:
-  - `s[0:5]` → `"HKDSE"` · `s[5:]` → `"27"` · `s[::-1]` → `"72ESDHK"` (reverses string!)
-- **Essential String Methods & Functions:**
-  - `.upper()`, `.lower()`, `.strip()` (trims leading/trailing whitespace), `.split(",")` (splits into list), `",".join(lst)`
-  - `.find(sub)` (returns index or `-1` if absent), `sub in s` (Boolean membership check)
-  - **`ord('A') == 65`**, **`chr(65) == 'A'`** — super frequent in Caesar cipher / ASCII shift questions!
-  - **Formatted Output (f-strings):** `f"Average = {avg:.2f}"` rounds display to 2 decimal places.
-
-### 3.4 1D Arrays / Python Lists & Classic Paper 1 Patterns
+For `s = "HKDSE27"` (length 7, indices `0..6` or `-7..-1`):
+- **Indexing & Slicing `s[start : stop : step]`** (`stop` excluded!):
+  - `s[0] == 'H'`, `s[-1] == '7'`, `s[0:5] == "HKDSE"`, `s[5:] == "27"`, `s[::-1] == "72ESDHK"` (reverse!).
+- **Essential String Methods:** `len(s)`, `.upper()`, `.lower()`, `.strip()`, `.split(",")`, `",".join(lst)`, `.find(sub)` (returns index or `-1`), `.isdigit()`, `.isalpha()`, `sub in s`, f-strings (`f"{avg:.2f}"`).
+- **ASCII Functions `ord()` & `chr()` (Super Frequent Paper 1 Pattern!):**
+  - `ord('A') == 65`, `ord('Z') == 90`, `ord('a') == 97`, `ord('0') == 48`.
+  - `chr(65) == 'A'`.
 
 ```python
-scores = [72, 95, 64, 88, 95]
+# Worked Exam Pattern 1: Caesar Cipher Shift (+k wrap-around for uppercase A-Z)
+def caesar_encrypt(text, k):
+    ans = ""
+    for ch in text:
+        if 'A' <= ch <= 'Z':
+            shifted = (ord(ch) - ord('A') + k) % 26 + ord('A')
+            ans += chr(shifted)
+        else:
+            ans += ch
+    return ans
 
-# 1. Find Maximum & Minimum (NEVER initialise max_val = 0 if scores can be negative!)
-max_val = scores[0]
-for x in scores:
-    if x > max_val:
-        max_val = x
+# Worked Exam Pattern 2: Computing Weighted Mod-11 Check Digit in Python (links Book A1 + D1!)
+code = "3528"
+weights = [5, 4, 3, 2]
+total = 0
+for i in range(len(code)):
+    total += int(code[i]) * weights[i]   # Convert digit char -> int!
+rem = total % 11
+check_char = "X" if rem == 10 else str(rem)
+print("Full Code:", code + check_char)   # Outputs: 35282
+```
 
-# 2. Range & Traversal by Index
-# range(start, stop, step): stop is EXCLUDED!
-# range(5) -> 0, 1, 2, 3, 4  |  range(4, -1, -1) -> 4, 3, 2, 1, 0
+---
+
+## Book D1 Quick Revision Checklist
+- [ ] Explain the **4 Pillars of Computational Thinking** and build an **IPO Chart**.
+- [ ] Convert seamlessly between **Flowcharts**, **HKEAA Pseudocode (`DIV`/`MOD`/`CASE OF`/`REPEAT...UNTIL`)**, and **Python**.
+- [ ] Avoid Python traps: `input()` returns `str`, `/` vs `//` vs `%`, `range(1, n+1)`, `not > and > or`, Short-Circuiting, and De Morgan's Laws.
+- [ ] Trace **Nested Loops** accurately (counting exact inner-loop executions and tracking newlines).
+- [ ] Write Python string algorithms using **slicing**, **`.split()` / `.strip()`**, and **`ord()` / `chr()`** ASCII shifts.
+
+---
+
+# Book D2: Computational Thinking and Programming II — Arrays, Modularity & Testing (計算思維與程式編寫 二)
+
+> **Paper 1 Compulsory Module D (Volume 2 of 2)** — Covers **1D Arrays & Parallel Arrays**, **All Examinable Paper 1 Array Algorithms (Max/Min/2nd Max, Frequency Counting, Linear Search, Swap/Reverse, Palindrome, Filtering)**, **Top-Down Modular Design & Structure Charts**, **Sub-programs (Functions vs. Procedures, Parameters, Scope, Built-in Modules)**, **Program Errors, Test Data Design & Debugging**, plus the exact **Paper 1 vs. Elective C Boundary Guide**.
+
+---
+
+## D2.1 1D Arrays (Python Lists) & Parallel Arrays (一維與平行陣列)
+
+An **Array (陣列)** (implemented via `list` in Python) stores a collection of related items under a single identifier accessed by a **0-based index** (`0` to `len(arr) - 1`).
+
+- **Essential List Operations:** `lst.append(x)` (add to end), `lst.insert(i, x)` (insert at index `i`), `lst.pop()` / `lst.pop(i)` (remove & return), `lst.remove(x)` (delete 1st match of value `x`), `len(lst)`, `x in lst`.
+- **Parallel Arrays (平行陣列 — Classic Paper 1 Exam Pattern!):** Using two or more 1D arrays of equal length where the **same index `i`** links corresponding attributes of the same entity (e.g., `names[i]` and `scores[i]` belong to Student `i`!).
+
+```python
+names  = ["Amy", "Ben", "Chloe", "Dan"]
+scores = [78,    92,    85,      92]
+
+# Find the highest score AND print ALL students who achieved it (handles ties!)
+highest = scores[0]
+for s in scores:
+    if s > highest:
+        highest = s
+
 for i in range(len(scores)):
-    print(f"Student {i+1}: {scores[i]}")
-
-# 3. Frequency Counting / Tallying using Array Indexing (SUPER HIGH-YIELD DSE PATTERN!)
-# Count how many students got each grade level 0..5
-freq = [0] * 6
-levels = [5, 3, 5, 4, 2, 5, 0]
-for lv in levels:
-    freq[lv] += 1        # O(1) direct bucket increment!
-# Result: freq = [1, 0, 1, 1, 1, 3]
+    if scores[i] == highest:
+        print(names[i], highest)    # Prints both Ben 92 and Dan 92!
 ```
 
-**Key List Methods:** `lst.append(x)` (add to end), `lst.insert(i, x)` (insert at index `i`), `lst.pop()` / `lst.pop(i)` (remove & return), `lst.remove(x)` (remove first occurrence of value `x`), `len(lst)`.
+---
 
-### 3.5 Subprograms (Functions), `return` vs. `print` & Variable Scope
+## D2.2 Six Core Paper 1 Array Algorithms (必修六大必背演算法範本)
+
+Master every one of these Paper 1 coding patterns — HKEAA tests them repeatedly in Section B!
 
 ```python
-TAX_RATE = 0.10   # Global variable (全域變數)
+nums = [72, -5, 95, 64, 88, 95, 41]
 
-def calc_total(price, qty):   # price, qty = Formal Parameters (形式參數)
-    subtotal = price * qty    # Local variable (區域變數) — exists ONLY inside calc_total!
-    return subtotal * (1 + TAX_RATE)  # Sends value BACK to caller!
+# 1. Max & Min (⚠️ NEVER initialise max_val = 0 in case all numbers are negative!)
+max_val = nums[0]
+min_val = nums[0]
+for x in nums[1:]:
+    if x > max_val: max_val = x
+    if x < min_val: min_val = x
 
-bill = calc_total(50, 3)      # 50, 3 = Actual Arguments (實際參數) -> bill = 165.0
+# 2. Frequency Counting / Histogram Tallying via Array Indexing (O(n) direct bucket!)
+# Count occurrences of integer grades 0..5
+grades = [5, 3, 5, 4, 2, 5, 0, 4]
+freq = [0] * 6                  # Buckets for 0, 1, 2, 3, 4, 5
+for g in grades:
+    freq[g] += 1                # Direct O(1) increment! Result: [1, 0, 1, 1, 2, 3]
+
+# 3. Linear Search (線性搜尋) with Flag & Early Exit — Works on UNSORTED lists!
+def linear_search(arr, target):
+    found = False
+    pos = -1
+    i = 0
+    while i < len(arr) and not found:
+        if arr[i] == target:
+            found = True
+            pos = i
+        else:
+            i += 1
+    return pos                  # Returns index if found, else -1
+
+# 4. Swapping Two Values (using temp variable — standard pseudocode — or Python tuple swap)
+a, b = 10, 25
+temp = a; a = b; b = temp       # Classic 3-step swap (universal across pseudocode/C++/Python)
+# Python shortcut: a, b = b, a
+
+# 5. In-Place Array Reversal (two-pointer swap from both ends toward middle!)
+arr = [10, 20, 30, 40, 50]
+n = len(arr)
+for i in range(n // 2):         # ⚠️ Loop ONLY up to n // 2 (if full n, it swaps back!)
+    arr[i], arr[n - 1 - i] = arr[n - 1 - i], arr[i]
+# Result: [50, 40, 30, 20, 10]
+
+# 6. Palindrome Check (回文檢查 — e.g., "LEVEL" -> True, "HKDSE" -> False)
+def is_palindrome(word):
+    left, right = 0, len(word) - 1
+    while left < right:
+        if word[left] != word[right]:
+            return False
+        left += 1
+        right -= 1
+    return True
 ```
 
-> **Exam Traps on Functions & Scope:**
-> 1. **`return` vs. `print`:** A function that only uses `print(ans)` instead of `return ans` actually returns **`None`** — assigning `x = f()` makes `x == None` and crashes later calculations!
-> 2. **Local vs. Global Scope (區域變數 vs. 全域變數):** Modifying a variable inside a function creates a separate **local variable** unless `global var` is explicitly declared (best practice: pass values via parameters and return results instead of relying on global state!).
-> 3. **Built-in Modules:** `import math` (`math.sqrt()`, `math.floor()`, `math.ceil()`); `import random` (`random.randint(a, b)` — **NOTE: `randint(1, 6)` INCLUDES BOTH `1` AND `6`!**).
+> **Exam Trap — In-Place Reversal Loop Limit:** If you write `for i in range(n):` instead of `range(n // 2)`, every pair gets swapped **TWICE**, leaving the array completely unchanged!
 
 ---
 
-## D4. Program Testing, Debugging & Documentation (測試、除錯與文件)
+## D2.3 Modular Programming & Sub-programs (模組化設計與副程式)
 
-### 4.1 Three Types of Programming Errors (三大程式錯誤)
+### 1. Top-Down Design (由上而下設計) & Structure Charts (結構圖)
+**Stepwise Refinement (逐步求精)** breaks a complex system into a hierarchy of small, single-purpose **Modules / Sub-programs** shown in a **Structure Chart**.
 
-| Error Type | Chinese Name | When Detected? | Cause & Python Example |
-| :--- | :--- | :--- | :--- |
-| **1. Syntax Error** | 語法錯誤 | Before execution (parsing / compile time). | Violates language grammar rules: missing colon `if x > 5`, mismatched parentheses, wrong indentation (`IndentationError`). Program cannot run at all. |
-| **2. Runtime Error** | 執行時期錯誤 | **During execution** (crashes mid-run!). | Valid syntax, but performs an illegal operation at runtime: `ZeroDivisionError` (`10 / 0`), `IndexError` (list index out of range), `ValueError` (`int("abc")`), `FileNotFoundError`. |
-| **3. Logic Error** | 邏輯錯誤 | **NOT flagged by Python!** Program runs & finishes normally, but outputs the **WRONG answer**! | Flawed algorithm or wrong operator: writing `avg = a + b / 2` instead of `(a + b) / 2`, off-by-one loop `range(1, n)` missing `n`, using `>` instead of `>=`. Hardest error to detect! |
+**Four Marking-Scheme Advantages of Modular Programming (必背四大優點):**
+1. **Easier Debugging & Unit Testing:** Each module is short and tested independently, isolating bugs rapidly.
+2. **Code Reusability (程式碼重用):** Common routines (e.g., `is_valid_hkid()`) are written once and reused across programs without copy-pasting.
+3. **Parallel Team Development (團隊分工):** Different programmers code separate modules simultaneously once inputs/outputs are agreed.
+4. **Improved Readability & Maintainability (可讀性與可維護性):** Updating one business rule requires editing only a single module.
 
-### 4.2 Test Data Design (測試數據設計 — Classic Marking-Scheme Question!)
+### 2. Functions vs. Procedures, Parameters & Variable Scope
 
-Suppose a program accepts valid HKDSE scores from **`0` to `100` inclusive** (integer):
+| Concept | Definition | Python / Pseudocode Example |
+| :--- | :--- | :--- |
+| **Function (函數)** | Sub-program that **computes and returns a value** to the caller via `return`. | `def area(r): return 3.14 * r * r` |
+| **Procedure (程序)** | Sub-program that performs an action (e.g., printing a menu) and **returns no value** (`None` in Python). | `def show_menu(): print("1. Start")` |
+| **Formal Parameters (形式參數)** | Placeholder variable names in the function **definition** header. | `price`, `qty` in `def calc(price, qty):` |
+| **Actual Arguments (實際參數)** | Concrete values passed in when **calling** the function. | `50`, `3` in `calc(50, 3)` |
+| **Local Variable (區域變數)** | Declared inside a function — exists **only during that call** and is invisible outside (prevents unintended side effects!). | `subtotal` inside `calc()` |
+| **Global Variable (全域變數)** | Declared outside all functions — accessible everywhere; **minimise use** because any function can mutate it unpredictably! | `TAX_RATE = 0.10` at top of script |
 
-| Test Data Category | Purpose | Concrete Example Inputs | Expected Outcome |
-| :--- | :--- | :--- | :--- |
-| **Normal / Valid Data (正常數據)** | Typical valid inputs inside the expected range. | `50`, `78` | Accepted & processed normally. |
-| **Boundary / Extreme Data (邊界數據)** | Exact edges of the valid range (and immediately adjacent values `min-1`, `max+1`) to catch off-by-one `<` vs. `<=` errors! | **`0`, `100`** (valid boundaries); **`-1`, `101`** (just outside boundaries) | `0` & `100` accepted; `-1` & `101` rejected. |
-| **Abnormal / Invalid Data (異常／無效數據)** | Completely out-of-range, wrong type, or empty inputs to verify error handling / validation. | `-50`, `999`, `"ABC"`, `""` (blank), `65.5` | Rejected cleanly with an error prompt (must NOT crash!). |
-
-### 4.3 Debugging Techniques & Documentation
-- **IDE Debugging Tools:** **Breakpoints (中斷點)** pause execution at a chosen line; **Step Into / Step Over (單步執行)** runs one line at a time; **Watch Window (監看視窗)** tracks variable values live; **Print / Trace Logging** prints intermediate states.
-- **Good Coding Style & Documentation:** Use meaningful variable names (`student_count` instead of `x1`), consistent indentation, clear inline comments (`#`), modular functions, **User Manual (用戶手冊)** (how end-users operate the app), and **Technical Documentation (技術文件)** (flowcharts, data dictionary, source listing for future maintainers).
+> **Critical Python Sub-program Exam Traps:**
+> 1. **`return` vs. `print`:** A function that ends with `print(ans)` instead of `return ans` returns **`None`**! Doing `x = f() + 10` will crash with `TypeError`!
+> 2. **Global Shadowing:** Assigning `x = 5` inside a function creates a **brand-new local `x`** without altering global `x` unless `global x` is explicitly stated.
+> 3. **Built-in Modules:**
+>    - `import math` → `math.sqrt(x)`, `math.floor(x)`, `math.ceil(x)`, `math.pi`.
+>    - `import random` → **`random.randint(1, 6)` INCLUDES BOTH `1` AND `6`!** (Unlike `range(1, 6)` which excludes `6`!)
 
 ---
 
-## Book D Quick Revision Checklist
-- [ ] Explain all **4 Pillars of Computational Thinking** and **4 Advantages of Modular Programming**.
-- [ ] Recognise every **Flowchart Symbol** and convert fluently between **Flowchart, Pseudocode, and Python**.
-- [ ] Distinguish **Count-controlled (`for`), Pre-test (`while`, ≥0 times), and Post-test (`repeat-until`, ≥1 time)** loops.
-- [ ] Complete a **Dry-Run Trace Table** cleanly without missing the final loop-exit counter value.
-- [ ] Avoid Python traps: `input()` returns `str`, `/` vs `//` vs `%`, `range(start, stop)` excludes `stop`, `random.randint(a, b)` includes both endpoints, `return` vs `print`, local vs global scope, `ord()` / `chr()`.
-- [ ] Distinguish **Syntax, Runtime, and Logic Errors**, and design **Normal, Boundary, and Abnormal Test Data**.
+## D2.4 Program Errors, Testing, Debugging & Documentation
+
+### 1. Three Categories of Program Errors (三大程式錯誤)
+
+| Error Type | Chinese Name | When Caught? | Cause & Concrete Python Example |
+| :--- | :--- | :--- | :--- |
+| **1. Syntax Error** | 語法錯誤 | Before execution (parsing/compile time) | Violates grammar rules: missing `:` in `if x > 5`, mismatched `)`, wrong indentation (`IndentationError`). Program cannot start. |
+| **2. Runtime Error** | 執行時期錯誤 | **During execution** (crashes mid-run) | Legal syntax, illegal runtime action: `ZeroDivisionError` (`10 / 0`), `IndexError` (`arr[len(arr)]`), `ValueError` (`int("abc")`), `TypeError` (`"5" + 3`). |
+| **3. Logic Error** | 邏輯錯誤 | **NOT flagged by Python!** Runs to completion but outputs **WRONG answer**! | Flawed algorithm/formula: `avg = a + b / 2` (missing brackets), off-by-one `range(1, n)` missing `n`, wrong `>` vs `>=`. Hardest to locate! |
+
+### 2. Designing Complete Test Data Sets (測試數據設計 — Classic Paper 1 Question!)
+
+Suppose a program accepts valid integer exam scores from **`0` to `100` inclusive**:
+
+| Test Category | Chinese Name | Purpose | Recommended Test Cases | Expected Result |
+| :--- | :--- | :--- | :--- | :--- |
+| **Normal / Valid Data** | 正常數據 | Typical everyday inputs comfortably inside range. | `50`, `78` | Accepted & processed normally. |
+| **Boundary / Extreme Data** | 邊界數據 | Exact edges of valid limits (`min`, `max`) and immediately adjacent values (`min-1`, `max+1`) to expose `<` vs `<=` off-by-one bugs! | **`0`, `100`** (valid edges);<br>**`-1`, `101`** (just outside!) | `0` & `100` accepted;<br>`-1` & `101` rejected. |
+| **Abnormal / Invalid Data** | 異常／無效數據 | Completely out-of-range, wrong type, or blank inputs to verify validation & crash-resistance. | `-99`, `500`, `"ABC"`, `""`, `65.5` | Rejected cleanly with clear error message (NO crash!). |
+
+### 3. IDE Debugging Tools & Documentation
+- **Debugging Toolkit:** **Dry Run / Trace Table** (manual walkthrough), **Breakpoints (中斷點)** (pause execution at a target line), **Step Over / Step Into (單步執行)** (execute line-by-line or enter a function), **Watch Window (監看視窗)** (live variable inspection), and **Print Logging**.
+- **Code Readability & Maintainability:** Meaningful variable/function names (`total_marks`, not `x1`), consistent indentation, concise inline `# comments`, modular functions, named constants.
+- **Two Documentation Types:**
+  - **User Manual (用戶手冊):** Installation steps, screenshots, how to operate features, FAQ & troubleshooting for **end-users**.
+  - **Technical / System Documentation (技術文件):** Problem specs, IPO charts, flowcharts, structure charts, data dictionary, annotated source code, and test plans for **future developers/maintainers**.
+
+---
+
+## D2.5 Syllabus Boundary Map: Paper 1 (Books D1 & D2) vs. Paper 2 (Elective C)
+
+Because you are sitting **Elective C**, knowing which topics belong to Paper 1 vs. Paper 2C keeps your revision razor-sharp:
+
+| Topic | **Paper 1 Compulsory (Books D1 & D2)** | **Paper 2 Elective C ([Elective C Notes](07_Elective_C_Algorithm_and_Programming.md))** |
+| :--- | :---: | :---: |
+| Flowcharts, Pseudocode, Trace Tables, Selection, Loops & Nested Loops | ✅ Core | ✅ Advanced |
+| Strings (`ord`/`chr`/slicing), 1D Arrays & Parallel Arrays | ✅ Core | ✅ Combined with 2D & DS |
+| Basic Sub-programs (Functions/Procedures, Local vs. Global) | ✅ Core | ✅ Pass-by-Value vs. Reference & **Recursion** |
+| **Linear Search**, Max/Min, Frequency Counting, Swap/Reverse | ✅ Core | ✅ Plus **Binary Search** & Complexity |
+| **2D Arrays**, **External File Handling (CSV/Text)** | ❌ *(Elective C)* | ✅ **Core Elective C** |
+| **Sorting (Bubble / Insertion / Selection / Merge)** & **Big-O** | ❌ *(Elective C)* | ✅ **Core Elective C** |
+| **Data Structures (Stack, Circular Queue, Linked List)** & **Event-Driven / SDLC** | ❌ *(Elective C)* | ✅ **Core Elective C** |
+
+---
+
+## Book D2 Quick Revision Checklist
+- [ ] Code & trace all **6 Core Paper 1 1D Array Algorithms** (Max/Min, Frequency Tally, Linear Search, Swap, In-Place Reverse `n // 2`, Palindrome) and **Parallel Arrays**.
+- [ ] State all **4 Advantages of Modular Programming** and distinguish **Function vs. Procedure**, **Formal Parameters vs. Actual Arguments**, **`return` vs. `print`**, and **Local vs. Global Scope**.
+- [ ] Distinguish **Syntax, Runtime, and Logic Errors**, and construct complete **Normal, Boundary (`0, 100, -1, 101`), and Abnormal** test cases.
+- [ ] Explain **IDE Debugging tools** (Breakpoints, Stepping, Watch) and **User vs. Technical Documentation**.
 
 ---
 
@@ -1205,8 +1536,13 @@ The **Digital Divide (數碼鴻溝)** is the socio-economic gap between individu
 | **Artificial Intelligence (AI) & Generative AI (人工智能／生成式 AI)** | Machine Learning & Large Language Models (LLMs) that recognise patterns and generate text, code, images, and video. | Automates repetitive work; personalised tutoring; rapid medical diagnosis & drug discovery; boosts software productivity. | • **Hallucinations (幻覺):** Plausible-sounding false facts.<br>• **Algorithmic Bias (演算法偏見):** Biased training data causes unfair hiring/lending decisions.<br>• **Deepfakes (深度偽造):** Impersonation scams & disinformation.<br>• **Job Displacement** & **Copyright / Academic Integrity (plagiarism)** concerns. |
 | **Big Data (大數據)** | Analysing massive datasets characterised by the **5 Vs**: **Volume (數據量), Velocity (速度), Variety (多樣性), Veracity (真實性), Value (價值)**. | Evidence-based healthcare, smart traffic optimisation, fraud detection, personalised recommendations. | Mass surveillance, **re-identification** of anonymised records, price discrimination, filter bubbles / echo chambers. |
 | **FinTech & E-Payment (金融科技與電子支付)** | Contactless/instant payment platforms (Octopus, FPS, PayMe, AlipayHK, Apple Pay) & **Blockchain (區塊鏈)** decentralised ledgers. | Fast, hygienic, cashless convenience; lower transaction cost; transparent tamper-evident records (Blockchain). | Exclusion of elderly/unbanked citizens; cyber fraud & account hijacking; complete loss of financial anonymity; high energy use in Proof-of-Work crypto. |
-| **Smart City & IoT (智慧城市與物聯網)** | Interconnected sensors, cameras, smart grids, and **Autonomous Vehicles (自動駕駛汽車)** optimising urban services. | Smart traffic lights reduce congestion; smart energy meters cut waste; remote elderly fall-detection sensors. | Massive attack surface (unsecured IoT devices hijacked into DDoS **Botnets**); ubiquitous citizen tracking; legal liability in autonomous crashes. |
+| **Smart City & IoT (智慧城市與物聯網)** | Interconnected sensors, cameras, smart grids, and **Autonomous Vehicles (自動駕駛汽車)** optimising urban services.<br>*Hong Kong Smart City Blueprint Examples:* **iAM Smart (智方便)** unified e-government ID, **eHealth (醫健通)** shared medical records, **FPS (轉數快)** instant interbank payments, **HKeToll (易通行)** RFID tolling, and **Open Data (`data.gov.hk`)**. | Smart traffic lights cut congestion; paperless 24/7 e-government; instant e-payments; remote elderly fall-detection sensors; public APIs spark innovation. | Massive attack surface (unsecured IoT hijacked into DDoS **Botnets**); ubiquitous citizen tracking & surveillance; legal liability in autonomous crashes; exclusion of non-digital elderly citizens. |
 | **E-Commerce, Remote Work & Telemedicine** | Digital transformation of retail, work (**WFH**), education, and healthcare. | 24/7 global reach, lower shop rent, flexible commute-free work, remote access to specialists. | Closure of traditional retail jobs; blurred work-life boundaries; reduced face-to-face social bonding; shipping packaging waste; e-commerce scams. |
+
+### 1.3 Assistive Technologies (輔助科技 — Bridging Disability Barriers)
+- **Visual Impairment:** **Screen Readers (螢幕閱讀器)** (text-to-speech), **Refreshable Braille Displays (點字顯示器)**, Screen Magnifiers, High-Contrast OS modes.
+- **Hearing Impairment:** Automated Closed Captions, Visual/Vibration alert notifications, Sign-language video relay.
+- **Motor Impairment:** **Voice Recognition / Dictation**, **Eye-Tracking Systems (眼動追蹤)**, Sip-and-Puff switches, On-Screen Predictive Keyboards, Head-mounted pointers.
 
 ---
 
@@ -1241,7 +1577,7 @@ The **Digital Divide (數碼鴻溝)** is the socio-economic gap between individu
 
 | IP Protection | Chinese Name | What It Protects | Example |
 | :--- | :--- | :--- | :--- |
-| **Copyright** | 版權 | Original creative works (software source code, music, videos, books, artwork, websites). **Automatic upon creation** (no registration needed!). | Copying a commercial textbook PDF or pirating software violates copyright. |
+| **Copyright** | 版權 | Original creative works (software source code, music, videos, books, artwork, websites). **Automatic upon creation** (no registration needed!). In Hong Kong, literary/artistic copyright typically lasts **life of the author + 50 years**! | Copying a commercial textbook PDF, sharing cracked games, or bypassing **DRM (Digital Rights Management, 數碼版權管理)** violates copyright. |
 | **Patent** | 專利 | Novel technical **inventions, hardware mechanisms, or processes** (must be formally registered; granted exclusive monopoly for ~20 years). | Apple's Face ID depth-sensing hardware mechanism. |
 | **Trademark** | 商標 | Distinctive brand names, **logos, slogans**, or symbols identifying a business. | The Nike swoosh, Apple logo, Octopus brand mark. |
 
@@ -1257,7 +1593,7 @@ The **Digital Divide (數碼鴻溝)** is the socio-economic gap between individu
 
 | Licence Model | Cost | Source Code | Rights & Restrictions |
 | :--- | :--- | :---: | :--- |
-| **Commercial / Proprietary (商業專有軟件)** | Paid (per seat or **Site/Volume Licence** for schools) | Closed | Cannot copy, modify, or redistribute; unauthorised copying = **Software Piracy (軟件盜版)**. |
+| **Commercial / Proprietary (商業專有軟件)** | Paid — **Single-User**, **Site/Volume Licence** (whole school), or **Concurrent User Licence** (max $N$ simultaneous users) governed by an **EULA (End-User Licence Agreement, 最終用戶授權協議)** | Closed | Cannot copy, modify, or redistribute; unauthorised copying = **Software Piracy (軟件盜版)**. |
 | **Freeware (免費軟件)** | Free (\$0) | Closed | Free to use (often for personal use), but still copyrighted — **cannot reverse-engineer, modify, or resell**. |
 | **Shareware (共享／試用軟件)** | Free trial period | Closed | "Try before you buy" — limited time (e.g. 30 days) or disabled features until paid licence purchased. |
 | **Open-Source Software (OSS, 開源軟件)** | Usually Free | **Open** | Users may inspect, modify, and redistribute source code under licences like **GPL** (copyleft) or **MIT**. |
@@ -1284,8 +1620,10 @@ Enforced by the **PCPD (Office of the Privacy Commissioner for Personal Data, �
   - **Access to Computer with Criminal or Dishonest Intent** (*Crimes Ordinance s.161*): Using a computer to commit fraud, steal confidential data, or cause dishonest gain/loss.
   - **Anti-Doxxing Offence (起底罪行 — 2021 PDPO Amendment):** Criminalises disclosing someone's personal data (address, phone, workplace) online without consent with intent or recklessness to cause psychological/physical harm.
 - **Digital Citizenship & Online Ethics:**
-  - **Netiquette (網絡禮儀):** Respectful online communication, avoiding flaming/cyberbullying, respecting others' privacy before posting photos.
-  - **Misinformation & Fact-Checking (假新聞與事實查核):** Cross-check sources, inspect URLs/publication dates, verify reverse-image origins, watch for deepfakes and clickbait bias before forwarding!
+  - **Digital Footprint (數碼足跡):** Permanent trail of data left behind online — **Active** (social posts, comments, emails) and **Passive** (cookies, IP logs, browsing/location history) — which can impact future university admissions or employment checks!
+  - **Echo Chamber / Filter Bubble (回音室／過濾氣泡):** Recommendation algorithms feed users content confirming existing beliefs, intensifying polarisation and narrowing perspectives.
+  - **Netiquette & Online Safety (網絡禮儀與安全):** Respectful online communication, preventing **Cyberbullying (網絡欺凌)** and **Online Grooming**, obtaining consent before posting others' photos.
+  - **Misinformation & Fact-Checking (假新聞與事實查核):** Cross-check authoritative sources, inspect URLs/publication dates, verify reverse-image origins, watch for AI deepfakes and clickbait bias before forwarding!
 
 ---
 

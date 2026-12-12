@@ -21,8 +21,13 @@ The **Digital Divide (數碼鴻溝)** is the socio-economic gap between individu
 | **Artificial Intelligence (AI) & Generative AI (人工智能／生成式 AI)** | Machine Learning & Large Language Models (LLMs) that recognise patterns and generate text, code, images, and video. | Automates repetitive work; personalised tutoring; rapid medical diagnosis & drug discovery; boosts software productivity. | • **Hallucinations (幻覺):** Plausible-sounding false facts.<br>• **Algorithmic Bias (演算法偏見):** Biased training data causes unfair hiring/lending decisions.<br>• **Deepfakes (深度偽造):** Impersonation scams & disinformation.<br>• **Job Displacement** & **Copyright / Academic Integrity (plagiarism)** concerns. |
 | **Big Data (大數據)** | Analysing massive datasets characterised by the **5 Vs**: **Volume (數據量), Velocity (速度), Variety (多樣性), Veracity (真實性), Value (價值)**. | Evidence-based healthcare, smart traffic optimisation, fraud detection, personalised recommendations. | Mass surveillance, **re-identification** of anonymised records, price discrimination, filter bubbles / echo chambers. |
 | **FinTech & E-Payment (金融科技與電子支付)** | Contactless/instant payment platforms (Octopus, FPS, PayMe, AlipayHK, Apple Pay) & **Blockchain (區塊鏈)** decentralised ledgers. | Fast, hygienic, cashless convenience; lower transaction cost; transparent tamper-evident records (Blockchain). | Exclusion of elderly/unbanked citizens; cyber fraud & account hijacking; complete loss of financial anonymity; high energy use in Proof-of-Work crypto. |
-| **Smart City & IoT (智慧城市與物聯網)** | Interconnected sensors, cameras, smart grids, and **Autonomous Vehicles (自動駕駛汽車)** optimising urban services. | Smart traffic lights reduce congestion; smart energy meters cut waste; remote elderly fall-detection sensors. | Massive attack surface (unsecured IoT devices hijacked into DDoS **Botnets**); ubiquitous citizen tracking; legal liability in autonomous crashes. |
+| **Smart City & IoT (智慧城市與物聯網)** | Interconnected sensors, cameras, smart grids, and **Autonomous Vehicles (自動駕駛汽車)** optimising urban services.<br>*Hong Kong Smart City Blueprint Examples:* **iAM Smart (智方便)** unified e-government ID, **eHealth (醫健通)** shared medical records, **FPS (轉數快)** instant interbank payments, **HKeToll (易通行)** RFID tolling, and **Open Data (`data.gov.hk`)**. | Smart traffic lights cut congestion; paperless 24/7 e-government; instant e-payments; remote elderly fall-detection sensors; public APIs spark innovation. | Massive attack surface (unsecured IoT hijacked into DDoS **Botnets**); ubiquitous citizen tracking & surveillance; legal liability in autonomous crashes; exclusion of non-digital elderly citizens. |
 | **E-Commerce, Remote Work & Telemedicine** | Digital transformation of retail, work (**WFH**), education, and healthcare. | 24/7 global reach, lower shop rent, flexible commute-free work, remote access to specialists. | Closure of traditional retail jobs; blurred work-life boundaries; reduced face-to-face social bonding; shipping packaging waste; e-commerce scams. |
+
+### 1.3 Assistive Technologies (輔助科技 — Bridging Disability Barriers)
+- **Visual Impairment:** **Screen Readers (螢幕閱讀器)** (text-to-speech), **Refreshable Braille Displays (點字顯示器)**, Screen Magnifiers, High-Contrast OS modes.
+- **Hearing Impairment:** Automated Closed Captions, Visual/Vibration alert notifications, Sign-language video relay.
+- **Motor Impairment:** **Voice Recognition / Dictation**, **Eye-Tracking Systems (眼動追蹤)**, Sip-and-Puff switches, On-Screen Predictive Keyboards, Head-mounted pointers.
 
 ---
 
@@ -57,7 +62,7 @@ The **Digital Divide (數碼鴻溝)** is the socio-economic gap between individu
 
 | IP Protection | Chinese Name | What It Protects | Example |
 | :--- | :--- | :--- | :--- |
-| **Copyright** | 版權 | Original creative works (software source code, music, videos, books, artwork, websites). **Automatic upon creation** (no registration needed!). | Copying a commercial textbook PDF or pirating software violates copyright. |
+| **Copyright** | 版權 | Original creative works (software source code, music, videos, books, artwork, websites). **Automatic upon creation** (no registration needed!). In Hong Kong, literary/artistic copyright typically lasts **life of the author + 50 years**! | Copying a commercial textbook PDF, sharing cracked games, or bypassing **DRM (Digital Rights Management, 數碼版權管理)** violates copyright. |
 | **Patent** | 專利 | Novel technical **inventions, hardware mechanisms, or processes** (must be formally registered; granted exclusive monopoly for ~20 years). | Apple's Face ID depth-sensing hardware mechanism. |
 | **Trademark** | 商標 | Distinctive brand names, **logos, slogans**, or symbols identifying a business. | The Nike swoosh, Apple logo, Octopus brand mark. |
 
@@ -73,7 +78,7 @@ The **Digital Divide (數碼鴻溝)** is the socio-economic gap between individu
 
 | Licence Model | Cost | Source Code | Rights & Restrictions |
 | :--- | :--- | :---: | :--- |
-| **Commercial / Proprietary (商業專有軟件)** | Paid (per seat or **Site/Volume Licence** for schools) | Closed | Cannot copy, modify, or redistribute; unauthorised copying = **Software Piracy (軟件盜版)**. |
+| **Commercial / Proprietary (商業專有軟件)** | Paid — **Single-User**, **Site/Volume Licence** (whole school), or **Concurrent User Licence** (max $N$ simultaneous users) governed by an **EULA (End-User Licence Agreement, 最終用戶授權協議)** | Closed | Cannot copy, modify, or redistribute; unauthorised copying = **Software Piracy (軟件盜版)**. |
 | **Freeware (免費軟件)** | Free (\$0) | Closed | Free to use (often for personal use), but still copyrighted — **cannot reverse-engineer, modify, or resell**. |
 | **Shareware (共享／試用軟件)** | Free trial period | Closed | "Try before you buy" — limited time (e.g. 30 days) or disabled features until paid licence purchased. |
 | **Open-Source Software (OSS, 開源軟件)** | Usually Free | **Open** | Users may inspect, modify, and redistribute source code under licences like **GPL** (copyleft) or **MIT**. |
@@ -100,8 +105,10 @@ Enforced by the **PCPD (Office of the Privacy Commissioner for Personal Data, �
   - **Access to Computer with Criminal or Dishonest Intent** (*Crimes Ordinance s.161*): Using a computer to commit fraud, steal confidential data, or cause dishonest gain/loss.
   - **Anti-Doxxing Offence (起底罪行 — 2021 PDPO Amendment):** Criminalises disclosing someone's personal data (address, phone, workplace) online without consent with intent or recklessness to cause psychological/physical harm.
 - **Digital Citizenship & Online Ethics:**
-  - **Netiquette (網絡禮儀):** Respectful online communication, avoiding flaming/cyberbullying, respecting others' privacy before posting photos.
-  - **Misinformation & Fact-Checking (假新聞與事實查核):** Cross-check sources, inspect URLs/publication dates, verify reverse-image origins, watch for deepfakes and clickbait bias before forwarding!
+  - **Digital Footprint (數碼足跡):** Permanent trail of data left behind online — **Active** (social posts, comments, emails) and **Passive** (cookies, IP logs, browsing/location history) — which can impact future university admissions or employment checks!
+  - **Echo Chamber / Filter Bubble (回音室／過濾氣泡):** Recommendation algorithms feed users content confirming existing beliefs, intensifying polarisation and narrowing perspectives.
+  - **Netiquette & Online Safety (網絡禮儀與安全):** Respectful online communication, preventing **Cyberbullying (網絡欺凌)** and **Online Grooming**, obtaining consent before posting others' photos.
+  - **Misinformation & Fact-Checking (假新聞與事實查核):** Cross-check authoritative sources, inspect URLs/publication dates, verify reverse-image origins, watch for AI deepfakes and clickbait bias before forwarding!
 
 ---
 

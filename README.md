@@ -29,7 +29,7 @@
 | 🖋️ **英國語文科 (English)** | [mulv888.github.io/hkdse-2027/english/](https://mulv888.github.io/hkdse-2027/english/) | 精讀 / 背誦遮蓋 / 朗讀 | Paper 2 十大文體格式、6 篇 5** 標註範文與套話升呢、Paper 3A 八大聆聽題型、Paper 4 口試話術連接詞與 1m/8m 計時器 |
 | 📐 **數學必修 (Mathematics)** | [mulv888.github.io/hkdse-2027/maths/](https://mulv888.github.io/hkdse-2027/maths/) | 繁中 / 中英對照 / ENG | Paper 2 八大通法與 12 Topic 秒殺技巧、Paper 1 壓軸難題與 M/A 評分詳解、計數機 Program、限時刷題與錯題本 |
 | 💻 **資訊及通訊科技 (ICT)** | [mulv888.github.io/hkdse-2027/ict/](https://mulv888.github.io/hkdse-2027/ict/) | 繁中 / 中英對照 / ENG | 必修 A–E、選修 A 數據庫（SQL）、選修 C Python、互動實驗室、速查表 |
-| 📘 **ICT 全英文圖解筆記＋56頁PDF** | [mulv888.github.io/hkdse-2027/ict-notes/](https://mulv888.github.io/hkdse-2027/ict-notes/) | 全英文＋中文名詞注釋 / 56頁A4 PDF / MD | 緊扣 2027 新課綱 **Book A–E ＋ 選修 A & C**、官方縮寫總表、12 幅原創高清 SVG 圖解（CPU/ALU/PC 機器週期、匯流排、封包、3NF、堆疊佇列等，[直接下載 PDF](https://mulv888.github.io/hkdse-2027/2027_HKDSE_ICT_Revision_Notes/2027_HKDSE_ICT_Complete_Revision_Notes.pdf)） |
+| 📘 **ICT 全英文圖解筆記＋66頁PDF** | [mulv888.github.io/hkdse-2027/ict-notes/](https://mulv888.github.io/hkdse-2027/ict-notes/) | 全英文＋中文名詞注釋 / 66頁A4 PDF / MD | 按香港新課綱實冊拆分為 **Book A1/A2、B、C1/C2、D1/D2、E ＋ 選修 A & C**、官方縮寫總表、14 幅原創高清 SVG 圖解（CPU/ALU/PC 機器週期、奇偶校驗、子網絡遮罩與 DMZ/WPA3、3NF、堆疊佇列等，[直接下載 PDF](https://mulv888.github.io/hkdse-2027/2027_HKDSE_ICT_Revision_Notes/2027_HKDSE_ICT_Complete_Revision_Notes.pdf)） |
 | ⚛️ **物理科 (Physics)** | [mulv888.github.io/hkdse-2027/physics/](https://mulv888.github.io/hkdse-2027/physics/) | 繁中 / 中英對照 / ENG | Book 1–5、選修 E2 原子世界、選修 E3 能源使用、公式推導寶庫、高清 SVG 圖表 |
 | 🧬 **生物科 (Biology · EMI)** | [mulv888.github.io/hkdse-2027/biology/](https://mulv888.github.io/hkdse-2027/biology/) | **ENG 主導** / EN+繁中 / 繁中 | 必修 U1–U5（Ch 1–30）、選修 E1–E4 全覆蓋、193 個按單元專有名詞庫（字卡／拼寫／發音）、17 幅雙語 SVG 圖解 |
 | 🧮 **計數機 Program 大全 (CASIO fx-50FH II)** | [mulv888.github.io/hkdse-2027/calculator/](https://mulv888.github.io/hkdse-2027/calculator/) | 繁體中文 / 互動按鍵指引 | HKEAA 准用 **fx-50FH II**：3×3 矩陣乘法、3×3 逆矩陣／伴隨／行列式、數學必修＋延伸程式、60+ 特殊符號點擊查按法、3×3 矩陣驗算器、4 槽 680B 規劃器 |
@@ -108,7 +108,7 @@
 - **Paper 2 選修單元 A：數據庫 (Databases)**：關聯式模型、實體關係圖（ER Diagram）、數據正規化（1NF / 2NF / 3NF）、SQL 查詢語法（`SELECT`、`JOIN`、`GROUP BY`、`HAVING`、子查詢）與數據完整性。
 - **Paper 2 選修單元 C：算法與編程 (Algorithm & Programming — Python)**：流程圖與偽代碼、排序與搜尋算法（線性／二分搜尋、冒泡／插入／歸併排序）、堆疊與佇列、時間複雜度與 Python 實戰追蹤。
 - **互動實驗室與速查表**：內置互動實驗工具、模擬選擇題庫與考前高頻考點 Cheatsheets。
-- **📘 全英文圖解終極筆記 (`ict-notes/` & `2027_HKDSE_ICT_Revision_Notes/`)**：按 **Book A–E**（Paper 1 全面梳理）及 **Elective A（Databases）＋ Elective C（Algorithm & Programming）** 編寫，全英文內容配以核心專有名詞繁體中文注釋、A–Z 官方縮寫總表及 **12 幅原創高清向量 SVG 圖解**（涵蓋馮紐曼 CPU 架構與系統匯流排、CU/ALU/PC/IR/MAR/MDR/ACC 提取-解碼-執行-寫回機器週期、記憶體階層與 RAID、邏輯門與作業系統、封包交換與 TCP/IP、數碼簽署、流程圖、人體工學與 PDPO、ER 圖與 3NF 正規化、堆疊／環形佇列／鏈結串列及 Big-O 曲線），同步提供點擊放大網頁閱讀版、分冊／合訂 Markdown 與 **56 頁精印 A4 PDF**。
+- **📘 全英文圖解終極筆記 (`ict-notes/` & `2027_HKDSE_ICT_Revision_Notes/`)**：嚴格對齊香港新課綱八冊必修實冊 **Book A1、A2、B、C1、C2、D1、D2、E**（Paper 1 零遺漏全覆蓋）及 **Elective A（Databases）＋ Elective C（Algorithm & Programming）**，全英文內容配以核心專有名詞繁體中文注釋、A–Z 官方縮寫總表及 **14 幅原創高清向量 SVG 圖解**（涵蓋馮紐曼 CPU 架構與系統匯流排、CU/ALU/PC/IR/MAR/MDR/ACC 機器週期、1D/2D 奇偶校驗與試算表 `VLOOKUP`、記憶體階層與 RAID、邏輯門與作業系統、封包交換與 IPv4 子網絡遮罩／DMZ／WPA3、數碼簽署、流程圖、人體工學與 PDPO、ER 圖與 3NF 正規化、堆疊／環形佇列／鏈結串列及 Big-O 曲線），同步提供點擊放大網頁閱讀版、11 冊分冊／合訂 Markdown 與 **66 頁精印 A4 PDF**。
 
 ---
 
@@ -218,8 +218,8 @@ hkdse-2027/
 │   ├── data/                         # Paper 1 (A–E)、Elective A/C、Quizzes
 │   └── js/                           # app.js、labs.js、quiz.js
 ├── ict-notes/                        # 📘 2027 ICT 全英文圖解精讀筆記線上網頁閱讀版
-│   └── index.html                    # 附側欄目錄、分冊篩選、SVG 點擊放大檢視、深淺色與 56 頁 PDF 下載
-├── 2027_HKDSE_ICT_Revision_Notes/    # 📚 ICT 全英文筆記 Markdown 分冊(00–07)、12 幅高清 SVG 圖解、合訂版及 56 頁 PDF
+│   └── index.html                    # 附側欄目錄、11 分冊篩選、14 幅 SVG 點擊放大、深淺色與 66 頁 PDF 下載
+├── 2027_HKDSE_ICT_Revision_Notes/    # 📚 ICT 全英文筆記分冊(A1/A2/B/C1/C2/D1/D2/E/EA/EC)、14 幅高清 SVG、合訂版及 66 頁 PDF
 ├── physics/                          # ⚛️ 物理科 (Physics) 複習寶典
 │   ├── index.html
 │   ├── css/styles.css
