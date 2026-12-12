@@ -25,6 +25,7 @@
 | :--- | :--- | :--- | :--- |
 | 🏠 **2027 DSE 複習總控台** | [mulv888.github.io/hkdse-2027/](https://mulv888.github.io/hkdse-2027/) | 繁體中文 | 開考倒數計時器、六科溫習進度總覽、一鍵跳轉各科 |
 | 📜 **中國語文科 (Chinese)** | [mulv888.github.io/hkdse-2027/chinese/](https://mulv888.github.io/hkdse-2027/chinese/) | 古白對照 / 背誦默書 | 十二篇範文精讀（16 篇）、文言字詞總集、2018–2026 真題、卷二寫作與名句默書 |
+| 📖 **中文終極精讀筆記＋93頁PDF** | [mulv888.github.io/hkdse-2027/chinese-notes/](https://mulv888.github.io/hkdse-2027/chinese-notes/) | 網頁版 / 93頁A4 PDF / MD | 十二篇完整原文注譯、十大跨篇章比較與 5** 範答、45 組通假字與句式總表、九大實用文 550 字格式大全（[直接下載 PDF](https://mulv888.github.io/hkdse-2027/2027_HKDSE_%E4%B8%AD%E6%96%87%E8%A4%87%E7%BF%92%E7%AD%86%E8%A8%98/2027_HKDSE_%E4%B8%AD%E5%9C%8B%E8%AA%9E%E6%96%87%E7%A7%91%E7%B5%82%E6%A5%B5%E8%A4%87%E7%BF%92%E7%AD%86%E8%A8%98%EF%BC%88%E5%AE%8C%E6%95%B4%E5%90%88%E8%A8%82%E7%89%88%EF%BC%89.pdf)） |
 | 🖋️ **英國語文科 (English)** | [mulv888.github.io/hkdse-2027/english/](https://mulv888.github.io/hkdse-2027/english/) | 精讀 / 背誦遮蓋 / 朗讀 | Paper 2 十大文體格式、6 篇 5** 標註範文與套話升呢、Paper 3A 八大聆聽題型、Paper 4 口試話術連接詞與 1m/8m 計時器 |
 | 📐 **數學必修 (Mathematics)** | [mulv888.github.io/hkdse-2027/maths/](https://mulv888.github.io/hkdse-2027/maths/) | 繁中 / 中英對照 / ENG | Paper 2 八大通法與 12 Topic 秒殺技巧、Paper 1 壓軸難題與 M/A 評分詳解、計數機 Program、限時刷題與錯題本 |
 | 💻 **資訊及通訊科技 (ICT)** | [mulv888.github.io/hkdse-2027/ict/](https://mulv888.github.io/hkdse-2027/ict/) | 繁中 / 中英對照 / ENG | 必修 A–E、選修 A 數據庫（SQL）、選修 C Python、互動實驗室、速查表 |
@@ -168,6 +169,7 @@ flowchart LR
     D --> E["自動發布至 GitHub Pages<br/>mulv888.github.io/hkdse-2027/"]
     E --> F1["🏠 總控台首頁 /"]
     E --> F2["📜 中國語文 /chinese/"]
+    E --> F2B["📖 中文終極筆記與PDF /chinese-notes/"]
     E --> F3["🖋️ 英國語文 /english/"]
     E --> F4["📐 數學必修 /maths/"]
     E --> F5["💻 ICT /ict/"]
@@ -194,6 +196,9 @@ hkdse-2027/
 │   ├── css/styles.css
 │   ├── data/                         # 十二篇範文(4檔)、字詞合集、歷屆真題、卷二寫作(3檔)、題庫
 │   └── js/                           # app.js、quiz.js
+├── chinese-notes/                    # 📖 2027 中文終極精讀筆記線上網頁閱讀版
+│   └── index.html                    # 附側欄導航、分部篩選、深淺色與 93 頁 PDF 下載入口
+├── 2027_HKDSE_中文複習筆記/           # 📚 中文終極筆記 Markdown 分冊(00–05)、合訂版及 93 頁精印 PDF
 ├── english/                          # 🖋️ 英國語文科奪星寶典
 │   ├── index.html
 │   ├── css/styles.css
