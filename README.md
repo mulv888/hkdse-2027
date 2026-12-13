@@ -33,6 +33,7 @@
 | ⚛️ **物理科 (Physics)** | [mulv888.github.io/hkdse-2027/physics/](https://mulv888.github.io/hkdse-2027/physics/) | 繁中 / 中英對照 / ENG | Book 1–5、選修 E2 原子世界、選修 E3 能源使用、公式推導寶庫、高清 SVG 圖表 |
 | 🧬 **生物科 (Biology · EMI)** | [mulv888.github.io/hkdse-2027/biology/](https://mulv888.github.io/hkdse-2027/biology/) | **ENG 主導** / EN+繁中 / 繁中 | 必修 U1–U5（Ch 1–30）、選修 E1–E4 全覆蓋、193 個按單元專有名詞庫（字卡／拼寫／發音）、17 幅雙語 SVG 圖解 |
 | 🧮 **計數機 Program 大全 (CASIO fx-50FH II)** | [mulv888.github.io/hkdse-2027/calculator/](https://mulv888.github.io/hkdse-2027/calculator/) | 繁體中文 / 互動按鍵指引 | HKEAA 准用 **fx-50FH II**：3×3 矩陣乘法、3×3 逆矩陣／伴隨／行列式、數學必修＋延伸程式、60+ 特殊符號點擊查按法、3×3 矩陣驗算器、4 槽 680B 規劃器 |
+| 📂 **2026 HKDSE 歷屆真題專區 (Past Papers)** | [mulv888.github.io/hkdse-2027/past-papers/](https://mulv888.github.io/hkdse-2027/past-papers/) | 按科目分類 / PDF 預覽下載 | 獨立存放於 [`2026_HKDSE_PastPaper/`](./2026_HKDSE_PastPaper/)，收錄 2026 HKDSE 全 14 科共 39 份原版試卷 PDF，附學科篩選、即時搜尋與刷題打卡 |
 
 ---
 

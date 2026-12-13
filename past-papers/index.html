@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 HKDSE 歷屆真題專區 | 按科目分類・線上預覽與下載</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --pp: #e11d48;
+      --pp-soft: #fff1f2;
+      --pp-border: #fecdd3;
+
+      --chi: #b91c1c;
+      --eng: #b45309;
+      --math: #0f766e;
+      --csd: #0284c7;
+      --phy: #7c3aed;
+      --chem: #0891b2;
+      --bio: #15803d;
+      --ict: #2563eb;
+      --m1: #0d9488;
+      --m2: #059669;
+      --econ: #d97706;
+      --geo: #16a34a;
+      --chist: #991b1b;
+      --hist: #9333ea;
+
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.08);
+      --font-sans: "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: "Songti TC", "STSong", "Noto Serif TC", Georgia, serif;
+      --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-soft: #1e293b;
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --border-strong: #334155;
+
+      --pp: #fb7185;
+      --pp-soft: rgba(225, 29, 72, 0.2);
+      --pp-border: rgba(251, 113, 133, 0.38);
+
+      --chi: #f87171;
+      --eng: #fbbf24;
+      --math: #2dd4bf;
+      --csd: #38bdf8;
+      --phy: #a78bfa;
+      --chem: #22d3ee;
+      --bio: #4ade80;
+      --ict: #60a5fa;
+      --m1: #2dd4bf;
+      --m2: #34d399;
+      --econ: #fbbf24;
+      --geo: #4ade80;
+      --chist: #f87171;
+      --hist: #c084fc;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #e11d48, #be123c);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 7px;
+      letter-spacing: 0.04em;
+    }
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .pill-btn:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 28px 24px 72px;
+      flex: 1;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-soft) 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--pp);
+      background: var(--pp-soft);
+      border: 1px solid var(--pp-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--font-mono);
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--pp);
+      line-height: 1.2;
+    }
+    .stat-cap {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .notice {
+      background: var(--surface);
+      border: 1px solid var(--pp-border);
+      border-left: 4px solid var(--pp);
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .notice strong { color: var(--text); }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--pp);
+      background: var(--surface);
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .filter-btn {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+    .filter-btn.active {
+      background: var(--pp);
+      border-color: var(--pp);
+      color: #fff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .subject-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--accent, var(--pp));
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-icon {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      font-family: var(--font-serif);
+    }
+    .card-en {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-family: var(--font-mono);
+    }
+    .card-badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .badge-done {
+      color: var(--accent, var(--pp));
+      border-color: var(--border-strong);
+      font-family: var(--font-mono);
+    }
+    .folder-link {
+      font-size: 0.76rem;
+      font-family: var(--font-mono);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .folder-link:hover {
+      color: var(--accent, var(--pp));
+      text-decoration: underline;
+    }
+
+    .version-label {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 4px 0 -4px;
+    }
+    .version-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-style: italic;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+    }
+
+    .paper-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .paper-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      transition: border-color 0.15s ease;
+    }
+    .paper-item.is-done {
+      border-color: var(--accent, var(--pp));
+      opacity: 0.85;
+    }
+    .paper-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1;
+    }
+    .icon-toggle {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      padding: 0;
+    }
+    .icon-toggle.active-done {
+      background: var(--accent, var(--pp));
+      border-color: var(--accent, var(--pp));
+      color: #fff;
+    }
+    .icon-toggle.active-star {
+      background: #f59e0b;
+      border-color: #f59e0b;
+      color: #fff;
+    }
+    .paper-meta {
+      min-width: 0;
+      flex: 1;
+    }
+    .paper-name {
+      font-size: 0.86rem;
+      font-weight: 700;
+      word-break: break-word;
+      line-height: 1.35;
+    }
+    .paper-item.is-done .paper-name {
+      text-decoration: line-through;
+    }
+    .paper-size {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+    }
+    .paper-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .act-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .act-btn:hover {
+      border-color: var(--accent, var(--pp));
+      color: var(--accent, var(--pp));
+    }
+    .act-btn-primary {
+      background: var(--accent, var(--pp));
+      border-color: var(--accent, var(--pp));
+      color: #fff;
+    }
+    .act-btn-primary:hover {
+      filter: brightness(1.08);
+      color: #fff;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: 16px;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 18px 24px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 900px) {
+      .hero, .grid { grid-template-columns: 1fr; }
+      .hero { padding: 22px 20px; }
+      .hero h1 { font-size: 1.5rem; }
+      .paper-item { flex-direction: column; align-items: stretch; }
+      .paper-actions { justify-content: flex-end; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a class="pill-btn" href="../index.html">← 返回總控台</a>
+        <span class="brand-badge">PAST PAPERS</span>
+        <span class="brand-title">2026 HKDSE 歷屆真題專區</span>
+      </div>
+      <div class="topbar-actions">
+        <a class="pill-btn" href="https://github.com/mulv888/hkdse-2027/tree/main/2026_HKDSE_PastPaper" target="_blank" rel="noopener">📁 GitHub 檔案庫</a>
+        <button class="pill-btn" id="themeBtn" type="button">切換深淺色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="hero-eyebrow">2026 HKDSE · 獨立真題存放分區 · 線上預覽／下載</div>
+        <h1>2026 HKDSE 全科真題檔案庫</h1>
+        <p>整理自 Teams「DSE.PastPaper」團隊共享文件，按原有科目分類獨立存放於倉庫 <code>2026_HKDSE_PastPaper/</code>。支援按學科篩選、即時搜尋（按 <code>/</code>）、一鍵線上預覽 PDF 或下載，並可標記刷題進度與收藏重點試卷（進度會自動同步回首頁總控台）。</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-num">14</div>
+          <div class="stat-cap">收錄科目 Subjects</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">39</div>
+          <div class="stat-cap">2026 試卷 Papers</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statDone">0 / 39</div>
+          <div class="stat-cap">已刷完 Completed</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statStar">0</div>
+          <div class="stat-cap">重點收藏 Starred</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="notice">
+      <strong>收錄說明：</strong>目前團隊共享文件內的 2026 年資料僅包含<strong>原版試卷（Question Papers）</strong>，暫未包含 2026 年評分參考（Marking Scheme）與 2026 年考評局評核報告（Exam Report，團隊目前收錄至 2024 年）。另 <code>ICT</code> 中文版 2026 資料夾為空，<code>Geography</code> 中文版目前僅收錄卷一。後續若有新增答案或報告，將直接補充至各科資料夾。
+    </div>
+
+    <section class="controls">
+      <div class="search-row">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜尋科目或卷別（例：Bio、Paper 1B、中文、M2、ICT、地理、CSD）… 快捷鍵 /" autocomplete="off" />
+        <button class="pill-btn" id="clearBtn" type="button" style="display:none">清除</button>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-btn active" data-filter="all" type="button">全部科目 (14)</button>
+        <button class="filter-btn" data-filter="core" type="button">核心科目 (4)</button>
+        <button class="filter-btn" data-filter="stem" type="button">理科與延伸 (6)</button>
+        <button class="filter-btn" data-filter="humanities" type="button">人文與商科 (4)</button>
+        <button class="filter-btn" data-filter="starred" type="button">★ 已收藏</button>
+        <button class="filter-btn" data-filter="todo" type="button">⏳ 尚未完成</button>
+      </div>
+    </section>
+
+    <section class="grid" id="subjectsGrid"></section>
+  </main>
+
+  <footer>
+    2026 HKDSE Past Papers Vault · 檔案存放於 <code>2026_HKDSE_PastPaper/</code> · 祝 2027 屆文憑試考生馬到功成！
+  </footer>
+
+  <script>
+    (function () {
+      var BASE_LOCAL = "../2026_HKDSE_PastPaper/";
+      var BASE_GH = "https://github.com/mulv888/hkdse-2027/tree/main/2026_HKDSE_PastPaper/";
+      var DONE_KEY = "dse2027_pp_done_v1";
+      var STAR_KEY = "dse2027_pp_star_v1";
+
+      var SUBJECTS = [
+        {
+          id: "chinese",
+          folder: "Chinese Language",
+          zh: "中國語文",
+          en: "Chinese Language",
+          icon: "📜",
+          cat: "core",
+          color: "var(--chi)",
+          keywords: "中文 chi chinese 語文 卷一 卷二 考材",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE 中國語文 卷一.pdf", path: "Chinese Language/2026-DSE 中國語文 卷一.pdf", size: "2.17 MB" },
+                { name: "2026-DSE 中國語文 卷一 考材.pdf", path: "Chinese Language/2026-DSE 中國語文 卷一 考材.pdf", size: "1.58 MB" },
+                { name: "2026-DSE 中國語文 卷二.pdf", path: "Chinese Language/2026-DSE 中國語文 卷二.pdf", size: "3.10 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "english",
+          folder: "English Language",
+          zh: "英國語文",
+          en: "English Language",
+          icon: "🖋️",
+          cat: "core",
+          color: "var(--eng)",
+          keywords: "英文 eng english listening reading writing part a b1 b2",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE ENG LANG PAPER 1 PART A.pdf", path: "English Language/2026-DSE ENG LANG PAPER 1 PART A.pdf", size: "1.30 MB" },
+                { name: "2026-DSE ENG LANG PAPER 1 PART B1.pdf", path: "English Language/2026-DSE ENG LANG PAPER 1 PART B1.pdf", size: "1.15 MB" },
+                { name: "2026-DSE ENG LANG PAPER 1 PART B2.pdf", path: "English Language/2026-DSE ENG LANG PAPER 1 PART B2.pdf", size: "1.13 MB" },
+                { name: "2026-DSE ENG LANG PAPER 2.pdf", path: "English Language/2026-DSE ENG LANG PAPER 2.pdf", size: "2.55 MB" },
+                { name: "2026-DSE ENG LANG PAPER 3 PART A.pdf", path: "English Language/2026-DSE ENG LANG PAPER 3 PART A.pdf", size: "2.64 MB" },
+                { name: "2026-DSE ENG LANG PAPER 3 PART B1.pdf", path: "English Language/2026-DSE ENG LANG PAPER 3 PART B1.pdf", size: "3.98 MB" },
+                { name: "2026-DSE ENG LANG PAPER 3 PART B2.pdf", path: "English Language/2026-DSE ENG LANG PAPER 3 PART B2.pdf", size: "6.64 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "math",
+          folder: "Math",
+          zh: "數學（必修部分）",
+          en: "Mathematics (Compulsory Part)",
+          icon: "📐",
+          cat: "core",
+          color: "var(--math)",
+          keywords: "數學 math maths cp compulsory mc",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE MATH CP PAPER 1.pdf", path: "Math/2026-DSE MATH CP PAPER 1.pdf", size: "4.58 MB" },
+                { name: "2026-DSE MATH CP PAPER 2.pdf", path: "Math/2026-DSE MATH CP PAPER 2.pdf", size: "1.95 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "csd",
+          folder: "CSD",
+          zh: "公民與社會發展",
+          en: "Citizenship and Social Development (CSD)",
+          icon: "🏛️",
+          cat: "core",
+          color: "var(--csd)",
+          keywords: "公民 csd 社會發展 data booklet 資料冊",
+          groups: [
+            {
+              label: "中文版 · Chinese Version",
+              files: [
+                { name: "2026-DSE 公民與社會發展.pdf", path: "CSD/Chinese Version/2026-DSE 公民與社會發展.pdf", size: "2.52 MB" },
+                { name: "2026-DSE 公民與社會發展 (資料冊).pdf", path: "CSD/Chinese Version/2026-DSE 公民與社會發展 (資料冊).pdf", size: "1.36 MB" }
+              ]
+            },
+            {
+              label: "英文版 · English Version",
+              files: [
+                { name: "2026-DSE CSD.pdf", path: "CSD/English Version/2026-DSE CSD.pdf", size: "2.60 MB" },
+                { name: "2026-DSE CSD (DATA BOOKLET).pdf", path: "CSD/English Version/2026-DSE CSD (DATA BOOKLET).pdf", size: "1.67 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "physics",
+          folder: "Physics",
+          zh: "物理",
+          en: "Physics",
+          icon: "⚛️",
+          cat: "stem",
+          color: "var(--phy)",
+          keywords: "物理 phy physics",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE PHY PAPER 1A.pdf", path: "Physics/2026-DSE PHY PAPER 1A.pdf", size: "3.37 MB" },
+                { name: "2026-DSE PHY PAPER 1B.pdf", path: "Physics/2026-DSE PHY PAPER 1B.pdf", size: "4.47 MB" },
+                { name: "2026-DSE PHY PAPER 2.pdf", path: "Physics/2026-DSE PHY PAPER 2.pdf", size: "3.88 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "chemistry",
+          folder: "Chemistry",
+          zh: "化學",
+          en: "Chemistry",
+          icon: "🧪",
+          cat: "stem",
+          color: "var(--chem)",
+          keywords: "化學 chem chemistry",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026 Chemistry Paper 1A.pdf", path: "Chemistry/2026 Chemistry Paper 1A.pdf", size: "3.53 MB" },
+                { name: "2026 Chemistry Paper 1B.pdf", path: "Chemistry/2026 Chemistry Paper 1B.pdf", size: "4.20 MB" },
+                { name: "2026 Chemistry Paper 2.pdf", path: "Chemistry/2026 Chemistry Paper 2.pdf", size: "2.82 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "biology",
+          folder: "Biology",
+          zh: "生物",
+          en: "Biology",
+          icon: "🧬",
+          cat: "stem",
+          color: "var(--bio)",
+          keywords: "生物 bio biology",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE BIO PAPER 1A.pdf", path: "Biology/2026-DSE BIO PAPER 1A.pdf", size: "3.46 MB" },
+                { name: "2026-DSE BIO PAPER 1B.pdf", path: "Biology/2026-DSE BIO PAPER 1B.pdf", size: "4.42 MB" },
+                { name: "2026-DSE BIO PAPER 2.pdf", path: "Biology/2026-DSE BIO PAPER 2.pdf", size: "3.41 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "ict",
+          folder: "Information and Communication Technology (ICT)",
+          zh: "資訊及通訊科技",
+          en: "Information and Communication Technology (ICT)",
+          icon: "💻",
+          cat: "stem",
+          color: "var(--ict)",
+          keywords: "資訊科技 ict computer 電腦",
+          note: "註：團隊內 ICT 中文版 2026 資料夾目前為空，暫僅收錄英文版。",
+          groups: [
+            {
+              label: "英文版 · English Version",
+              files: [
+                { name: "2026-DSE ICT PAPER 1 (SECT A).pdf", path: "Information and Communication Technology (ICT)/English Version/2026-DSE ICT PAPER 1 (SECT A).pdf", size: "2.35 MB" },
+                { name: "2026-DSE ICT PAPER 1 (SECT B).pdf", path: "Information and Communication Technology (ICT)/English Version/2026-DSE ICT PAPER 1 (SECT B).pdf", size: "3.16 MB" },
+                { name: "2026-DSE ICT PAPER 2.pdf", path: "Information and Communication Technology (ICT)/English Version/2026-DSE ICT PAPER 2.pdf", size: "3.51 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "m1",
+          folder: "Extended Math M1",
+          zh: "數學延伸部分（單元一 M1）",
+          en: "Extended Math M1",
+          icon: "📈",
+          cat: "stem",
+          color: "var(--m1)",
+          keywords: "m1 微積分與統計 extended math",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE MATH EP M1.pdf", path: "Extended Math M1/2026-DSE MATH EP M1.pdf", size: "5.33 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "m2",
+          folder: "Extended Math M2",
+          zh: "數學延伸部分（單元二 M2）",
+          en: "Extended Math M2",
+          icon: "∫",
+          cat: "stem",
+          color: "var(--m2)",
+          keywords: "m2 代數與微積分 extended math",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE MATH EP M2.pdf", path: "Extended Math M2/2026-DSE MATH EP M2.pdf", size: "6.31 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "economics",
+          folder: "Economics",
+          zh: "經濟",
+          en: "Economics",
+          icon: "📊",
+          cat: "humanities",
+          color: "var(--econ)",
+          keywords: "經濟 econ economics",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE ECON PAPER 1.pdf", path: "Economics/2026-DSE ECON PAPER 1.pdf", size: "3.39 MB" },
+                { name: "2026-DSE ECON PAPER 2.pdf", path: "Economics/2026-DSE ECON PAPER 2.pdf", size: "6.37 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "geography",
+          folder: "Geography",
+          zh: "地理",
+          en: "Geography",
+          icon: "🌍",
+          cat: "humanities",
+          color: "var(--geo)",
+          keywords: "地理 geo geography",
+          groups: [
+            {
+              label: "中文版 · Chinese Version（團隊暫僅有卷一）",
+              files: [
+                { name: "2026-DSE 地理 卷一.pdf", path: "Geography/Chinese Version/2026-DSE 地理 卷一.pdf", size: "4.30 MB" }
+              ]
+            },
+            {
+              label: "英文版 · English Version",
+              files: [
+                { name: "2026-DSE GEO PAPER 1.pdf", path: "Geography/English Version/2026-DSE GEO PAPER 1.pdf", size: "4.83 MB" },
+                { name: "2026-DSE GEO PAPER 2.pdf", path: "Geography/English Version/2026-DSE GEO PAPER 2.pdf", size: "2.48 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "chinese-history",
+          folder: "Chinese History",
+          zh: "中國歷史",
+          en: "Chinese History",
+          icon: "🏯",
+          cat: "humanities",
+          color: "var(--chist)",
+          keywords: "中史 中國歷史 chinese history",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE 中國歷史 卷一.pdf", path: "Chinese History/2026-DSE 中國歷史 卷一.pdf", size: "3.02 MB" },
+                { name: "2026-DSE 中國歷史 卷二.pdf", path: "Chinese History/2026-DSE 中國歷史 卷二.pdf", size: "2.70 MB" }
+              ]
+            }
+          ]
+        },
+        {
+          id: "history",
+          folder: "History",
+          zh: "歷史",
+          en: "History",
+          icon: "🕰️",
+          cat: "humanities",
+          color: "var(--hist)",
+          keywords: "世史 歷史 hist history",
+          groups: [
+            {
+              label: null,
+              files: [
+                { name: "2026-DSE HIST PAPER 1.pdf", path: "History/2026-DSE HIST PAPER 1.pdf", size: "2.02 MB" },
+                { name: "2026-DSE HIST PAPER 2.pdf", path: "History/2026-DSE HIST PAPER 2.pdf", size: "0.49 MB" }
+              ]
+            }
+          ]
+        }
+      ];
+
+      function loadMap(key) {
+        try {
+          var v = JSON.parse(localStorage.getItem(key) || "{}");
+          return v && typeof v === "object" ? v : {};
+        } catch (e) { return {}; }
+      }
+      function saveMap(key, map) {
+        try { localStorage.setItem(key, JSON.stringify(map)); } catch (e) {}
+      }
+      function encodePath(relPath) {
+        return relPath.split("/").map(encodeURIComponent).join("/");
+      }
+
+      var doneMap = loadMap(DONE_KEY);
+      var starMap = loadMap(STAR_KEY);
+      var currentFilter = "all";
+      var searchQuery = "";
+
+      /* Hash anchor shortcut (e.g. #core) */
+      if (window.location.hash === "#core") {
+        currentFilter = "core";
+      }
+
+      /* Theme */
+      var savedTheme = localStorage.getItem("dse2027_hub_theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+      document.getElementById("themeBtn").addEventListener("click", function () {
+        var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try { localStorage.setItem("dse2027_hub_theme", next); } catch (e) {}
+      });
+
+      var gridEl = document.getElementById("subjectsGrid");
+      var searchInput = document.getElementById("searchInput");
+      var clearBtn = document.getElementById("clearBtn");
+      var filterRow = document.getElementById("filterRow");
+
+      function updateStats() {
+        var doneCount = Object.keys(doneMap).length;
+        var starCount = Object.keys(starMap).length;
+        document.getElementById("statDone").textContent = doneCount + " / 39";
+        document.getElementById("statStar").textContent = String(starCount);
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+        });
+      }
+
+      function render() {
+        updateStats();
+        var q = searchQuery.trim().toLowerCase();
+        var cardsHtml = [];
+
+        SUBJECTS.forEach(function (sub) {
+          if (currentFilter === "core" || currentFilter === "stem" || currentFilter === "humanities") {
+            if (sub.cat !== currentFilter) return;
+          }
+
+          var allSubFiles = [];
+          sub.groups.forEach(function (g) { allSubFiles = allSubFiles.concat(g.files); });
+          var subDone = allSubFiles.filter(function (f) { return !!doneMap[f.path]; }).length;
+
+          var subMatches = !q ||
+            sub.zh.toLowerCase().indexOf(q) !== -1 ||
+            sub.en.toLowerCase().indexOf(q) !== -1 ||
+            sub.folder.toLowerCase().indexOf(q) !== -1 ||
+            sub.keywords.toLowerCase().indexOf(q) !== -1;
+
+          var filteredGroups = [];
+          sub.groups.forEach(function (g) {
+            var matched = g.files.filter(function (f) {
+              if (currentFilter === "starred" && !starMap[f.path]) return false;
+              if (currentFilter === "todo" && doneMap[f.path]) return false;
+              if (q && !subMatches && f.name.toLowerCase().indexOf(q) === -1) return false;
+              return true;
+            });
+            if (matched.length > 0) {
+              filteredGroups.push({ label: g.label, files: matched });
+            }
+          });
+
+          if (filteredGroups.length === 0) return;
+
+          var ghFolderUrl = BASE_GH + encodePath(sub.folder);
+          var html = '<article class="subject-card" style="--accent:' + sub.color + '">';
+          html += '<div class="card-head">';
+          html += '<div class="card-title-wrap"><span class="card-icon">' + sub.icon + '</span><div>';
+          html += '<h2 class="card-title">' + escapeHtml(sub.zh) + '</h2>';
+          html += '<div class="card-en">' + escapeHtml(sub.en) + '</div>';
+          html += '</div></div>';
+          html += '<div class="card-badges">';
+          html += '<span class="badge badge-done">' + subDone + ' / ' + allSubFiles.length + ' 已刷</span>';
+          html += '</div></div>';
+          html += '<a class="folder-link" href="' + ghFolderUrl + '" target="_blank" rel="noopener">📁 2026_HKDSE_PastPaper/' + escapeHtml(sub.folder) + '/</a>';
+
+          filteredGroups.forEach(function (g) {
+            if (g.label) {
+              html += '<div class="version-label">' + escapeHtml(g.label) + '</div>';
+            }
+            html += '<div class="paper-list">';
+            g.files.forEach(function (f) {
+              var isDone = !!doneMap[f.path];
+              var isStar = !!starMap[f.path];
+              var href = BASE_LOCAL + encodePath(f.path);
+              html += '<div class="paper-item' + (isDone ? ' is-done' : '') + '">';
+              html += '<div class="paper-left">';
+              html += '<button class="icon-toggle' + (isDone ? ' active-done' : '') + '" data-action="done" data-path="' + escapeHtml(f.path) + '" title="標記已刷完" type="button">✓</button>';
+              html += '<button class="icon-toggle' + (isStar ? ' active-star' : '') + '" data-action="star" data-path="' + escapeHtml(f.path) + '" title="收藏試卷" type="button">★</button>';
+              html += '<div class="paper-meta"><div class="paper-name">' + escapeHtml(f.name) + '</div><div class="paper-size">' + f.size + ' · PDF</div></div>';
+              html += '</div>';
+              html += '<div class="paper-actions">';
+              html += '<a class="act-btn act-btn-primary" href="' + href + '" target="_blank" rel="noopener">線上預覽</a>';
+              html += '<a class="act-btn" href="' + href + '" download="' + escapeHtml(f.name) + '">下載</a>';
+              html += '</div></div>';
+            });
+            html += '</div>';
+          });
+
+          if (sub.note) {
+            html += '<div class="version-note">' + escapeHtml(sub.note) + '</div>';
+          }
+          html += '</article>';
+          cardsHtml.push(html);
+        });
+
+        if (cardsHtml.length === 0) {
+          gridEl.innerHTML = '<div class="empty-state">找不到符合條件的 2026 真題試卷，請嘗試其他關鍵字或切換篩選分類。</div>';
+        } else {
+          gridEl.innerHTML = cardsHtml.join("");
+        }
+
+        /* Sync active filter button */
+        var btns = filterRow.querySelectorAll(".filter-btn");
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].classList.toggle("active", btns[i].getAttribute("data-filter") === currentFilter);
+        }
+      }
+
+      gridEl.addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-action]");
+        if (!btn) return;
+        var action = btn.getAttribute("data-action");
+        var path = btn.getAttribute("data-path");
+        if (action === "done") {
+          if (doneMap[path]) delete doneMap[path]; else doneMap[path] = 1;
+          saveMap(DONE_KEY, doneMap);
+          render();
+        } else if (action === "star") {
+          if (starMap[path]) delete starMap[path]; else starMap[path] = 1;
+          saveMap(STAR_KEY, starMap);
+          render();
+        }
+      });
+
+      filterRow.addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        currentFilter = btn.getAttribute("data-filter");
+        render();
+      });
+
+      searchInput.addEventListener("input", function () {
+        searchQuery = searchInput.value;
+        clearBtn.style.display = searchQuery ? "inline-flex" : "none";
+        render();
+      });
+
+      clearBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        searchQuery = "";
+        clearBtn.style.display = "none";
+        searchInput.focus();
+        render();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "/" && document.activeElement !== searchInput) {
+          e.preventDefault();
+          searchInput.focus();
+        } else if (e.key === "Escape" && document.activeElement === searchInput) {
+          searchInput.value = "";
+          searchQuery = "";
+          clearBtn.style.display = "none";
+          searchInput.blur();
+          render();
+        }
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

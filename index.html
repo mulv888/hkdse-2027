@@ -43,6 +43,10 @@
       --calc-soft: #f0f9ff;
       --calc-border: #bae6fd;
 
+      --pp: #e11d48;
+      --pp-soft: #fff1f2;
+      --pp-border: #fecdd3;
+
       --emerald: #059669;
       --emerald-soft: #ecfdf5;
 
@@ -92,6 +96,10 @@
       --calc: #38bdf8;
       --calc-soft: rgba(2, 132, 199, 0.2);
       --calc-border: rgba(56, 189, 248, 0.38);
+
+      --pp: #fb7185;
+      --pp-soft: rgba(225, 29, 72, 0.2);
+      --pp-border: rgba(251, 113, 133, 0.38);
 
       --emerald: #34d399;
       --emerald-soft: rgba(5, 150, 105, 0.18);
@@ -319,11 +327,12 @@
     .card-phy { --accent: var(--phy); --accent-soft: var(--phy-soft); --accent-border: var(--phy-border); }
     .card-bio { --accent: var(--bio); --accent-soft: var(--bio-soft); --accent-border: var(--bio-border); }
     .card-calc { --accent: var(--calc); --accent-soft: var(--calc-soft); --accent-border: var(--calc-border); }
+    .card-pp { --accent: var(--pp); --accent-soft: var(--pp-soft); --accent-border: var(--pp-border); }
 
     .featured-tool-banner {
       background: var(--surface);
-      border: 1px solid var(--calc-border);
-      border-left: 6px solid var(--calc);
+      border: 1px solid var(--accent-border, var(--calc-border));
+      border-left: 6px solid var(--accent, var(--calc));
       border-radius: 16px;
       padding: 24px 26px;
       margin-bottom: 30px;
@@ -483,6 +492,7 @@
         <span class="brand-title">2027 文憑試全科複習總控台</span>
       </div>
       <div class="topbar-actions">
+        <a class="pill-btn" href="./past-papers/index.html">📂 真題專區</a>
         <a class="pill-btn" href="https://github.com/mulv888/hkdse-2027" target="_blank" rel="noopener">GitHub 倉庫</a>
         <button class="pill-btn" id="themeBtn" type="button">切換深淺色</button>
       </div>
@@ -705,6 +715,34 @@
       </div>
     </section>
 
+    <div class="section-head">
+      <h2>歷屆真題專區（Past Papers Vault）</h2>
+      <span>獨立歸檔 2026 HKDSE 全 14 科試卷，支援按科目篩選、線上預覽、下載與刷題進度追蹤</span>
+    </div>
+
+    <section class="featured-tool-banner card-pp">
+      <div>
+        <div class="card-top" style="margin-bottom:8px">
+          <span class="subject-tag">2026 HKDSE · 14 科目 · 39 份試卷 PDF</span>
+          <span class="subject-icon">📂</span>
+        </div>
+        <h3 style="margin:0 0 6px;font-size:1.35rem;font-weight:900">2026 HKDSE 真題檔案庫（按科目分類・獨立存放分區）</h3>
+        <div class="subject-sub" style="margin-bottom:10px">中／英／數／公民 · 物理／化學／生物／ICT／M1／M2 · 經濟／地理／歷史／中史</div>
+        <p class="subject-desc" style="margin-bottom:12px">完整收錄 <strong>2026 年香港中學文憑考試（HKDSE）14 個科目共 39 份原版試卷 PDF</strong>（含公民與社會發展、地理中英文版本及 ICT 英文版），嚴格比照團隊目錄按科目整理至獨立分區 <code>2026_HKDSE_PastPaper/</code>。內建即時搜尋（按 <code>/</code>）、學科分類篩選、一鍵線上開啟 PDF 及個人刷題打卡功能。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="progress-mini" style="margin-bottom:0">
+          <span>2026 真題刷題進度</span>
+          <strong id="progPp">已刷完 0 / 39 份 · ★ 0</strong>
+        </div>
+        <a class="enter-btn" href="./past-papers/index.html">進入 2026 真題專區 →</a>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <a class="pill-btn" style="justify-content:center" href="https://github.com/mulv888/hkdse-2027/tree/main/2026_HKDSE_PastPaper" target="_blank" rel="noopener">📁 GitHub 檔案夾</a>
+          <a class="pill-btn" style="justify-content:center" href="./past-papers/index.html#core">🎯 核心四科直達</a>
+        </div>
+      </div>
+    </section>
+
     <section class="tips-grid">
       <div class="tip-card">
         <h4>📱 支援加入手機／iPad 主畫面</h4>
@@ -774,6 +812,8 @@
       var calcSlotCount = countObj("dse2027_calc_slots");
       document.getElementById("progCalc").textContent =
         "已排程 " + calcSlotCount + " / 4 槽 · ★ " + countObj("dse2027_calc_bookmarks");
+      document.getElementById("progPp").textContent =
+        "已刷完 " + countObj("dse2027_pp_done_v1") + " / 39 份 · ★ " + countObj("dse2027_pp_star_v1");
     })();
   </script>
 </body>
