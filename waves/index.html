@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light" data-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 HKDSE 波動物理模擬實驗室 | 橫波 · 縱波 · 駐波 互動教學</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="../index.html" class="nav-back-btn" data-i18n="backHub">← 總覽</a>
+        <a href="../physics/index.html" class="nav-back-btn" data-i18n="backPhy">← 物理科</a>
+        <div class="brand">
+          <span class="brand-badge">DSE 2027</span>
+          <div class="brand-text">
+            <span class="brand-title" data-i18n="siteTitle">波動物理模擬實驗室</span>
+            <span class="brand-sub" data-i18n="siteSub">HKDSE Book 3A &amp; 3B · 橫波 · 縱波 · 駐波 互動可視化教學</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button class="icon-btn" id="audioBtn" type="button" title="可選純音頻率示範 / Optional pitch demo">🔇 音調示範</button>
+        <div class="lang-switch" role="group" aria-label="Language mode">
+          <button class="lang-btn active" data-set-lang="zh" type="button">繁中</button>
+          <button class="lang-btn" data-set-lang="both" type="button">中英對照</button>
+          <button class="lang-btn" data-set-lang="en" type="button">ENG</button>
+        </div>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="切換深色／淺色模式">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Wave Mode Navigation Tabs -->
+    <nav class="mode-tabs-bar" aria-label="Wave simulation modes">
+      <div class="mode-tabs-inner">
+        <button class="mode-tab active" data-mode="transverse" type="button">
+          <span class="tab-dot dot-transverse"></span>
+          <span data-i18n="tabTransverse">橫波 Transverse</span>
+          <kbd>1</kbd>
+        </button>
+        <button class="mode-tab" data-mode="longitudinal" type="button">
+          <span class="tab-dot dot-longitudinal"></span>
+          <span data-i18n="tabLongitudinal">縱波 Longitudinal</span>
+          <kbd>2</kbd>
+        </button>
+        <button class="mode-tab" data-mode="standing" type="button">
+          <span class="tab-dot dot-standing"></span>
+          <span data-i18n="tabStanding">駐波 Standing</span>
+          <kbd>3</kbd>
+        </button>
+        <button class="mode-tab" data-mode="compare" type="button">
+          <span class="tab-dot dot-compare"></span>
+          <span data-i18n="tabCompare">三波對比 Compare</span>
+          <kbd>4</kbd>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="workspace">
+    <section class="sim-grid">
+      <!-- Left: Visualization Stage + Oscilloscope -->
+      <div class="stage-col">
+        <div class="stage-card" id="stageCard">
+          <div class="stage-header">
+            <div class="stage-title-group">
+              <span class="stage-badge" id="stageBadge">Book 3A · 橫波行波</span>
+              <h1 class="stage-title" id="stageTitle">橫波波形圖 (y–x) 與質點簡諧振動模擬</h1>
+            </div>
+            <span class="stage-hint" id="stageHint">💡 可在畫布上直接拖動金色質點 P₁（或粉紅 P₂）觀察振動與相位</span>
+          </div>
+
+          <!-- Playback & Time-Step Toolbar -->
+          <div class="playback-bar">
+            <div class="btn-group">
+              <button class="ctrl-btn" id="playPauseBtn" type="button">⏸ 暫停</button>
+              <button class="ctrl-btn mini" id="stepBackBtn" type="button" title="倒退 T/16 (←)">−T/16</button>
+              <button class="ctrl-btn mini" id="stepFwdBtn" type="button" title="前進 T/16 (→)">+T/16</button>
+              <button class="ctrl-btn mini" id="resetBtn" type="button" title="重置時間 t=0 (R)">↺ 0</button>
+            </div>
+
+            <div class="btn-group" aria-label="Jump to phase">
+              <button class="ctrl-btn mini" data-tfrac="0" type="button">t=0</button>
+              <button class="ctrl-btn mini" data-tfrac="0.25" type="button">T/4</button>
+              <button class="ctrl-btn mini" data-tfrac="0.5" type="button">T/2</button>
+              <button class="ctrl-btn mini" data-tfrac="0.75" type="button">3T/4</button>
+            </div>
+
+            <div class="speed-pills" role="group" aria-label="Simulation speed">
+              <button class="speed-pill" data-speed="0.1" type="button">0.1×</button>
+              <button class="speed-pill" data-speed="0.25" type="button">0.25×</button>
+              <button class="speed-pill" data-speed="0.5" type="button">0.5×</button>
+              <button class="speed-pill active" data-speed="1" type="button">1×</button>
+              <button class="speed-pill" data-speed="2" type="button">2×</button>
+            </div>
+          </div>
+
+          <!-- Main High-DPI Canvas -->
+          <div class="canvas-wrap">
+            <canvas id="mainCanvas" class="sim-canvas" aria-label="Wave physics simulation canvas"></canvas>
+          </div>
+
+          <!-- Live Physics Telemetry Strip -->
+          <div class="telemetry-strip" id="telemetryStrip"></div>
+
+          <!-- Live Particle Motion & Phase Inspector -->
+          <div class="inspector-strip" id="inspectorStrip">
+            <div class="particle-badges">
+              <span class="p-chip" id="chipP1"></span>
+              <span class="p-chip" id="chipP2" hidden></span>
+            </div>
+            <span class="phase-badge" id="phaseBadge" hidden></span>
+          </div>
+        </div>
+
+        <!-- Synchronized Oscilloscope (y-t / s-t) -->
+        <div class="scope-card" id="scopeCard">
+          <div class="scope-header">
+            <div class="scope-title" id="scopeTitle">📈 同步位移-時間圖 (y–t 示波器)</div>
+            <div class="scope-legend">
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--p1-color)"></span>P₁</span>
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--p2-color)"></span>P₂</span>
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--accent)"></span><span class="bi-inline"><span class="bi-zh">週期 T</span><span class="bi-en">Period T</span></span></span>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="scopeCanvas" class="sim-canvas" style="cursor: default" aria-label="Displacement-time oscilloscope"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Parameter & Pedagogical Controls Sidebar -->
+      <aside class="controls-col">
+        <!-- Travelling Wave Parameters (Transverse, Longitudinal, Compare) -->
+        <section class="panel-card" id="ctrlTravelling">
+          <div class="panel-head">
+            <h2 class="panel-title">🎛️ <span class="bi-inline"><span class="bi-zh">波動參數控制</span><span class="bi-en">Wave Parameters</span></span></h2>
+          </div>
+
+          <div class="control-group" id="ctrlTravDirection">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">波傳播方向</span><span class="bi-en">Travel Direction</span></span></span>
+            </div>
+            <div class="seg-group">
+              <button class="seg-btn active" data-dir="1" type="button"><span class="bi-inline"><span class="bi-zh">向右傳播 (+x) →</span><span class="bi-en">Right (+x) →</span></span></button>
+              <button class="seg-btn" data-dir="-1" type="button"><span class="bi-inline"><span class="bi-zh">← 向左傳播 (−x)</span><span class="bi-en">← Left (−x)</span></span></button>
+            </div>
+          </div>
+
+          <div class="control-group" id="ctrlLongStyleWrap" hidden>
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">縱波介質顯示模式</span><span class="bi-en">Medium Style</span></span></span>
+            </div>
+            <div class="seg-group">
+              <button class="seg-btn active" data-long-style="particles" type="button"><span class="bi-inline"><span class="bi-zh">🔵 空氣分子點陣</span><span class="bi-en">🔵 Air Particles</span></span></button>
+              <button class="seg-btn" data-long-style="slinky" type="button"><span class="bi-inline"><span class="bi-zh">🌀 彈簧疏密波</span><span class="bi-en">🌀 Slinky Coils</span></span></button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">振幅 (A)</span><span class="bi-en">Amplitude (A)</span></span></span>
+              <span class="slider-val" id="valAmp">3.2 cm</span>
+            </div>
+            <input type="range" id="slAmp" min="1.0" max="5.0" step="0.1" value="3.2" />
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">頻率 (f)</span><span class="bi-en">Frequency (f)</span></span></span>
+              <span class="slider-val" id="valFreq">0.60 Hz</span>
+            </div>
+            <input type="range" id="slFreq" min="0.20" max="2.00" step="0.05" value="0.60" />
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">波長 (λ)</span><span class="bi-en">Wavelength (λ)</span></span></span>
+              <span class="slider-val" id="valLambda">3.20 m</span>
+            </div>
+            <input type="range" id="slLambda" min="1.00" max="5.00" step="0.10" value="3.20" />
+          </div>
+
+          <div class="control-group" id="ctrlLockSpeedWrap">
+            <label class="toggle-item">
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">🔒 鎖定波速 v（固定介質）</span><span class="bi-en">🔒 Lock Wave Speed v</span></span>
+                <span class="toggle-sub"><span class="bi-inline"><span class="bi-zh">改變 f 時自動更新 λ = v/f</span><span class="bi-en">Changing f auto-scales λ = v/f</span></span></span>
+              </span>
+              <span class="switch">
+                <input type="checkbox" id="chkLockSpeed" />
+                <span class="switch-track"></span>
+              </span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Standing Wave Parameters -->
+        <section class="panel-card" id="ctrlStanding" hidden>
+          <div class="panel-head">
+            <h2 class="panel-title">🎸 <span class="bi-inline"><span class="bi-zh">駐波與諧波設定</span><span class="bi-en">Standing Wave &amp; Harmonics</span></span></h2>
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">邊界系統（弦線／空氣柱）</span><span class="bi-en">Boundary System</span></span></span>
+            </div>
+            <div class="seg-group cols-3">
+              <button class="seg-btn active" data-boundary="fixed-fixed" type="button"><span class="bi-inline"><span class="bi-zh">固定弦線<br/>N–N</span><span class="bi-en">String<br/>N–N</span></span></button>
+              <button class="seg-btn" data-boundary="open-open" type="button"><span class="bi-inline"><span class="bi-zh">雙開管<br/>A–A</span><span class="bi-en">Open Pipe<br/>A–A</span></span></button>
+              <button class="seg-btn" data-boundary="closed-open" type="button"><span class="bi-inline"><span class="bi-zh">一端閉管<br/>N–A</span><span class="bi-en">Closed<br/>N–A</span></span></button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">諧波階數</span><span class="bi-en">Harmonic Mode</span></span></span>
+            </div>
+            <div class="harmonic-grid" id="harmonicGrid"></div>
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">弦長／管長 (L)</span><span class="bi-en">Length (L)</span></span></span>
+              <span class="slider-val" id="valLength">6.0 m</span>
+            </div>
+            <input type="range" id="slLength" min="2.0" max="8.0" step="0.5" value="6.0" />
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">介質波速 (v)</span><span class="bi-en">Wave Speed (v)</span></span></span>
+              <span class="slider-val" id="valWaveSpeed">2.4 m/s</span>
+            </div>
+            <input type="range" id="slWaveSpeed" min="1.0" max="6.0" step="0.2" value="2.4" />
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label"><span class="bi-inline"><span class="bi-zh">單列行波振幅 (A₀)</span><span class="bi-en">Component Amp (A₀)</span></span></span>
+              <span class="slider-val" id="valCompAmp">1.8 cm (2A₀=3.6)</span>
+            </div>
+            <input type="range" id="slCompAmp" min="0.8" max="2.5" step="0.1" value="1.8" />
+          </div>
+        </section>
+
+        <!-- Tracked Particles & Phase Comparison -->
+        <section class="panel-card" id="ctrlParticlesPanel">
+          <div class="panel-head">
+            <h2 class="panel-title">📍 <span class="bi-inline"><span class="bi-zh">質點追蹤與相位對比</span><span class="bi-en">Particle &amp; Phase Probe</span></span></h2>
+          </div>
+
+          <div class="control-group">
+            <div class="slider-row">
+              <span class="slider-label" style="color: var(--p1-color)">● <span class="bi-inline"><span class="bi-zh">追蹤質點 P₁ 位置</span><span class="bi-en">Particle P₁ Pos</span></span></span>
+              <span class="slider-val" id="valP1">2.00 m</span>
+            </div>
+            <input type="range" id="slP1" min="0" max="8" step="0.05" value="2.00" />
+          </div>
+
+          <div class="control-group">
+            <label class="toggle-item">
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">顯示對比質點 P₂（比較同相／反相）</span><span class="bi-en">Compare Particle P₂ (Phase)</span></span>
+              </span>
+              <span class="switch">
+                <input type="checkbox" id="chkShowP2" />
+                <span class="switch-track"></span>
+              </span>
+            </label>
+          </div>
+
+          <div class="control-group" id="p2SliderWrap" hidden>
+            <div class="slider-row">
+              <span class="slider-label" style="color: var(--p2-color)">● <span class="bi-inline"><span class="bi-zh">對比質點 P₂ 位置</span><span class="bi-en">Particle P₂ Pos</span></span></span>
+              <span class="slider-val" id="valP2">3.60 m</span>
+            </div>
+            <input type="range" id="slP2" min="0" max="8" step="0.05" value="3.60" />
+          </div>
+
+          <div class="preset-row" id="phasePresetsRow" hidden>
+            <button class="preset-chip" id="btnPresetInPhase" type="button"><span class="bi-inline"><span class="bi-zh">⚡ 一鍵設為同相</span><span class="bi-en">⚡ Set In Phase</span></span></button>
+            <button class="preset-chip" id="btnPresetAntiPhase" type="button"><span class="bi-inline"><span class="bi-zh">⚡ 一鍵設為反相</span><span class="bi-en">⚡ Set Antiphase</span></span></button>
+          </div>
+        </section>
+
+        <!-- Teaching Overlay Toggles -->
+        <section class="panel-card" id="ctrlVisualPanel">
+          <div class="panel-head">
+            <h2 class="panel-title">👁️ <span class="bi-inline"><span class="bi-zh">教學圖層與輔助標註</span><span class="bi-en">Teaching Overlays</span></span></h2>
+          </div>
+
+          <div class="toggle-list">
+            <label class="toggle-item" id="rowShift">
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">平移法（下一瞬間虛線波形）</span><span class="bi-en">Shift Method (Next Instant)</span></span>
+                <span class="toggle-sub"><span class="bi-inline"><span class="bi-zh">秒判質點上下／左右運動方向</span><span class="bi-en">Instant particle direction trick</span></span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkShift" /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowComponents" hidden>
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">分解入射波 y₁ ＋ 反射波 y₂</span><span class="bi-en">Decompose y₁ (→) + y₂ (←)</span></span>
+                <span class="toggle-sub"><span class="bi-inline"><span class="bi-zh">觀察兩列反向行波如何疊加成駐波</span><span class="bi-en">Watch two travelling waves superpose</span></span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkComponents" /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowEnvelope" hidden>
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">駐波包絡線（最大振幅界線）</span><span class="bi-en">Amplitude Envelope</span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkEnvelope" checked /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowSnapshots" hidden>
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">多時刻波形快照（課本殘影）</span><span class="bi-en">Multi-Instant Snapshots</span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkSnapshots" /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowPressure" hidden>
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">壓強變化曲線 Δp（與 s 差 90°）</span><span class="bi-en">Pressure Curve Δp (90° shift)</span></span>
+                <span class="toggle-sub"><span class="bi-inline"><span class="bi-zh">密部 C 壓強最高、疏部 R 最低</span><span class="bi-en">Peaks at C, troughs at R</span></span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkPressure" /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowVelocity">
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">質點速度矢量 v（綠色箭頭）</span><span class="bi-en">Particle Velocity Vector v</span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkVelocity" checked /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowAccel">
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">質點加速度矢量 a（橙色箭頭）</span><span class="bi-en">Particle Acceleration a</span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkAccel" /><span class="switch-track"></span></span>
+            </label>
+
+            <label class="toggle-item" id="rowLabels">
+              <span class="toggle-text">
+                <span class="bi-inline"><span class="bi-zh">波長 λ／密疏部 C·R／節腹點 N·A 標註</span><span class="bi-en">Labels &amp; Rulers (λ, C/R, N/A)</span></span>
+              </span>
+              <span class="switch"><input type="checkbox" id="chkLabels" checked /><span class="switch-track"></span></span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Dynamic HKDSE Insight Callout -->
+        <div class="insight-box" id="insightBox"></div>
+      </aside>
+    </section>
+
+    <!-- Lower Pedagogical Learning Hub -->
+    <section class="learn-section" aria-label="HKDSE Wave Learning Resources">
+      <div class="learn-tabs" role="tablist">
+        <button class="learn-tab active" data-learn="challenges" type="button" data-i18n="learnChallenges">🎯 DSE 互動考點挑戰（一鍵載入情境）</button>
+        <button class="learn-tab" data-learn="compare-table" type="button" data-i18n="learnCompare">📊 橫波・縱波・駐波 考試對比表</button>
+        <button class="learn-tab" data-learn="formulas" type="button" data-i18n="learnFormulas">📐 核心公式與高頻陷阱速記</button>
+      </div>
+
+      <!-- Panel 1: Interactive DSE Challenges -->
+      <div class="learn-panel active" id="panel-challenges">
+        <div class="score-bar">
+          <span id="scoreSummary"></span>
+          <button class="ctrl-btn mini" id="resetQuizBtn" type="button">↺ <span class="bi-inline"><span class="bi-zh">重做挑戰</span><span class="bi-en">Reset Quiz</span></span></button>
+        </div>
+        <div class="challenge-grid" id="challengeGrid"></div>
+      </div>
+
+      <!-- Panel 2: Comparison Tables -->
+      <div class="learn-panel" id="panel-compare-table">
+        <div id="compareTablesContainer"></div>
+      </div>
+
+      <!-- Panel 3: Formula & Trap Cards -->
+      <div class="learn-panel" id="panel-formulas">
+        <div class="formula-grid" id="formulaGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    2027 HKDSE Physics Wave Simulation Lab · 快捷鍵：<kbd>Space</kbd> 播放/暫停 · <kbd>←</kbd>/<kbd>→</kbd> 單步微調 · <kbd>1</kbd>–<kbd>4</kbd> 切換波動模式 · <kbd>L</kbd> 切換中英 · 純原生離線可用
+  </footer>
+
+  <!-- Offline Zero-Dependency Scripts -->
+  <script src="js/physics-engine.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
