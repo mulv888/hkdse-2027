@@ -227,6 +227,70 @@
     }
     .notice strong { color: var(--text); }
 
+    .drive-banner {
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-soft) 100%);
+      border: 1px solid rgba(5, 150, 105, 0.35);
+      border-left: 5px solid #059669;
+      border-radius: 16px;
+      padding: 18px 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .drive-banner-body {
+      flex: 1;
+      min-width: 260px;
+    }
+    .drive-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: #059669;
+      background: rgba(5, 150, 105, 0.12);
+      border: 1px solid rgba(5, 150, 105, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+    [data-theme="dark"] .drive-tag {
+      color: #34d399;
+      background: rgba(5, 150, 105, 0.22);
+      border-color: rgba(52, 211, 153, 0.38);
+    }
+    .drive-banner h2 {
+      margin: 0 0 5px;
+      font-size: 1.12rem;
+      font-weight: 800;
+    }
+    .drive-banner p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .drive-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: #059669;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      transition: filter 0.15s ease;
+    }
+    .drive-btn:hover {
+      filter: brightness(1.08);
+    }
+
     .controls {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -519,6 +583,7 @@
         <span class="brand-title">2026 HKDSE 歷屆真題專區</span>
       </div>
       <div class="topbar-actions">
+        <a class="pill-btn" href="https://drive.google.com/drive/folders/1j-j-2gxdrFRBPz-Pnuv31FRi8n_Fx_MA" target="_blank" rel="noopener">☁️ 歷屆全科雲碟（持續更新）</a>
         <a class="pill-btn" href="https://github.com/mulv888/hkdse-2027/tree/main/2026_HKDSE_PastPaper" target="_blank" rel="noopener">📁 GitHub 檔案庫</a>
         <button class="pill-btn" id="themeBtn" type="button">切換深淺色</button>
       </div>
@@ -550,6 +615,15 @@
           <div class="stat-cap">重點收藏 Starred</div>
         </div>
       </div>
+    </section>
+
+    <section class="drive-banner">
+      <div class="drive-banner-body">
+        <div class="drive-tag">GOOGLE DRIVE · 2012–2026 全 26 科 · 持續更新中</div>
+        <h2>☁️ DSE Past Paper（持續更新中）歷屆全科雲碟總庫</h2>
+        <p>完整收錄 2012–2026 歷屆 HKDSE 各科中／英文版試卷、評分參考（Marking Scheme）、考生表現（CP）、Sample / Practice Paper 及聆聽錄音，適合查閱 2026 年以外歷屆試卷與最新補充資料。</p>
+      </div>
+      <a class="drive-btn" href="https://drive.google.com/drive/folders/1j-j-2gxdrFRBPz-Pnuv31FRi8n_Fx_MA" target="_blank" rel="noopener">開啟 Google Drive 總庫 ↗</a>
     </section>
 
     <div class="notice">
