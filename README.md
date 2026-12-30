@@ -34,7 +34,6 @@
 | 🌊 **波動物理模擬實驗室 (Wave Lab)** | [mulv888.github.io/hkdse-2027/waves/](https://mulv888.github.io/hkdse-2027/waves/) | 繁中 / 中英對照 / ENG | **橫波、縱波（空氣分子／彈簧＋對齊 s-x 圖）、駐波（弦線／開管／閉管＋入射反射波疊加）**、同步 y-t/s-t 示波器、平移法、同相／反相拖曳探測與 8 題 DSE 互動情境挑戰 |
 | 🧬 **生物科 (Biology · EMI)** | [mulv888.github.io/hkdse-2027/biology/](https://mulv888.github.io/hkdse-2027/biology/) | **ENG 主導** / EN+繁中 / 繁中 | 必修 U1–U5（Ch 1–30）、選修 E1–E4 全覆蓋、193 個按單元專有名詞庫（字卡／拼寫／發音）、17 幅雙語 SVG 圖解 |
 | 🧮 **計數機 Program 大全 (CASIO fx-50FH II)** | [mulv888.github.io/hkdse-2027/calculator/](https://mulv888.github.io/hkdse-2027/calculator/) | 繁體中文 / 互動按鍵指引 | HKEAA 准用 **fx-50FH II**：3×3 矩陣乘法、3×3 逆矩陣／伴隨／行列式、數學必修＋延伸程式、60+ 特殊符號點擊查按法、3×3 矩陣驗算器、4 槽 680B 規劃器 |
-| 📂 **2026 HKDSE 歷屆真題專區 (Past Papers)** | [mulv888.github.io/hkdse-2027/past-papers/](https://mulv888.github.io/hkdse-2027/past-papers/) | 按科目分類 / PDF 預覽下載 | 獨立存放於 [`2026_HKDSE_PastPaper/`](./2026_HKDSE_PastPaper/)，收錄 2026 HKDSE 全 14 科共 39 份原版試卷 PDF，附學科篩選、即時搜尋與刷題打卡 |
 | ☁️ **DSE Past Paper 歷屆全科雲碟（持續更新中）** | [Google Drive 歷屆真題總庫](https://drive.google.com/drive/folders/1j-j-2gxdrFRBPz-Pnuv31FRi8n_Fx_MA) | 2012–2026 全 26 科 / 持續更新 | 收錄歷屆 HKDSE 各科中／英文版試卷、評分參考（MS）、考生表現（CP）、Sample / Practice Paper 與聆聽錄音 |
 
 ---
